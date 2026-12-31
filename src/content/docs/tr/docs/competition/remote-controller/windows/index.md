@@ -13,7 +13,7 @@ Dünyayı aç, kontrol penceresinde **Robot setup** düğmesine bas ve **Remote 
 Kontrol penceresi görünmüyorsa Scene Tree'de "DEF MAINSUPERVISOR Robot" öğesine sağ tıkla ve "Show Robot Window" seçeneğini seç.
 
 ## Programını çalıştır {#execute-your-program}
-PowerShell'i aç. Genellikle uygulamalar listesinde bulabilirsin.
+Başlat menüsünden PowerShell’i aç.
 
 PowerShell'de, `<Your controller path>` yerine denetleyici programının yolunu yazarak aşağıdaki komutu çalıştır.
 

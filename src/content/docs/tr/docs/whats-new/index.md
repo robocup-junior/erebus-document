@@ -18,7 +18,7 @@ Erebus v27, 2027 kurallarını uygular. v26'dan geliyorsan robotunu etkileyen de
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 veya üstü | 3.10 veya üstü |
 
-[İlk çalıştırman](/docs/getting-started/), Erebus v27 kontrol penceresinin nasıl kullanılacağını gösterir.
+[İlk çalıştırman](/docs/getting-started/) bölümünde Match Studio ile pil seviyesini izlemeyi, olayları CSV olarak dışa aktarmayı ve maçı 3B tekrarda incelemeyi öğrenebilirsin.
 
 ## Programını güncelleme {#updating-your-program}
 

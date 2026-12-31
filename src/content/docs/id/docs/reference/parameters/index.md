@@ -19,7 +19,7 @@ description: Ukuran arena, waktu permainan, pengali skor, batasan robot, dan nam
 |---|---|
 | Waktu permainan | 8 menit waktu simulasi |
 | Waktu dunia nyata | 10 menit |
-| Kurangnya kemajuan otomatis | Setelah 20 detik di lokasi yang sama |
+| Kurangnya kemajuan otomatis | Setelah 20 detik waktu simulasi di lokasi yang sama |
 | Waktu berhenti untuk melaporkan penanda dinding | Minimal 1 detik |
 | Jarak untuk melaporkan penanda dinding | Setengah ubin (6 cm), baik untuk titik tengah robot maupun posisi yang dikirim |
 | Baterai | 100% di awal. Berkurang sesuai kecepatan roda, sekitar 1,25% per detik dengan dua roda pada kecepatan penuh. |

@@ -19,7 +19,7 @@ Estas son las carpetas principales de la versión que descargaste:
 
 ## La ventana de control \{#the-control-window\}
 1. Abre `game/worlds/world1.wbt` en Webots.
-1. Webots abre la ventana de control de Erebus (la ventana de robot del Main Supervisor) en tu navegador web. Aquí cargas tu programa y ejecutas la partida.
+1. Webots abre la ventana de control de Erebus (Match Studio) en tu navegador web. Aquí cargas tu programa y ejecutas la partida.
 
 ![La ventana de control de Erebus](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ Mientras la partida está en marcha, los eventos de la partida aparecen en la pa
 
 `maze.py` va a toda velocidad y nunca reemplaza su batería, así que en `world1.wbt` la partida termina en menos de dos minutos, con `Battery depleted`. Aprenderás a cuidar la batería en [Batería](/docs/programming/battery/).
 
-Al final de la partida, la misma información se guarda en la carpeta `game/logs`. La partida también se guarda como repetición 3D interactiva en la carpeta `match-results`: abre `recording/replay.html` en tu navegador para verla de nuevo.
+Antes de pulsar **Reset**, usa **Export CSV** para guardar los eventos en orden cronológico. Las marcas de tiempo indican el tiempo transcurrido desde el inicio de la partida. **Reset** borra la lista. Al terminar, Erebus también guarda un registro en `game/logs`.
+
+Con **HTML replay recording** activado (por defecto), abre `recording/replay.html` en la carpeta de la partida dentro de `match-results`. El visor necesita conexión a internet y WebGL. Arrastra el cursor de la línea de tiempo hasta un evento y gira o amplía la vista para comprobar la posición del robot.
 
 ## Usar otros mundos \{#using-other-worlds\}
 Pulsa **Worlds** para cambiar a otro mundo. Busca un mundo por su nombre, elígelo y pulsa **Load world**. También puedes añadir los tuyos, hechos con el [World Editor](/docs/tools/world-editor/).
@@ -109,6 +111,8 @@ Los mundos incluidos en Erebus v27 son:
 
 ## Advanced setup \{#advanced-setup\}
 ![El panel Advanced setup de la ventana de control](../../../docs/getting-started/settings.png)
+
+**Show head-up display** y **HTML replay recording** están activados por defecto. El HUD de Webots muestra el tiempo transcurrido y Match Studio, el tiempo restante.
 
 ![Puntuación y tiempo transcurrido en Webots](../../../docs/getting-started/webots-hud.png)
 

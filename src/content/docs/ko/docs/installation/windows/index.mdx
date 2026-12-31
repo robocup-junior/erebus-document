@@ -8,9 +8,9 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. [공식 웹사이트](https://www.python.org/downloads/windows/)에서 64비트 **Python 3.10 이상**을 설치하세요. 설치하는 동안 Python이 PATH에 추가되도록 꼭 설정하세요. (`python --version`)
+1. [공식 웹사이트](https://www.python.org/downloads/windows/)에서 64비트 **Python 3.10 이상**을 설치하세요. 설치하는 동안 Python이 PATH에 추가되도록 꼭 설정하세요. 새 PowerShell 창에서 `python --version`을 실행해 3.10 이상인지 확인하세요.
 
-2. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요. 압축을 푼 폴더에서 `requirements.txt`가 있는 위치에 터미널을 열고 다음 명령을 실행하세요.
+2. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요. 압축을 푼 폴더에서 `requirements.txt`가 있는 위치에 PowerShell을 열고 다음 명령을 실행하세요.
 
    ```powershell
    python -m pip install -r requirements.txt
@@ -24,7 +24,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 월드 파일 `game/worlds/world1.wbt`를 더블클릭해 Webots에서 여세요.
 
-Webots가 웹 브라우저에서 Erebus 제어 창을 열어요. 처음 실행할 때는 Erebus가 Python 라이브러리 몇 개를 설치하고 로봇 모델을 준비하므로 시간이 좀 걸릴 수 있어요. 창에 **Ready**와 08:00 게임 타이머가 표시되면 준비가 끝난 거예요.
+Webots가 웹 브라우저에서 Erebus 제어 창을 열어요. 처음 실행할 때는 Erebus가 로봇 모델을 준비하므로 시간이 좀 걸릴 수 있어요. 창에 **Ready**와 08:00 게임 타이머가 표시되면 준비가 끝난 거예요.
 
 ![시작할 준비가 된 Erebus 제어 창](../../../../docs/installation/windows/../control-window-ready.png)
 

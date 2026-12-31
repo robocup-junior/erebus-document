@@ -19,7 +19,7 @@ description: Tamanhos do campo, tempos da partida, multiplicadores de pontuaçã
 |---|---|
 | Tempo de partida | 8 minutos de tempo simulado |
 | Tempo real | 10 minutos |
-| Falta de progresso automática | Após 20 segundos em um mesmo lugar |
+| Falta de progresso automática | Após 20 segundos de tempo simulado em um mesmo lugar |
 | Tempo parado para informar um marcador | Pelo menos 1 segundo |
 | Distância para informar um marcador | Meio ladrilho (6 cm), tanto para o centro do robô quanto para a posição enviada |
 | Bateria | 100% no início. Descarrega conforme a velocidade das rodas, cerca de 1,25% por segundo com duas rodas na velocidade máxima. |

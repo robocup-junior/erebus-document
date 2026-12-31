@@ -15,7 +15,7 @@ Tu robot aparece solo en un laberinto desconocido. En 8 minutos, sin tu ayuda, d
 1. **Explorar** el laberinto sin quedarse atascado ni caer en agujeros.
 2. **Encontrar las marcas en las paredes** (wall tokens), es decir, las víctimas y los objetivos cognitivos de las paredes, e informar de qué es cada una.
 3. **Mantener su batería cargada**, deteniéndose en una baldosa de contacto antes de que se agote.
-4. **Mapear** el laberinto y enviar el mapa al final.
+4. **Mapear** el laberinto y enviar el mapa antes de que termine la partida.
 5. **Volver** al lugar donde empezó.
 
 Todo lo que sigue explica estas cinco tareas en detalle. No necesitas recordarlo todo ahora: vuelve aquí cuando programes cada parte.
@@ -145,7 +145,7 @@ El tutorial [Batería](/docs/programming/battery/) muestra cómo tu programa pue
 Se produce una falta de progreso (Lack of Progress, LoP) cuando:
 
 - El robot ha caído en un agujero.
-- El robot se queda en un mismo lugar durante 20 segundos o más (se declara automáticamente).
+- El robot se queda en un mismo lugar durante 20 segundos de tiempo simulado o más (se declara automáticamente).
 - El árbitro determina que el robot no está quieto, pero sí atascado en una secuencia de movimientos.
 - El robot la declara de forma autónoma.
 - En otros casos, el capitán del equipo puede pedirla, y el árbitro toma la decisión final. Puede que esto no se aplique, según cómo se ejecute la partida.

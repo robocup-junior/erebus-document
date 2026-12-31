@@ -18,7 +18,7 @@ Erebus v27 menerapkan aturan 2027. Jika kamu beralih dari v26, berikut perubahan
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 atau lebih baru | 3.10 atau lebih baru |
 
-[Menjalankan pertama kali](/docs/getting-started/) menjelaskan cara memakai jendela kontrol Erebus v27.
+Di [Menjalankan pertama kali](/docs/getting-started/), pelajari cara memakai Match Studio untuk memantau baterai, mengekspor peristiwa ke CSV, dan meninjau tayangan ulang 3D.
 
 ## Memperbarui programmu {#updating-your-program}
 

@@ -19,7 +19,7 @@ description: Tamaños del campo, tiempos de partida, multiplicadores de puntuaci
 |---|---|
 | Tiempo de partida | 8 minutos de tiempo simulado |
 | Tiempo real | 10 minutos |
-| Falta de progreso (Lack of Progress) automática | Tras 20 segundos en un mismo lugar |
+| Falta de progreso (Lack of Progress) automática | Tras 20 segundos de tiempo simulado en un mismo lugar |
 | Tiempo parado para informar de una marca | Al menos 1 segundo |
 | Distancia para informar de una marca | Media baldosa (6 cm), tanto para el centro del robot como para la posición enviada |
 | Batería | 100 % al inicio. Se descarga según la velocidad de las ruedas, alrededor del 1,25 % por segundo con dos ruedas a toda velocidad. |

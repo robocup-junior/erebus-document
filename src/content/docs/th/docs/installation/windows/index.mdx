@@ -8,9 +8,9 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. ติดตั้ง **Python 3.10 ขึ้นไป** (64 บิต) จาก[เว็บไซต์ทางการ](https://www.python.org/downloads/windows/) ระหว่างการติดตั้ง ตรวจสอบให้แน่ใจว่าได้เพิ่ม Python ลงใน PATH แล้ว (`python --version`)
+1. ติดตั้ง **Python 3.10 ขึ้นไป** (64 บิต) จาก[เว็บไซต์ทางการ](https://www.python.org/downloads/windows/) ระหว่างการติดตั้ง ตรวจสอบให้แน่ใจว่าได้เพิ่ม Python ลงใน PATH แล้ว เปิดหน้าต่าง PowerShell ใหม่แล้วตรวจสอบว่า `python --version` แสดงเวอร์ชัน 3.10 ขึ้นไป
 
-2. ดาวน์โหลด <DownloadErebus /> แล้วแตกไฟล์ เปิดเทอร์มินัลในโฟลเดอร์ที่แตกไฟล์แล้วและมี `requirements.txt` จากนั้นรันคำสั่งต่อไปนี้
+2. ดาวน์โหลด <DownloadErebus /> แล้วแตกไฟล์ เปิด PowerShell ในโฟลเดอร์ที่แตกไฟล์แล้วและมี `requirements.txt` จากนั้นรันคำสั่งต่อไปนี้
 
    ```powershell
    python -m pip install -r requirements.txt
@@ -24,7 +24,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 ดับเบิลคลิกไฟล์โลก `game/worlds/world1.wbt` เพื่อเปิดใน Webots
 
-Webots จะเปิดหน้าต่างควบคุมของ Erebus ในเว็บเบราว์เซอร์ของคุณ ในครั้งแรก Erebus จะติดตั้งไลบรารี Python บางตัวและเตรียมโมเดลหุ่นยนต์ ซึ่งอาจใช้เวลาสักพัก เมื่อหน้าต่างแสดง **Ready** และตัวจับเวลาเกม 08:00 ก็แสดงว่าพร้อมแล้ว:
+Webots จะเปิดหน้าต่างควบคุมของ Erebus ในเว็บเบราว์เซอร์ของคุณ ในครั้งแรก Erebus จะเตรียมโมเดลหุ่นยนต์ ซึ่งอาจใช้เวลาสักพัก เมื่อหน้าต่างแสดง **Ready** และตัวจับเวลาเกม 08:00 ก็แสดงว่าพร้อมแล้ว:
 
 ![หน้าต่างควบคุมของ Erebus ที่พร้อมเริ่มต้น](../../../../docs/installation/windows/../control-window-ready.png)
 

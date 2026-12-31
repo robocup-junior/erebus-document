@@ -19,7 +19,7 @@ description: Maße des Spielfelds, Spielzeiten, Multiplikatoren für die Wertung
 |---|---|
 | Spielzeit | 8 Minuten simulierte Zeit |
 | Echtzeit | 10 Minuten |
-| Automatischer fehlender Fortschritt (Lack of Progress) | Nach 20 Sekunden an derselben Stelle |
+| Automatischer fehlender Fortschritt (Lack of Progress) | Nach 20 Sekunden Simulationszeit an derselben Stelle |
 | Stoppzeit zum Melden einer Wandmarkierung | Mindestens 1 Sekunde |
 | Abstand zum Melden einer Wandmarkierung | Eine halbe Kachel (6 cm), für den Mittelpunkt des Roboters und die gesendete Position |
 | Akku | 100 % zu Beginn. Er entlädt sich mit der Geschwindigkeit der Räder, etwa 1,25 % pro Sekunde mit zwei Rädern bei voller Geschwindigkeit. |

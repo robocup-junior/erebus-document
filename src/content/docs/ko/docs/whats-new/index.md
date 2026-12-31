@@ -18,7 +18,7 @@ Erebus v27은 2027년 규칙을 구현해요. v26에서 넘어온다면, 로봇�
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 이상 | 3.10 이상 |
 
-Erebus v27 제어 창의 사용법은 [첫 실행](/docs/getting-started/)에서 설명해요.
+[첫 실행](/docs/getting-started/)에서는 Match Studio로 배터리 잔량을 확인하고, 이벤트를 CSV로 내보내고, 3D 리플레이로 경기를 검토하는 방법을 배워요.
 
 ## 프로그램 업데이트하기 {#updating-your-program}
 

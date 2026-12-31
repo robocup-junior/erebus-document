@@ -8,13 +8,13 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. 打开终端，安装 pip 和所需的库
+1. 安装 pip 和虚拟环境工具。
 
    ```bash
    sudo apt install python3-pip python3-venv
    ```
 
-2. 下载 <DownloadErebus />，然后解压。 在解压后的文件夹中找到 `requirements.txt`，在该目录打开终端并运行以下命令。
+2. 下载 <DownloadErebus />，然后解压。在解压后的文件夹中找到 `requirements.txt`，在该目录打开终端并运行以下命令。
 
    ```bash
    python3 -m venv .venv
@@ -40,7 +40,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 webots ~/EREBUS_FOLDER/game/worlds/world1.wbt
 ```
 
-Webots 会在你的网页浏览器中打开 Erebus 控制窗口。第一次运行时，Erebus 会安装一些 Python 库并准备机器人模型，这可能需要一段时间。当窗口显示 **Ready** 和 08:00 的比赛计时器时，就准备好了：
+Webots 会在你的网页浏览器中打开 Erebus 控制窗口。第一次运行时，Erebus 会准备机器人模型，这可能需要一段时间。当窗口显示 **Ready** 和 08:00 的比赛计时器时，就准备好了：
 
 ![准备开始的 Erebus 控制窗口](../../../../docs/installation/linux/../control-window-ready.png)
 

@@ -7,7 +7,7 @@ Bu sayfa, 2027 kurallarına göre uluslararası yarışma için bir kılavuzdur.
 
 ## Takım koşulları {#team-requirements}
 
-Uluslararası yarışmada takımlar 1 Temmuz 2027 tarihinde 14–19 yaşında olan 2 ila 4 öğrenciden oluşur. Her üye teknik bir görev üstlenmelidir. En az 19 yaşında kayıtlı en az bir mentor yarışmada bulunmalı ve ulaşılabilir olmalıdır.
+Uluslararası yarışmada takımlar 1 Temmuz 2027 tarihinde 14–19 yaşında olan 2 ila 4 öğrenciden oluşur. Her üye teknik bir görev üstlenmelidir. En az 19 yaşında kayıtlı en az bir mentor yarışmada bulunmalı ve ulaşılabilir olmalıdır. İkiden az öğrenci katılabilecekse organizatörlere erkenden haber ver.
 
 ## Zaman çizelgesi {#timeline}
 
@@ -23,12 +23,13 @@ Uluslararası yarışmada takımlar 1 Temmuz 2027 tarihinde 14–19 yaşında ol
 ## Gönderilecek belgeler {#documents-to-submit}
 Şablonlar ve değerlendirme ölçütleri [RCJ Rescue Topluluk Web Sitesinde](https://rescue.rcj.cloud/) bulunur.
 
-- [ ] **Technical Description Paper (TDP).** Şablona harfiyen uy: aksi halde belgenin puanı 0 olur.
+- [ ] **Technical Description Paper (TDP).** 0 puan almamak için web formundaki talimatlara veya PDF şablonuna eksiksiz uy.
 - [ ] **Poster:** hem dosya olarak hem de mekânda en fazla A1 boyutunda basılı poster olarak.
 - [ ] Projeni tanıtan bir **video**.
 - [ ] **Sunucu-istemci videosu:** denetleyicini sunucu-istemci kurulumunda bir örnek harita üzerinde nasıl çalıştırdığını gösteren kısa bir video.
 - [ ] Mülakatlar için **kaynak kod** ve **web formu**.
-- [ ] Malzeme listesinin (BOM) nasıl teslim edileceğini kontrol et. Dış kaynakları, kullandığın üretken yapay zekâ araçlarını ve kullanım amaçlarını belirt. Düzenleme, dil bilgisi düzeltmesi ve İngilizceye çeviri bu kapsamın dışındadır.
+- [ ] Genel kuralların 1.4.3 maddesi malzeme listesi (BOM) ister. Simülasyondaki robot için listeyi nasıl teslim edeceğini organizatörlere sor.
+- [ ] Başka çalışmaların sahiplerine atıf yap ve lisanslarına uy. Kod veya belge oluşturmak için kullandığın her üretken yapay zekâ aracının adını ve kullanım amacını belirt. Düzenleme, dil bilgisi düzeltmesi ve İngilizceye çeviri kapsam dışıdır (§1.4.6).
 
 ## Yarışma kurulumu {#competition-setup}
 Oyunlar sunucu-istemci kurulumuyla yürütülür: organizatörler oyun sunucusunu çalıştırır ve bir RJ-45 soketi sağlar; programın ise kendi bilgisayarında çalışır. [Remote Controller](/docs/competition/remote-controller/) sayfasına bak.
@@ -62,10 +63,11 @@ Organizatörler aksini duyurmadıkça aşağıdaki ayarlar kullanılır. Kameral
 - Bir hakem aksini söylemedikçe yarışma alanına yalnızca kaptan ve yardımcı kaptan girebilir.
 - Simülasyonu hakem çalıştırır. Oyun başladıktan sonra oyun ekipmanına dokunamazsın.
 - Mentorlar yarışma sırasında yardım edemez.
+- Yarışma sırasında robot, kod veya strateji konusunda takım dışından uzaktan yardım alma.
 - Çalışmanı açıklamaya hazır ol: her takım üyesinin teknik bir rolü olmalı ve üstlendiği kısmın nasıl çalıştığını bilmelidir.
 
 ## Final puanı {#final-score}
-Uluslararası yarışmalarda final puanı şunları birleştirir:
+Her turun saha puanını o turun en yüksek puanına böl. En düşük bir veya daha fazla normalleştirilmiş puanı çıkarıp kalanların ortalamasını al. Her değerlendirme formunun ve Teknik Görevin puanını ayrı ayrı kendi kategorisindeki en yüksek puana böl.
 
 | Bölüm | Ağırlık | İçerik |
 |---|---|---|

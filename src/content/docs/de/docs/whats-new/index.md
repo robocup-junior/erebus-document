@@ -18,7 +18,7 @@ Erebus v27 setzt die Regeln 2027 um. Wenn du von v26 kommst, sind das die Änder
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 oder neuer | 3.10 oder neuer |
 
-[Dein erster Lauf](/docs/getting-started/) zeigt, wie du das Steuerfenster von Erebus v27 benutzt.
+[Dein erster Lauf](/docs/getting-started/) zeigt dir, wie du in Match Studio den Akkustand prüfst, Ereignisse als CSV exportierst und das Spiel in der 3D-Wiederholung ansiehst.
 
 ## Dein Programm aktualisieren {#updating-your-program}
 

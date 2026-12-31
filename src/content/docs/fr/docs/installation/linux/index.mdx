@@ -8,13 +8,13 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. Ouvrez le terminal, puis installez pip et les bibliothèques nécessaires
+1. Installez pip et les outils de création d’environnements virtuels.
 
    ```bash
    sudo apt install python3-pip python3-venv
    ```
 
-2. Téléchargez <DownloadErebus /> et décompressez-le. Ouvre un terminal dans le dossier extrait contenant `requirements.txt` et exécute les commandes suivantes.
+2. Téléchargez <DownloadErebus /> et décompressez-le. Ouvrez un terminal dans le dossier extrait contenant `requirements.txt` et exécutez les commandes suivantes.
 
    ```bash
    python3 -m venv .venv
@@ -28,7 +28,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
    sudo apt install ./webots_2025a_amd64.deb
    ```
 
-   Dans Webots, indique le chemin absolu de `.venv/bin/python` dans **Tools > Preferences > Python command**.
+   Dans Webots, indiquez le chemin absolu de `.venv/bin/python` dans **Tools > Preferences > Python command**.
 
 </Steps>
 
@@ -40,7 +40,7 @@ Ouvrez le monde depuis le terminal, en remplaçant le chemin par celui de votre 
 webots ~/EREBUS_FOLDER/game/worlds/world1.wbt
 ```
 
-Webots ouvre la fenêtre de contrôle d’Erebus dans votre navigateur web. La première fois, Erebus installe quelques bibliothèques Python et prépare le modèle du robot, ce qui peut prendre un moment. Il est prêt quand la fenêtre affiche **Ready** et le chronomètre de jeu à 08:00 :
+Webots ouvre la fenêtre de contrôle d’Erebus dans votre navigateur web. La première fois, Erebus prépare le modèle du robot, ce qui peut prendre un moment. Il est prêt quand la fenêtre affiche **Ready** et le chronomètre de jeu à 08:00 :
 
 ![La fenêtre de contrôle d’Erebus, prête à démarrer](../../../../docs/installation/linux/../control-window-ready.png)
 

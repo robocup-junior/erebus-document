@@ -19,7 +19,7 @@ Bu sayfada robotunda eksiksiz bir program çalıştırır ve Erebus kontrol penc
 
 ## Kontrol penceresi \{#the-control-window\}
 1. `game/worlds/world1.wbt` dosyasını Webots'ta aç.
-1. Webots, Erebus kontrol penceresini (Main Supervisor'ın robot penceresi) web tarayıcında açar. Programını burada yükler ve oyunu çalıştırırsın.
+1. Webots, Erebus kontrol penceresini (Match Studio) web tarayıcında açar. Programını burada yükler ve oyunu çalıştırırsın.
 
 ![Erebus kontrol penceresi](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ Oyun sürerken maç olayları pencerenin altında görünür. Neden puan kazand�
 
 `maze.py` tam hızla gider ve bataryasını hiç değiştirmez; bu yüzden `world1.wbt` üzerinde oyun iki dakikadan kısa sürede `Battery depleted` ile biter. Bataryayla ilgilenmeyi [Batarya](/docs/programming/battery/) bölümünde öğreneceksin.
 
-Oyunun sonunda aynı bilgiler `game/logs` klasörüne kaydedilir. Maç ayrıca `match-results` klasörüne etkileşimli bir 3B tekrar olarak kaydedilir: yeniden izlemek için `recording/replay.html` dosyasını tarayıcında aç.
+**Reset** listeyi temizler. Önce **Export CSV** ile olayları zaman sırasına göre kaydet. Zaman damgaları maçın başından beri geçen süreyi gösterir. Erebus maç sonunda `game/logs` klasörüne de bir günlük yazar.
+
+**HTML replay recording** açıksa (varsayılan ayar) `match-results` altındaki maç klasöründen `recording/replay.html` dosyasını aç. Oynatıcı için internet bağlantısı ve WebGL gerekir. Zaman çizelgesindeki işaretçiyi bir olaya sürükle, ardından robotun konumunu incelemek için görüntüyü döndür veya yakınlaştır.
 
 ## Başka dünyalar kullanma \{#using-other-worlds\}
 Başka bir dünyaya geçmek için **Worlds** düğmesine bas. Bir dünyayı adıyla ara, seç ve **Load world** düğmesine bas. [World Editor](/docs/tools/world-editor/) ile yaptığın kendi dünyalarını da ekleyebilirsin.
@@ -109,6 +111,8 @@ Erebus v27'deki dünyalar şunlardır:
 
 ## Advanced setup \{#advanced-setup\}
 ![Kontrol penceresinin Advanced setup paneli](../../../docs/getting-started/settings.png)
+
+**Show head-up display** ve **HTML replay recording** varsayılan olarak açıktır. Webots’taki HUD geçen süreyi, Match Studio ise kalan süreyi gösterir.
 
 ![Webots’ta puan ve geçen süre](../../../docs/getting-started/webots-hud.png)
 

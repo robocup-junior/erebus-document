@@ -7,7 +7,7 @@ Diese Seite ist ein Leitfaden für den internationalen Wettbewerb nach den Regel
 
 ## Teamvoraussetzungen {#team-requirements}
 
-Bei der WM besteht ein Team aus 2 bis 4 Jugendlichen, die am 1. Juli 2027 zwischen 14 und 19 Jahre alt sind. Alle übernehmen eine technische Aufgabe. Mindestens ein registrierter Junior Mentor ab 19 Jahren muss vor Ort erreichbar sein.
+Bei der WM besteht ein Team aus 2 bis 4 Jugendlichen, die am 1. Juli 2027 zwischen 14 und 19 Jahre alt sind. Alle übernehmen eine technische Aufgabe. Mindestens ein registrierter Junior Mentor ab 19 Jahren muss vor Ort erreichbar sein. Wenn weniger als zwei Schüler teilnehmen können, kontaktiere frühzeitig die Veranstalter.
 
 ## Zeitplan {#timeline}
 
@@ -23,12 +23,13 @@ Bei der WM besteht ein Team aus 2 bis 4 Jugendlichen, die am 1. Juli 2027 zwisch
 ## Einzureichende Dokumente {#documents-to-submit}
 Vorlagen und Bewertungsbögen findest du auf der [RCJ Rescue Community-Website](https://rescue.rcj.cloud/).
 
-- [ ] **Technical Description Paper (TDP).** Halte dich genau an die Vorlage, sonst bekommt das Dokument 0 Punkte.
+- [ ] **Technical Description Paper (TDP).** Befolge die Vorgaben im Webformular oder die PDF-Vorlage genau, sonst gibt es 0 Punkte.
 - [ ] **Poster**, als Datei und als gedrucktes Poster vor Ort, höchstens A1.
 - [ ] **Video**, das dein Projekt vorstellt.
 - [ ] **Server-Client-Video:** ein kurzes Video, das zeigt, wie du deinen Controller auf einer Beispielkarte im Server-Client-Setup ausführst.
 - [ ] **Quellcode** und das **Webformular** für die Interviews.
-- [ ] Kläre mit der Organisation, wie die Stückliste (BOM) einzureichen ist. Nenne externe Quellen und gib an, welche generativen KI-Tools du wofür verwendet hast. Reine Textbearbeitung, Grammatikkorrektur und Übersetzung ins Englische sind ausgenommen.
+- [ ] Die allgemeinen Regeln (§1.4.3) verlangen eine Stückliste (BOM). Frage die Veranstalter, wie du sie für den simulierten Roboter einreichst.
+- [ ] Nenne die Urheber fremder Arbeiten und beachte die Lizenzen. Gib für jedes generative KI-Tool, das du für Code oder Dokumentation verwendet hast, Namen und Zweck an. Reine Überarbeitung, Grammatikkorrektur und Übersetzung ins Englische sind ausgenommen (§1.4.6).
 
 ## Setup beim Wettbewerb {#competition-setup}
 Die Spiele laufen in einem Server-Client-Setup: Die Organisatoren betreiben den Spielserver und stellen eine RJ-45-Buchse bereit, und dein Programm läuft auf deinem Computer. Siehe [Remote Controller](/docs/competition/remote-controller/).
@@ -62,10 +63,11 @@ Sofern die Organisatoren nichts anderes ankündigen, werden die folgenden Einste
 - Nur Kapitän und Co-Kapitän dürfen den Wettbewerbsbereich betreten, sofern ein Schiedsrichter nichts anderes sagt.
 - Der Schiedsrichter bedient die Simulation. Nach Spielbeginn darfst du die Spielgeräte nicht berühren.
 - Mentoren dürfen während des Wettbewerbs nicht helfen.
+- Nimm während des Wettbewerbs keine Hilfe von außerhalb des Teams per Fernzugriff, Telefon oder Nachrichten zu Roboter, Code oder Strategie an.
 - Sei bereit, deine Arbeit zu erklären: Jedes Teammitglied sollte eine technische Rolle haben und wissen, wie sie funktioniert.
 
 ## Endpunktzahl {#final-score}
-Die Endpunktzahl bei internationalen Wettbewerben setzt sich zusammen aus:
+Teile die Spielfeldpunktzahl jeder Runde durch die höchste Punktzahl dieser Runde. Streiche die niedrigsten normierten Ergebnisse und bilde den Mittelwert der übrigen. Teile die Punktzahl jedes Bewertungsbogens und der Technical Challenge jeweils durch das beste Ergebnis der Kategorie.
 
 | Teil | Gewichtung | Inhalt |
 |---|---|---|

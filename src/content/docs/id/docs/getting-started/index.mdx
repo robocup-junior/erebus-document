@@ -19,7 +19,7 @@ Berikut folder utama dari rilis yang kamu unduh:
 
 ## Jendela kontrol \{#the-control-window\}
 1. Buka `game/worlds/world1.wbt` di Webots.
-1. Webots membuka jendela kontrol Erebus (jendela robot dari Main Supervisor) di browser web-mu. Di sinilah kamu memuat program dan menjalankan permainan.
+1. Webots membuka jendela kontrol Erebus (Match Studio) di browser web-mu. Di sinilah kamu memuat program dan menjalankan permainan.
 
 ![Jendela kontrol Erebus](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ Saat permainan berjalan, event pertandingan muncul di bagian bawah jendela. Even
 
 `maze.py` melaju dengan kecepatan penuh dan tidak pernah mengganti baterainya, jadi di `world1.wbt` permainan berakhir dalam waktu kurang dari dua menit, dengan `Battery depleted`. Kamu akan belajar merawat baterai di [Baterai](/docs/programming/battery/).
 
-Di akhir permainan, informasi yang sama disimpan di folder `game/logs`. Pertandingan juga disimpan sebagai replay 3D interaktif di folder `match-results`: buka `recording/replay.html` di browser-mu untuk menontonnya lagi.
+Sebelum menekan **Reset**, gunakan **Export CSV** untuk menyimpan peristiwa secara kronologis. Penanda waktu menunjukkan waktu yang berlalu sejak pertandingan dimulai. **Reset** menghapus daftar ini. Erebus juga menyimpan log di `game/logs` saat pertandingan berakhir.
+
+Jika **HTML replay recording** aktif (pengaturan bawaan), buka `recording/replay.html` di folder pertandingan dalam `match-results`. Pemutar memerlukan akses internet dan WebGL. Geser penunjuk waktu ke suatu peristiwa, lalu putar atau perbesar tampilan untuk memeriksa posisi robot.
 
 ## Memakai world lain \{#using-other-worlds\}
 Tekan **Worlds** untuk berpindah ke world lain. Cari world berdasarkan namanya, pilih, lalu tekan **Load world**. Kamu juga bisa menambahkan world-mu sendiri yang dibuat dengan [World Editor](/docs/tools/world-editor/).
@@ -109,6 +111,8 @@ World yang disertakan di Erebus v27 adalah:
 
 ## Advanced setup \{#advanced-setup\}
 ![Panel Advanced setup pada jendela kontrol](../../../docs/getting-started/settings.png)
+
+**Show head-up display** dan **HTML replay recording** aktif secara bawaan. HUD di Webots menunjukkan waktu yang telah berlalu, sedangkan Match Studio menunjukkan sisa waktu.
 
 ![Skor dan waktu yang telah berlalu di Webots](../../../docs/getting-started/webots-hud.png)
 

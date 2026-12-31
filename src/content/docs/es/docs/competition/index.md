@@ -7,7 +7,7 @@ Esta página es una guía para la competición internacional con las reglas de 2
 
 ## Requisitos del equipo {#team-requirements}
 
-En el campeonato internacional participan equipos de 2 a 4 estudiantes de entre 14 y 19 años a fecha del 1 de julio de 2027. Cada integrante debe tener una función técnica. Al menos un mentor registrado de 19 años o más debe asistir y estar localizable.
+En el campeonato internacional participan equipos de 2 a 4 estudiantes de entre 14 y 19 años a fecha del 1 de julio de 2027. Cada integrante debe tener una función técnica. Al menos un mentor registrado de 19 años o más debe asistir y estar localizable. Si pueden asistir menos de dos estudiantes, avisa con antelación a la organización.
 
 ## Calendario {#timeline}
 
@@ -23,12 +23,13 @@ En el campeonato internacional participan equipos de 2 a 4 estudiantes de entre 
 ## Documentos que hay que enviar {#documents-to-submit}
 Las plantillas y las rúbricas están en el [sitio web de la comunidad RCJ Rescue](https://rescue.rcj.cloud/).
 
-- [ ] **Technical Description Paper (TDP).** Sigue la plantilla al pie de la letra: si no, la puntuación del documento es 0.
+- [ ] **Technical Description Paper (TDP).** Sigue al pie de la letra las instrucciones del formulario web o la plantilla PDF para evitar recibir 0 puntos.
 - [ ] **Póster,** como archivo y como póster físico en la sede, no más grande que A1.
 - [ ] **Vídeo** que muestre tu proyecto.
 - [ ] **Vídeo servidor-cliente:** un vídeo corto que muestre cómo ejecutas tu controlador en un mapa de ejemplo con la configuración servidor-cliente.
 - [ ] **Código fuente** y el **formulario web** para las entrevistas.
-- [ ] Consulta cómo entregar la lista de materiales (BOM). Cita las fuentes externas e indica qué herramientas de IA generativa usaste y para qué. Se exceptúan la edición, la corrección gramatical y la traducción al inglés.
+- [ ] El reglamento general (§1.4.3) exige una lista de materiales (BOM). Consulta a la organización cómo presentarla para el robot simulado.
+- [ ] Reconoce la autoría de las obras ajenas y respeta sus licencias. Indica el nombre y el uso de cada herramienta de IA generativa empleada para crear código o documentación. Se exceptúan la edición, la corrección gramatical y la traducción al inglés (§1.4.6).
 
 ## Configuración de la competición {#competition-setup}
 Las partidas se juegan con una configuración servidor-cliente: los organizadores ejecutan el servidor de la partida y ofrecen una toma RJ-45, y tu programa se ejecuta en tu ordenador. Consulta [Remote Controller](/docs/competition/remote-controller/).
@@ -62,10 +63,11 @@ Salvo que los organizadores anuncien lo contrario, se usan los siguientes ajuste
 - Solo el capitán y el cocapitán pueden acceder a la zona de competición, salvo que un árbitro diga lo contrario.
 - El árbitro maneja la simulación. No puedes tocar el equipo de la partida una vez que empieza.
 - Los mentores no pueden ayudar durante la competición.
+- Durante la competición, no aceptes ayuda a distancia de personas ajenas al equipo sobre el robot, el código o la estrategia.
 - Prepárate para explicar tu trabajo: cada miembro del equipo debe tener un papel técnico y saber cómo funciona.
 
 ## Puntuación final {#final-score}
-La puntuación final en las competiciones internacionales combina:
+Divide la puntuación de campo de cada ronda por la mejor puntuación de esa ronda. Descarta el resultado normalizado más bajo o los más bajos y calcula la media del resto. Normaliza por separado cada rúbrica y el desafío técnico dividiendo por el mejor resultado de cada categoría.
 
 | Parte | Peso | Contenido |
 |---|---|---|

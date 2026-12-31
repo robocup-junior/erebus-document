@@ -7,7 +7,7 @@ Cette page est un guide pour la compétition internationale selon les règles 20
 
 ## Composition de l’équipe {#team-requirements}
 
-Au championnat international, chaque équipe compte 2 à 4 élèves de 14 à 19 ans au 1er juillet 2027. Chacun doit jouer un rôle technique. Au moins un mentor inscrit de 19 ans ou plus doit être présent et joignable.
+Au championnat international, chaque équipe compte 2 à 4 élèves de 14 à 19 ans au 1er juillet 2027. Chacun doit jouer un rôle technique. Au moins un mentor inscrit de 19 ans ou plus doit être présent et joignable. Si moins de deux élèves peuvent participer, prévenez les organisateurs au plus tôt.
 
 ## Calendrier {#timeline}
 
@@ -23,12 +23,13 @@ Au championnat international, chaque équipe compte 2 à 4 élèves de 14 à 19 
 ## Documents à soumettre {#documents-to-submit}
 Les modèles et les grilles d’évaluation se trouvent sur le [site de la communauté RCJ Rescue](https://rescue.rcj.cloud/).
 
-- [ ] **Technical Description Paper (TDP).** Suivez strictement le modèle : sinon, le document obtient 0 point.
+- [ ] **Technical Description Paper (TDP).** Respectez les consignes du formulaire en ligne ou le modèle PDF pour éviter une note de 0.
 - [ ] **Poster,** sous forme de fichier et en version imprimée sur place, au format A1 maximum.
 - [ ] **Vidéo** présentant votre projet.
 - [ ] **Vidéo serveur-client :** une courte vidéo montrant comment vous lancez votre contrôleur sur une carte d’exemple dans la configuration serveur-client.
 - [ ] **Code source** et **formulaire web** pour les entretiens.
-- [ ] Vérifie comment remettre la liste des composants (BOM). Cite les sources externes et précise quels outils d’IA générative tu as utilisés et à quelles fins. La révision, la correction grammaticale et la traduction vers l’anglais sont exemptées.
+- [ ] Le règlement général (§1.4.3) impose une nomenclature des composants (BOM). Demandez aux organisateurs comment la soumettre pour le robot simulé.
+- [ ] Créditez les auteurs des travaux externes et respectez les licences. Indiquez le nom et l’usage de chaque outil d’IA générative utilisé pour créer du code ou de la documentation. La révision, la correction grammaticale et la traduction vers l’anglais sont exemptées (§1.4.6).
 
 ## Configuration de la compétition {#competition-setup}
 Les parties se déroulent en configuration serveur-client : les organisateurs font tourner le serveur de jeu et fournissent une prise RJ-45, et votre programme s’exécute sur votre ordinateur. Consultez [Remote Controller](/docs/competition/remote-controller/).
@@ -62,10 +63,11 @@ Sauf annonce contraire des organisateurs, les réglages suivants sont utilisés.
 - Seuls le capitaine et le vice-capitaine peuvent accéder à la zone de compétition, sauf indication contraire d’un arbitre.
 - L’arbitre pilote la simulation. Vous ne pouvez plus toucher au matériel de jeu une fois la partie commencée.
 - Les encadrants (mentors) ne peuvent pas aider pendant la compétition.
+- Pendant la compétition, n’acceptez aucune aide à distance extérieure à l’équipe concernant le robot, le code ou la stratégie.
 - Soyez prêts à expliquer votre travail : chaque membre de l’équipe doit avoir un rôle technique et savoir comment cela fonctionne.
 
 ## Score final {#final-score}
-Aux compétitions internationales, le score final combine :
+Divisez le score sur le terrain de chaque manche par le meilleur score de cette manche. Écartez le ou les scores normalisés les plus faibles et faites la moyenne des autres. Pour chaque grille d’évaluation et pour le défi technique, divisez séparément votre score par le meilleur de la catégorie.
 
 | Partie | Poids | Contenu |
 |---|---|---|

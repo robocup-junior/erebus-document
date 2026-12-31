@@ -8,9 +8,9 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. [Resmî web sitesinden](https://www.python.org/downloads/windows/) **Python 3.10 ya da daha yenisini** (64 bit) kur. Kurulum sırasında Python'un PATH'e eklendiğinden emin ol (`python --version`)
+1. [Resmî web sitesinden](https://www.python.org/downloads/windows/) **Python 3.10 ya da daha yenisini** (64 bit) kur. Kurulum sırasında Python'un PATH'e eklendiğinden emin ol. Yeni bir PowerShell penceresinde `python --version` komutunun 3.10 veya daha yeni bir sürüm gösterdiğini doğrula.
 
-2. <DownloadErebus /> dosyasını indir ve zip'ten çıkar. Çıkardığın dosyalar arasında `requirements.txt` dosyasının bulunduğu klasörde bir terminal aç ve aşağıdaki komutları çalıştır.
+2. <DownloadErebus /> dosyasını indir ve zip'ten çıkar. Çıkardığın dosyalar arasında `requirements.txt` dosyasının bulunduğu klasörde PowerShell aç ve aşağıdaki komutları çalıştır.
 
    ```powershell
    python -m pip install -r requirements.txt
@@ -24,7 +24,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 Webots'ta açmak için `game/worlds/world1.wbt` dünya dosyasına çift tıkla.
 
-Webots, Erebus kontrol penceresini web tarayıcında açar. İlk açılışta Erebus bazı Python kütüphanelerini kurar ve robot modelini hazırlar; bu biraz zaman alabilir. Pencerede **Ready** ve 08:00 oyun süresi göründüğünde Erebus hazırdır:
+Webots, Erebus kontrol penceresini web tarayıcında açar. İlk açılışta Erebus robot modelini hazırlar; bu biraz zaman alabilir. Pencerede **Ready** ve 08:00 oyun süresi göründüğünde Erebus hazırdır:
 
 ![Erebus kontrol penceresi, başlamaya hazır](../../../../docs/installation/windows/../control-window-ready.png)
 

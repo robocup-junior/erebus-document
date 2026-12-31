@@ -18,7 +18,7 @@ Erebus v27 aplica las reglas de 2027. Si vienes de la v26, estos son los cambios
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 o posterior | 3.10 o posterior |
 
-[Tu primera ejecución](/docs/getting-started/) muestra cómo usar la ventana de control de Erebus v27.
+En [Tu primera ejecución](/docs/getting-started/) aprenderás a usar Match Studio para consultar la batería, exportar los eventos en CSV y revisar la partida en la repetición 3D.
 
 ## Actualizar tu programa {#updating-your-program}
 

@@ -8,13 +8,13 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. 開啟終端機，安裝 pip 和所需的函式庫
+1. 安裝 pip 和虛擬環境工具。
 
    ```bash
    sudo apt install python3-pip python3-venv
    ```
 
-2. 下載 <DownloadErebus />，然後解壓縮。 在解壓縮後的資料夾中找到 `requirements.txt`，在該目錄開啟終端機並執行以下指令。
+2. 下載 <DownloadErebus />，然後解壓縮。在解壓縮後的資料夾中找到 `requirements.txt`，在該目錄開啟終端機並執行以下指令。
 
    ```bash
    python3 -m venv .venv
@@ -40,7 +40,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 webots ~/EREBUS_FOLDER/game/worlds/world1.wbt
 ```
 
-Webots 會在你的網頁瀏覽器中開啟 Erebus 控制視窗。第一次執行時，Erebus 會安裝一些 Python 函式庫並準備機器人模型，可能需要一點時間。當視窗顯示 **Ready** 和 08:00 的比賽計時器時，就準備好了：
+Webots 會在你的網頁瀏覽器中開啟 Erebus 控制視窗。第一次執行時，Erebus 會準備機器人模型，可能需要一點時間。當視窗顯示 **Ready** 和 08:00 的比賽計時器時，就準備好了：
 
 ![Erebus 控制視窗，已準備好開始](../../../../docs/installation/linux/../control-window-ready.png)
 

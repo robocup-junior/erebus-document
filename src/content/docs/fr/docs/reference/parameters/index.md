@@ -19,7 +19,7 @@ description: Dimensions du terrain, durées de jeu, multiplicateurs de score, li
 |---|---|
 | Temps de jeu | 8 minutes de temps simulé |
 | Temps réel | 10 minutes |
-| Absence de progression automatique | Après 20 secondes au même endroit |
+| Absence de progression automatique | Après 20 secondes de temps simulé au même endroit |
 | Temps d’arrêt pour signaler un marqueur mural | Au moins 1 seconde |
 | Distance pour signaler un marqueur mural | Une demi-case (6 cm), pour le centre du robot et pour la position envoyée |
 | Batterie | 100 % au départ. Elle se vide selon la vitesse des roues, environ 1,25 % par seconde avec deux roues à pleine vitesse. |

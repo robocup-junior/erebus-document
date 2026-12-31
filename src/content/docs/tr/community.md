@@ -5,15 +5,16 @@ description: Erebus'u geliştiren kişiler ve onlara nereden ulaşabileceğin.
 
 ## İletişime geç {#get-in-touch}
 
-- [Discord](https://discord.com/invite/6FJxZxk): soru sor ve diğer katılımcılarla tartış
-- [RoboCupJunior Forumu](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47): kural açıklamaları, sorular ve derlenmiş yanıtlar
-- [RCJ Rescue Topluluk Web Sitesi](https://rescue.rcj.cloud/): Junior Rescue'dan en son haberler
-- [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html)
+| Ne öğrenmek istiyorsun? | Nereye başvurabilirsin? |
+| --- | --- |
+| Puanlama ve izin verilen hareketler | Resmî açıklamalar için [RoboCupJunior Forumu](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47) sayfasında arama yap. Yeni soru sorarken kural numarasını belirt. |
+| Kontrolcüler ve alıştırma dünyaları | [Erebus Discord](https://discord.com/invite/6FJxZxk) üzerinden diğer takımlara sor. Ne denediğini ve ne olduğunu anlat. |
+| Yarışma haberleri ve son tarihler | [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html) ve [RCJ Rescue Topluluk Web Sitesi](https://rescue.rcj.cloud/) sayfalarını kontrol et. |
 
 ## Sorun bildir {#report-a-problem}
 
-- [Sorun giderme](/docs/troubleshooting/) · [Simülatör hataları](https://github.com/robocup-junior/erebus/issues)
-- [Belge hataları](https://github.com/robocup-junior/erebus-document/issues) · [Katkıda bulun](/docs/contributing/)
+- Önce [Sorun giderme](/docs/troubleshooting/) bölümüne bak. Sorun sürerse [Simülatör hataları](https://github.com/robocup-junior/erebus/issues) üzerinden işletim sistemini, Webots ve Erebus sürümlerini, dünya adını, sorunu tekrarlama adımlarını ve konsol hatalarını bildir.
+- [Belge hataları](https://github.com/robocup-junior/erebus-document/issues) üzerinden sayfanın URL’sini, dilini ve düzeltilecek bölümü belirt. Değişiklik önermek için [Katkıda bulun](/docs/contributing/) bölümüne bak.
 
 ## Erebus platformu {#erebus-platform}
 
@@ -24,7 +25,6 @@ description: Erebus'u geliştiren kişiler ve onlara nereden ulaşabileceğin.
 - Gustavo Britez Alvarenga
 
 2020'den bu yana aşağıdaki kişiler projeye katkıda bulundu. Teşekkürler!
-
 
 - Alfred Roberts
 - Robbie Goldman

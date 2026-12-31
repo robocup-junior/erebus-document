@@ -13,7 +13,7 @@ description: Windows에서 Remote Controller를 설정하는 방법.
 제어 창이 표시되지 않으면 Scene Tree에서 "DEF MAINSUPERVISOR Robot"을 마우스 오른쪽 버튼으로 클릭하고 "Show Robot Window"를 선택하세요.
 
 ## 프로그램 실행하기 {#execute-your-program}
-PowerShell을 여세요. 보통 애플리케이션 목록에서 찾을 수 있어요.
+시작 메뉴에서 PowerShell을 여세요.
 
 PowerShell에서 다음 명령을 실행하세요. `<Your controller path>`는 컨트롤러 프로그램의 경로로 바꾸세요.
 

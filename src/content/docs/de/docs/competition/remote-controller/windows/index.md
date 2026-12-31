@@ -13,7 +13,7 @@ Führe zuerst den Spielserver und dein Controller-Programm auf demselben Compute
 Wenn das Steuerfenster nicht angezeigt wird, klicke im Scene Tree mit der rechten Maustaste auf „DEF MAINSUPERVISOR Robot“ und wähle „Show Robot Window“.
 
 ## Dein Programm ausführen {#execute-your-program}
-Öffne PowerShell. Du findest die PowerShell normalerweise in der Liste der Apps.
+Öffne PowerShell über das Startmenü.
 
 Führe den folgenden Befehl in PowerShell aus. Ersetze dabei `<Your controller path>` durch den Pfad zu deinem Controller-Programm.
 

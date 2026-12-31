@@ -15,7 +15,7 @@ Votre robot est lâché seul dans un labyrinthe inconnu. En 8 minutes, sans aucu
 1. **Explorer** le labyrinthe sans rester bloqué ni tomber dans les trous.
 2. **Trouver les marqueurs muraux** (wall tokens), c’est-à-dire les victimes et les cibles cognitives placées sur les murs, et signaler ce qu’est chacun d’eux.
 3. **Garder sa batterie chargée**, en s’arrêtant sur une case de contact avant qu’elle ne soit vide.
-4. **Cartographier** le labyrinthe et envoyer la carte à la fin.
+4. **Cartographier** le labyrinthe et envoyer la carte avant la fin du match.
 5. **Revenir** à son point de départ.
 
 La suite explique ces cinq tâches en détail. Inutile de tout retenir maintenant : revenez-y au moment de programmer chaque partie.
@@ -145,7 +145,7 @@ Le tutoriel [Batterie](/docs/programming/battery/) montre comment votre programm
 Une absence de progression (Lack of Progress, LoP) se produit quand :
 
 - Le robot est tombé dans un trou.
-- Le robot reste au même endroit pendant 20 secondes ou plus (déclenchée automatiquement).
+- Le robot reste au même endroit pendant 20 secondes de temps simulé ou plus (déclenchée automatiquement).
 - L’arbitre estime que le robot n’est pas immobile, mais coincé dans une séquence de mouvements.
 - Le robot la déclenche de lui-même.
 - Dans d’autres cas, le capitaine de l’équipe peut la demander, et l’arbitre prend la décision finale. Cela peut ne pas s’appliquer, selon la façon dont la partie est exécutée.

@@ -19,7 +19,7 @@ Das sind die wichtigsten Ordner des Releases, das du heruntergeladen hast:
 
 ## Das Steuerfenster \{#the-control-window\}
 1. Öffne `game/worlds/world1.wbt` in Webots.
-1. Webots öffnet das Erebus-Steuerfenster (das Roboterfenster des Main Supervisor) in deinem Webbrowser. Hier lädst du dein Programm und startest das Spiel.
+1. Webots öffnet das Erebus-Steuerfenster (Match Studio) in deinem Webbrowser. Hier lädst du dein Programm und startest das Spiel.
 
 ![Das Erebus-Steuerfenster](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ Während das Spiel läuft, erscheinen die Spielereignisse unten im Fenster. Sie 
 
 `maze.py` fährt mit voller Geschwindigkeit und tauscht seinen Akku nie aus. Auf `world1.wbt` endet das Spiel deshalb nach weniger als zwei Minuten mit `Battery depleted`. Wie du dich um den Akku kümmerst, lernst du in [Akku](/docs/programming/battery/).
 
-Am Ende des Spiels werden dieselben Informationen im Ordner `game/logs` gespeichert. Das Spiel wird außerdem als interaktive 3D-Wiederholung im Ordner `match-results` gespeichert: Öffne `recording/replay.html` in deinem Browser, um es noch einmal anzusehen.
+Speichere die Ereignisse vor **Reset** mit **Export CSV** in zeitlicher Reihenfolge. Die Zeitstempel geben die verstrichene Spielzeit an. **Reset** löscht die Liste. Am Spielende schreibt Erebus außerdem ein Protokoll nach `game/logs`.
+
+Wenn **HTML replay recording** aktiviert ist (Standardeinstellung), öffne `recording/replay.html` im Spielordner unter `match-results`. Du brauchst Internetzugang und WebGL. Ziehe den Regler auf der Zeitleiste zu einem Ereignis und drehe oder vergrößere die Ansicht, um die Position des Roboters zu prüfen.
 
 ## Andere Welten verwenden \{#using-other-worlds\}
 Drücke auf **Worlds**, um zu einer anderen Welt zu wechseln. Suche eine Welt nach ihrem Namen, wähle sie aus und drücke auf **Load world**. Du kannst auch eigene Welten hinzufügen, die du mit dem [World Editor](/docs/tools/world-editor/) erstellt hast.
@@ -109,6 +111,8 @@ Die Welten in Erebus v27 sind:
 
 ## Advanced setup \{#advanced-setup\}
 ![Das Panel Advanced setup des Steuerfensters](../../../docs/getting-started/settings.png)
+
+**Show head-up display** und **HTML replay recording** sind standardmäßig eingeschaltet. Das HUD in Webots zeigt die verstrichene Zeit, Match Studio die verbleibende Zeit.
 
 ![Punktestand und verstrichene Zeit in Webots](../../../docs/getting-started/webots-hud.png)
 

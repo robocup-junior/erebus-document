@@ -5,15 +5,16 @@ description: As pessoas que constroem o Erebus e onde encontrá-las.
 
 ## Entre em contato {#get-in-touch}
 
-- [Discord](https://discord.com/invite/6FJxZxk): tire dúvidas e converse com outros participantes
-- [Fórum da RoboCupJunior](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47): esclarecimentos sobre as regras, perguntas e respostas selecionadas
-- [Site da comunidade RCJ Rescue](https://rescue.rcj.cloud/): as últimas notícias da Junior Rescue
-- [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html)
+| O que você precisa saber? | Onde consultar |
+| --- | --- |
+| Pontuação e ações permitidas | Busque esclarecimentos oficiais no [Fórum da RoboCupJunior](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47). Se a pergunta for nova, inclua o número da regra. |
+| Controladores e mundos de treino | Pergunte a outras equipes no [Erebus Discord](https://discord.com/invite/6FJxZxk). Descreva o que tentou e o resultado. |
+| Notícias e prazos | Consulte [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html) e o [Site da comunidade RCJ Rescue](https://rescue.rcj.cloud/). |
 
 ## Relatar um problema {#report-a-problem}
 
-- [Solução de problemas](/docs/troubleshooting/) · [Erros do simulador](https://github.com/robocup-junior/erebus/issues)
-- [Erros na documentação](https://github.com/robocup-junior/erebus-document/issues) · [Como contribuir](/docs/contributing/)
+- Consulte primeiro [Solução de problemas](/docs/troubleshooting/). Se o problema persistir, relate-o em [Erros do simulador](https://github.com/robocup-junior/erebus/issues). Inclua o sistema operacional, as versões do Webots e do Erebus, o nome do mundo, os passos para reproduzir o problema e os erros do console.
+- Em [Erros na documentação](https://github.com/robocup-junior/erebus-document/issues), informe a URL da página, o idioma e o trecho a corrigir. Para propor uma alteração, consulte [Como contribuir](/docs/contributing/).
 
 ## Plataforma Erebus {#erebus-platform}
 
@@ -24,7 +25,6 @@ description: As pessoas que constroem o Erebus e onde encontrá-las.
 - Gustavo Britez Alvarenga
 
 Desde 2020, as seguintes pessoas contribuíram com o projeto. Obrigado!
-
 
 - Alfred Roberts
 - Robbie Goldman

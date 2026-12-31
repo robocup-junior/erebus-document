@@ -18,7 +18,7 @@ Erebus v27 实现了 2027 年规则。如果你是从 v26 过来的，下面是�
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 或更高版本 | 3.10 或更高版本 |
 
-[第一次运行](/docs/getting-started/)介绍了 Erebus v27 控制窗口的用法。
+在[第一次运行](/docs/getting-started/)中，你将学习如何使用 Match Studio 查看电池余量、将比赛事件导出为 CSV，以及通过 3D 回放复盘比赛。
 
 ## 更新你的程序 {#updating-your-program}
 

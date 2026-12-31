@@ -7,7 +7,7 @@ Halaman ini adalah panduan untuk kompetisi internasional dengan aturan 2027. Kom
 
 ## Persyaratan tim {#team-requirements}
 
-Di tingkat internasional, tim terdiri dari 2 hingga 4 siswa berusia 14 hingga 19 tahun pada 1 Juli 2027. Setiap anggota harus memiliki peran teknis. Setidaknya satu mentor terdaftar berusia 19 tahun ke atas harus hadir dan bisa dihubungi.
+Di tingkat internasional, tim terdiri dari 2 hingga 4 siswa berusia 14 hingga 19 tahun pada 1 Juli 2027. Setiap anggota harus memiliki peran teknis. Setidaknya satu mentor terdaftar berusia 19 tahun ke atas harus hadir dan bisa dihubungi. Jika kurang dari dua siswa bisa hadir, segera hubungi penyelenggara.
 
 ## Jadwal {#timeline}
 
@@ -23,12 +23,13 @@ Di tingkat internasional, tim terdiri dari 2 hingga 4 siswa berusia 14 hingga 19
 ## Dokumen yang harus dikirim {#documents-to-submit}
 Templat dan rubrik ada di [Situs Web Komunitas RCJ Rescue](https://rescue.rcj.cloud/).
 
-- [ ] **Technical Description Paper (TDP).** Ikuti templatnya dengan ketat: jika tidak, skor untuk dokumen ini 0.
+- [ ] **Technical Description Paper (TDP).** Ikuti petunjuk formulir daring atau templat PDF dengan tepat agar nilaimu tidak 0.
 - [ ] **Poster,** sebagai berkas digital dan sebagai poster fisik di lokasi, tidak lebih besar dari A1.
 - [ ] **Video** yang menampilkan proyekmu.
 - [ ] **Video server-klien:** video singkat yang menunjukkan cara kamu menjalankan controller pada peta contoh dalam pengaturan server-klien.
 - [ ] **Kode sumber** dan **formulir web** untuk wawancara.
-- [ ] Tanyakan cara mengirim daftar komponen (BOM). Cantumkan sumber eksternal serta nama dan tujuan penggunaan alat AI generatif. Penyuntingan, koreksi tata bahasa dan penerjemahan ke bahasa Inggris dikecualikan.
+- [ ] Aturan umum (§1.4.3) mewajibkan daftar komponen (BOM). Tanyakan kepada penyelenggara cara menyerahkannya untuk robot simulasi.
+- [ ] Cantumkan pembuat karya pihak lain dan patuhi lisensinya. Sebutkan nama dan tujuan setiap alat AI generatif yang dipakai untuk membuat kode atau dokumentasi. Penyuntingan, koreksi tata bahasa, dan penerjemahan ke bahasa Inggris dikecualikan (§1.4.6).
 
 ## Pengaturan kompetisi {#competition-setup}
 Permainan berjalan dengan pengaturan server-klien: panitia menjalankan server permainan dan menyediakan satu soket RJ-45, dan programmu berjalan di komputermu. Lihat [Remote Controller](/docs/competition/remote-controller/).
@@ -62,10 +63,11 @@ Kecuali panitia mengumumkan hal lain, pengaturan berikut yang digunakan. Pengatu
 - Hanya kapten dan wakil kapten yang boleh memasuki area kompetisi, kecuali wasit mengatakan lain.
 - Wasit yang mengoperasikan simulasi. Kamu tidak boleh menyentuh peralatan permainan setelah permainan dimulai.
 - Mentor tidak boleh membantu selama kompetisi.
+- Selama kompetisi, jangan menerima bantuan jarak jauh dari luar tim terkait robot, kode, atau strategi.
 - Bersiaplah menjelaskan pekerjaanmu: setiap anggota tim harus punya peran teknis dan memahami cara kerjanya.
 
 ## Skor akhir {#final-score}
-Skor akhir di kompetisi internasional menggabungkan:
+Bagi skor lapangan setiap ronde dengan skor tertinggi pada ronde itu. Abaikan satu atau beberapa skor normalisasi terendah, lalu hitung rata-rata sisanya. Bagi skor setiap rubrik dan Tantangan Teknis secara terpisah dengan skor terbaik di kategori masing-masing.
 
 | Bagian | Bobot | Isi |
 |---|---|---|

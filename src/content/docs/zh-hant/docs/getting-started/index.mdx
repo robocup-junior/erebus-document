@@ -19,7 +19,7 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 ## 控制視窗 \{#the-control-window\}
 1. 在 Webots 中開啟 `game/worlds/world1.wbt`。
-1. Webots 會在網頁瀏覽器中開啟 Erebus 控制視窗（Main Supervisor 的機器人視窗）。你在這裡載入程式並執行比賽。
+1. Webots 會在網頁瀏覽器中開啟 Erebus 控制視窗（Match Studio）。你在這裡載入程式並執行比賽。
 
 ![Erebus 控制視窗](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 `maze.py` 全速行駛且從不更換電池，所以在 `world1.wbt` 中，比賽會在不到兩分鐘後以 `Battery depleted` 結束。你將在[電池](/docs/programming/battery/)中學習如何管理電池。
 
-比賽結束時，同樣的資訊會儲存在 `game/logs` 資料夾中。比賽也會以可互動的 3D 重播儲存在 `match-results` 資料夾中：在瀏覽器中開啟 `recording/replay.html` 即可再看一次。
+按下 **Reset** 會清空事件清單。請先用 **Export CSV** 依時間順序儲存事件。時間戳記表示從比賽開始算起的經過時間。比賽結束時，Erebus 也會將紀錄寫入 `game/logs`。
+
+預設會開啟 **HTML replay recording**。在 `match-results` 下找到該場比賽的資料夾，開啟 `recording/replay.html`。播放器需要網路連線與 WebGL。將時間軸滑桿拖曳到某個事件，再旋轉或縮放畫面以查看機器人的位置。
 
 ## 使用其他世界 \{#using-other-worlds\}
 按 **Worlds** 切換到另一個世界。用名稱搜尋世界，選取它，然後按 **Load world**。你也可以加入用[世界編輯器](/docs/tools/world-editor/)做的自己的世界。
@@ -109,6 +111,8 @@ Erebus v27 內附的世界有：
 
 ## Advanced setup \{#advanced-setup\}
 ![控制視窗的 Advanced setup 面板](../../../docs/getting-started/settings.png)
+
+預設會開啟 **Show head-up display** 和 **HTML replay recording**。Webots 的 HUD 顯示經過時間，Match Studio 顯示剩餘時間。
 
 ![Webots 中的得分和已用時間](../../../docs/getting-started/webots-hud.png)
 

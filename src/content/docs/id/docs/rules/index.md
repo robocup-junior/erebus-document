@@ -15,7 +15,7 @@ Robotmu dijatuhkan ke dalam labirin yang tidak dikenal, sendirian. Dalam 8 menit
 1. **Menjelajahi** labirin tanpa terjebak atau jatuh ke lubang.
 2. **Menemukan penanda dinding** (wall token), yaitu korban dan target kognitif di dinding, lalu melaporkan jenis masing-masing penanda.
 3. **Menjaga baterainya tetap terisi**, dengan berhenti di ubin kontak sebelum baterainya habis.
-4. **Memetakan** labirin, dan mengirim peta di akhir.
+4. **Memetakan** labirin, dan mengirim peta sebelum permainan berakhir.
 5. **Kembali** ke tempat ia mulai.
 
 Semua yang ada di bawah menjelaskan kelima tugas ini secara rinci. Kamu tidak perlu mengingat semuanya sekarang: kembali ke sini saat memprogram setiap bagian.
@@ -145,7 +145,7 @@ Tutorial [Baterai](/docs/programming/battery/) menunjukkan bagaimana programmu d
 Kurangnya kemajuan (lack of progress, LoP) terjadi saat:
 
 - Robot jatuh ke lubang.
-- Robot berada di lokasi yang sama selama 20 detik atau lebih (dipicu otomatis).
+- Robot berada di lokasi yang sama selama 20 detik waktu simulasi atau lebih (dipicu otomatis).
 - Wasit menentukan bahwa robot tidak diam, tetapi terjebak dalam urutan gerakan.
 - Robot memintanya sendiri secara otonom.
 - Dalam kasus lain, kapten tim boleh memintanya, dan wasit yang membuat keputusan akhir. Ini mungkin tidak berlaku, tergantung cara permainan dijalankan.

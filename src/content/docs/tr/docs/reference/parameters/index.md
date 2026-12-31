@@ -19,7 +19,7 @@ description: Saha ölçüleri, oyun süreleri, puan çarpanları, robot sınırl
 |---|---|
 | Oyun süresi | 8 dakika simülasyon zamanı |
 | Gerçek zaman | 10 dakika |
-| Otomatik ilerleme eksikliği | Sabit bir konumda 20 saniye kaldıktan sonra |
+| Otomatik ilerleme eksikliği | Sabit bir konumda simülasyon süresiyle 20 saniye kaldıktan sonra |
 | Duvar işareti bildirmek için durma süresi | En az 1 saniye |
 | Duvar işaretini bildirme mesafesi | Hem robotun merkezi hem gönderilen konum için yarım kare (6 cm) |
 | Batarya | Başlangıçta %100. Tekerleklerin hızına göre azalır; iki tekerlek tam hızdayken saniyede yaklaşık %1,25. |

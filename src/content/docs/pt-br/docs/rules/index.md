@@ -15,7 +15,7 @@ O seu robô é colocado sozinho em um labirinto desconhecido. Em 8 minutos, sem 
 1. **Explorar** o labirinto sem ficar preso nem cair em buracos.
 2. **Encontrar os marcadores nas paredes** (wall tokens), ou seja, as vítimas e os alvos cognitivos, e informar o que cada um é.
 3. **Manter a bateria carregada**, parando em um ladrilho de contato antes que ela acabe.
-4. **Mapear** o labirinto e enviar o mapa no final.
+4. **Mapear** o labirinto e enviar o mapa antes do fim da partida.
 5. **Voltar** para onde começou.
 
 Tudo o que vem a seguir explica essas cinco tarefas em detalhes. Você não precisa decorar tudo agora: volte aqui quando for programar cada parte.
@@ -145,7 +145,7 @@ O tutorial [Bateria](/docs/programming/battery/) mostra como seu programa pode l
 Uma falta de progresso (Lack of Progress, LoP) acontece quando:
 
 - O robô caiu em um buraco.
-- O robô fica em um mesmo lugar por 20 segundos ou mais (declarada automaticamente).
+- O robô fica em um mesmo lugar por 20 segundos de tempo simulado ou mais (declarada automaticamente).
 - O árbitro determina que o robô não está parado, mas preso em uma sequência de movimentos.
 - O próprio robô a declara de forma autônoma.
 - Em outros casos, o capitão da equipe pode pedi-la, e o árbitro toma a decisão final. Isso pode não se aplicar, dependendo de como a partida é executada.

@@ -5,15 +5,16 @@ description: Die Menschen, die Erebus entwickeln, und wo du sie findest.
 
 ## Kontakt {#get-in-touch}
 
-- [Discord](https://discord.com/invite/6FJxZxk): Stell Fragen und tausch dich mit anderen Teilnehmenden aus
-- [RoboCupJunior-Forum](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47): Regelklarstellungen, Fragen und ausgewählte Antworten
-- [RCJ Rescue Community-Website](https://rescue.rcj.cloud/): die neuesten Nachrichten aus Junior Rescue
-- [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html)
+| Was möchtest du wissen? | Anlaufstelle |
+| --- | --- |
+| Wertung und erlaubte Aktionen | Suche im [RoboCupJunior-Forum](https://junior.forum.robocup.org/c/robocupjunior-rescue/rescue-simulation/47) nach offiziellen Klarstellungen. Nenne bei neuen Fragen die Regelnummer. |
+| Controller und Übungswelten | Frag andere Teams auf [Erebus Discord](https://discord.com/invite/6FJxZxk). Beschreibe, was du ausprobiert hast und was passiert ist. |
+| Neuigkeiten und Fristen | Sieh auf der Seite [RoboCup 2027 – Rescue Simulation](https://rescue.rcj.cloud/events/2027/RoboCup2027/simulation/index.html) und auf der [RCJ Rescue Community-Website](https://rescue.rcj.cloud/) nach. |
 
 ## Problem melden {#report-a-problem}
 
-- [Fehlersuche](/docs/troubleshooting/) · [Fehler im Simulator](https://github.com/robocup-junior/erebus/issues)
-- [Fehler in der Dokumentation](https://github.com/robocup-junior/erebus-document/issues) · [Mitmachen](/docs/contributing/)
+- Beginne mit [Fehlersuche](/docs/troubleshooting/). Bleibt das Problem bestehen, melde es unter [Fehler im Simulator](https://github.com/robocup-junior/erebus/issues). Nenne Betriebssystem, Webots- und Erebus-Version, Welt, Schritte zum Nachstellen und Konsolenfehler.
+- Gib unter [Fehler in der Dokumentation](https://github.com/robocup-junior/erebus-document/issues) die URL, Sprache und fehlerhafte Stelle an. Wie du selbst Änderungen vorschlägst, erfährst du unter [Mitmachen](/docs/contributing/).
 
 ## Erebus-Plattform {#erebus-platform}
 
@@ -24,7 +25,6 @@ description: Die Menschen, die Erebus entwickeln, und wo du sie findest.
 - Gustavo Britez Alvarenga
 
 Seit 2020 haben die folgenden Personen zum Projekt beigetragen. Vielen Dank!
-
 
 - Alfred Roberts
 - Robbie Goldman

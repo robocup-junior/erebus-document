@@ -13,7 +13,7 @@ Ouvrez le monde, appuyez sur **Robot setup** dans la fenêtre de contrôle, et a
 Si la fenêtre de contrôle n’est pas affichée, faites un clic droit sur « DEF MAINSUPERVISOR Robot » dans le Scene Tree (arbre de scène) et choisissez « Show Robot Window ».
 
 ## Lancer votre programme {#execute-your-program}
-Ouvrez PowerShell. Vous le trouverez généralement dans la liste des applications.
+Ouvrez PowerShell depuis le menu Démarrer.
 
 Exécutez la commande suivante dans PowerShell, en remplaçant `<Your controller path>` par le chemin de votre programme contrôleur.
 

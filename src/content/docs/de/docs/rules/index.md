@@ -15,7 +15,7 @@ Dein Roboter wird allein in ein unbekanntes Labyrinth gesetzt. In 8 Minuten muss
 1. Das Labyrinth **erkunden**, ohne steckenzubleiben oder in Löcher zu fallen.
 2. **Die Wandmarkierungen finden**, also die Opfer und kognitiven Ziele an den Wänden, und melden, was jede davon ist.
 3. **Seinen Akku geladen halten**, indem er auf einer Kontaktkachel anhält, bevor der Akku leer ist.
-4. Das Labyrinth **kartieren** und die Karte am Ende senden.
+4. Das Labyrinth **kartieren** und die Karte vor Spielende senden.
 5. Dorthin **zurückkehren**, wo er gestartet ist.
 
 Alles Weitere erklärt diese fünf Aufgaben im Detail. Du musst dir jetzt nicht alles merken: Komm hierher zurück, wenn du den jeweiligen Teil programmierst.
@@ -145,7 +145,7 @@ Das Tutorial [Akku](/docs/programming/battery/) zeigt, wie dein Programm den Akk
 Ein fehlender Fortschritt (Lack of Progress, LoP) tritt ein, wenn:
 
 - der Roboter in ein Loch gefallen ist.
-- der Roboter 20 Sekunden oder länger an derselben Stelle bleibt (wird automatisch ausgelöst).
+- der Roboter 20 Sekunden Simulationszeit oder länger an derselben Stelle bleibt (wird automatisch ausgelöst).
 - der Schiedsrichter feststellt, dass der Roboter nicht stillsteht, aber in einer Bewegungsabfolge feststeckt.
 - der Roboter ihn selbstständig auslöst.
 - In anderen Fällen kann der Teamkapitän ihn beantragen, und der Schiedsrichter entscheidet endgültig. Das gilt je nach Ablauf des Spiels eventuell nicht.

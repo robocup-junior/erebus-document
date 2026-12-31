@@ -13,7 +13,7 @@ Buka world, tekan **Robot setup** di jendela kontrol, dan aktifkan **Remote mode
 Jika jendela kontrol tidak muncul, klik kanan "DEF MAINSUPERVISOR Robot" di Scene Tree, lalu pilih "Show Robot Window".
 
 ## Menjalankan programmu {#execute-your-program}
-Buka PowerShell. Biasanya kamu bisa menemukannya di daftar aplikasi.
+Buka PowerShell dari menu Start.
 
 Jalankan perintah berikut di PowerShell. Ganti `<Your controller path>` dengan path ke program controller-mu.
 

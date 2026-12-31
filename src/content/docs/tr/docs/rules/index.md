@@ -15,7 +15,7 @@ Robotun, bilinmeyen bir labirente tek başına bırakılır. 8 dakika içinde, s
 1. Sıkışmadan ya da çukurlara düşmeden labirenti **keşfetmek**.
 2. Duvarlardaki **duvar işaretlerini** (wall tokens), yani kazazedeleri ve bilişsel hedefleri **bulmak** ve her birinin ne olduğunu bildirmek.
 3. **Bataryasını dolu tutmak**: batarya bitmeden bir temas karesinde durmak.
-4. Labirentin **haritasını çıkarmak** ve haritayı sonunda göndermek.
+4. Labirentin **haritasını çıkarmak** ve haritayı oyun bitmeden önce göndermek.
 5. Başladığı yere **dönmek**.
 
 Aşağıdaki her şey bu beş görevi ayrıntılı olarak açıklar. Şimdi hepsini aklında tutman gerekmiyor: her bölümü programlarken buraya geri dön.
@@ -145,7 +145,7 @@ Robotun, motorlarının hızına bağlı olarak azalan bir bataryası vardır. B
 İlerleme eksikliği (lack of progress, LoP) şu durumlarda olur:
 
 - Robot bir çukura düştüğünde.
-- Robot 20 saniye ya da daha uzun süre sabit bir konumda kaldığında (otomatik olarak çağrılır).
+- Robot simülasyon süresiyle 20 saniye ya da daha uzun süre sabit bir konumda kaldığında (otomatik olarak çağrılır).
 - Hakem, robotun hareketsiz olmadığına ama bir hareket döngüsünde sıkıştığına karar verdiğinde.
 - Robot bunu kendisi çağırdığında.
 - Diğer durumlarda takım kaptanı bunu isteyebilir ve son kararı hakem verir. Oyunun nasıl yürütüldüğüne bağlı olarak bu geçerli olmayabilir.

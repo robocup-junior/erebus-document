@@ -19,7 +19,7 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 ## หน้าต่างควบคุม \{#the-control-window\}
 1. เปิด `game/worlds/world1.wbt` ใน Webots
-1. Webots จะเปิดหน้าต่างควบคุมของ Erebus (หน้าต่างหุ่นยนต์ของ Main Supervisor) ในเว็บเบราว์เซอร์ของคุณ ที่นี่คือที่ที่คุณโหลดโปรแกรมและรันเกม
+1. Webots จะเปิดหน้าต่างควบคุมของ Erebus (Match Studio) ในเว็บเบราว์เซอร์ของคุณ ที่นี่คือที่ที่คุณโหลดโปรแกรมและรันเกม
 
 ![หน้าต่างควบคุมของ Erebus](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 `maze.py` วิ่งด้วยความเร็วสูงสุดและไม่เคยเปลี่ยนแบตเตอรี่ ดังนั้นบน `world1.wbt` เกมจะจบภายในไม่ถึงสองนาทีด้วย `Battery depleted` คุณจะได้เรียนวิธีดูแลแบตเตอรี่ใน[แบตเตอรี่](/docs/programming/battery/)
 
-เมื่อจบเกม ข้อมูลเดียวกันจะถูกบันทึกในโฟลเดอร์ `game/logs` การแข่งขันยังถูกบันทึกเป็นรีเพลย์ 3 มิติแบบโต้ตอบได้ในโฟลเดอร์ `match-results` เปิด `recording/replay.html` ในเบราว์เซอร์เพื่อดูอีกครั้ง
+ก่อนกด **Reset** ให้ใช้ **Export CSV** เพื่อบันทึกเหตุการณ์ตามลำดับเวลา เวลาที่กำกับแต่ละเหตุการณ์นับจากเริ่มการแข่งขัน เมื่อกด **Reset** รายการจะถูกล้าง เมื่อจบเกม Erebus จะบันทึกล็อกไว้ใน `game/logs` ด้วย
+
+หากเปิด **HTML replay recording** ไว้ตามค่าเริ่มต้น ให้เปิด `recording/replay.html` ในโฟลเดอร์ของการแข่งขันใต้ `match-results` การเล่นซ้ำต้องใช้อินเทอร์เน็ตและ WebGL ลากตัวเลื่อนบนเส้นเวลาไปยังเหตุการณ์ที่สนใจ แล้วหมุนหรือซูมภาพเพื่อตรวจสอบตำแหน่งหุ่นยนต์
 
 ## การใช้โลกอื่น \{#using-other-worlds\}
 กด **Worlds** เพื่อเปลี่ยนไปใช้โลกอื่น ค้นหาโลกด้วยชื่อ เลือก แล้วกด **Load world** คุณยังเพิ่มโลกของคุณเองที่สร้างด้วย [World Editor](/docs/tools/world-editor/) ได้ด้วย
@@ -109,6 +111,8 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 ## Advanced setup \{#advanced-setup\}
 ![แผง Advanced setup ของหน้าต่างควบคุม](../../../docs/getting-started/settings.png)
+
+ค่าเริ่มต้นเปิดทั้ง **Show head-up display** และ **HTML replay recording** โดย HUD ใน Webots แสดงเวลาที่ผ่านไป ส่วน Match Studio แสดงเวลาที่เหลือ
 
 ![คะแนนและเวลาที่ผ่านไปใน Webots](../../../docs/getting-started/webots-hud.png)
 
