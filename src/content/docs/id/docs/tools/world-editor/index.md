@@ -10,7 +10,7 @@ Untuk itu, tersedia [Erebus World Editor](https://world.erebus.rcj.cloud/) darin
 
 ![Peta yang sudah jadi di World Editor](../../../../docs/tools/world-editor/overview.png)
 
-Jika kamu hanya membuat peta kecil untuk pengujian, apakah arenanya sesuai aturan atau tidak mungkin tidak terlalu penting. Namun, jika kamu berencana membuat arena kompetisi, bacalah [Aturan Simulasi](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf) resmi. Editor memeriksa petamu berdasarkan aturan selama kamu bekerja.
+Jika kamu hanya membuat peta kecil untuk pengujian, apakah arenanya sesuai aturan atau tidak mungkin tidak terlalu penting. Namun, jika kamu berencana membuat arena kompetisi, bacalah [Aturan Simulasi](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf) resmi. Editor memeriksa petamu berdasarkan aturan selama kamu bekerja.
 
 Editor ini punya panduan bawaan: tekan **Guide** di kanan bawah untuk pelajaran praktik yang membuat peta contoh (sekitar 15 menit), tur pengenalan layar, atau pelajaran tentang Room 4. Bahasa editor bisa diganti di sebelahnya.
 

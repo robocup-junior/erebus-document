@@ -8,19 +8,15 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. [공식 웹사이트](https://www.python.org/downloads/windows/)에서 64비트 **Python 3.10 이상**을 설치하세요. 설치하는 동안 Python이 PATH에 추가되도록 꼭 설정하세요.
+1. [공식 웹사이트](https://www.python.org/downloads/windows/)에서 64비트 **Python 3.10 이상**을 설치하세요. 설치하는 동안 Python이 PATH에 추가되도록 꼭 설정하세요. (`python --version`)
 
-   ![Python 설치 프로그램의 Add Python to PATH 옵션](../../../../docs/installation/windows/python-path.png)
-
-2. PowerShell을 열고 필요한 라이브러리를 설치하세요.
+2. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요. 압축을 푼 폴더에서 `requirements.txt`가 있는 위치에 터미널을 열고 다음 명령을 실행하세요.
 
    ```powershell
-   python -m pip install numpy termcolor requests overrides pillow opencv-python
+   python -m pip install -r requirements.txt
    ```
 
 3. [공식 저장소](https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a_setup.exe)에서 **Webots R2025a**를 설치하세요.
-
-4. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요.
 
 </Steps>
 

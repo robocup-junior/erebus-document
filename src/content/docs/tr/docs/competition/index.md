@@ -5,6 +5,10 @@ description: Bir RoboCupJunior Rescue Simulation yarışmasına hazırlanmak iç
 
 Bu sayfa, 2027 kurallarına göre uluslararası yarışma için bir kılavuzdur. Yerel ve bölgesel yarışmalar farklı olabilir, bu yüzden organizatörüne danış. Resmî [kurallar](/docs/rules/) her zaman geçerlidir.
 
+## Takım koşulları {#team-requirements}
+
+Uluslararası yarışmada takımlar 1 Temmuz 2027 tarihinde 14–19 yaşında olan 2 ila 4 öğrenciden oluşur. Her üye teknik bir görev üstlenmelidir. En az 19 yaşında kayıtlı en az bir mentor yarışmada bulunmalı ve ulaşılabilir olmalıdır.
+
 ## Zaman çizelgesi {#timeline}
 
 | Ne zaman | Ne |
@@ -24,6 +28,7 @@ Bu sayfa, 2027 kurallarına göre uluslararası yarışma için bir kılavuzdur.
 - [ ] Projeni tanıtan bir **video**.
 - [ ] **Sunucu-istemci videosu:** denetleyicini sunucu-istemci kurulumunda bir örnek harita üzerinde nasıl çalıştırdığını gösteren kısa bir video.
 - [ ] Mülakatlar için **kaynak kod** ve **web formu**.
+- [ ] Malzeme listesinin (BOM) nasıl teslim edileceğini kontrol et. Dış kaynakları, kullandığın üretken yapay zekâ araçlarını ve kullanım amaçlarını belirt. Düzenleme, dil bilgisi düzeltmesi ve İngilizceye çeviri bu kapsamın dışındadır.
 
 ## Yarışma kurulumu {#competition-setup}
 Oyunlar sunucu-istemci kurulumuyla yürütülür: organizatörler oyun sunucusunu çalıştırır ve bir RJ-45 soketi sağlar; programın ise kendi bilgisayarında çalışır. [Remote Controller](/docs/competition/remote-controller/) sayfasına bak.

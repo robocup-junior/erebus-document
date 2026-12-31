@@ -19,7 +19,7 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 ## コントロールウィンドウ \{#the-control-window\}
 1. Webots で `game/worlds/world1.wbt` を開きます。
-1. Webots が、Web ブラウザーで Erebus のコントロールウィンドウ（Main Supervisor のロボットウィンドウ）を開きます。ここでプログラムを読み込み、ゲームを実行します。
+1. Webots が、Web ブラウザーで Erebus のコントロールウィンドウ（Match Studio）を開きます。ここでプログラムを読み込み、ゲームを実行します。
 
 ![Erebus のコントロールウィンドウ](../../../docs/getting-started/control_window.png)
 
@@ -89,7 +89,9 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 `maze.py` は全速力で走り、バッテリーを交換しないので、`world1.wbt` では 2 分足らずで `Battery depleted` となってゲームが終わります。バッテリーの管理は[バッテリー](/docs/programming/battery/)で学びます。
 
-ゲームが終わると、同じ情報が `game/logs` フォルダーに保存されます。試合はインタラクティブな 3D リプレイとして `match-results` フォルダーにも保存されます。もう一度見るには、`recording/replay.html` をブラウザーで開きます。
+**Reset** を押すとイベント一覧が消えます。先に **Export CSV** を押して、古い順に並んだイベントを保存しましょう。時刻は試合開始からの経過時間です。ゲーム終了時には `game/logs` にもログが保存されます。
+
+**HTML replay recording** がオン（初期設定）なら、`match-results` 内の試合フォルダーから `recording/replay.html` を開きます。再生にはインターネット接続と WebGL が必要です。タイムラインをイベントの時刻に合わせ、視点を回転したり拡大したりしてロボットの位置を確認できます。
 
 ## ほかのワールドを使う \{#using-other-worlds\}
 **Worlds** を押すと、別のワールドに切り替えられます。名前でワールドを検索して選び、**Load world** を押します。[ワールドエディター](/docs/tools/world-editor/)で作った自分のワールドを追加することもできます。
@@ -109,6 +111,10 @@ Erebus v27 に含まれるワールドは次のとおりです。
 
 ## Advanced setup \{#advanced-setup\}
 ![コントロールウィンドウの Advanced setup パネル](../../../docs/getting-started/settings.png)
+
+初期設定では **Show head-up display** と **HTML replay recording** がオンです。Webots の画面上には経過時間が、Match Studio には残り時間が表示されます。
+
+![スコア、経過時間、チェックポイント到達を表示する Webots の HUD](../../../docs/getting-started/webots-hud.png)
 
 | 設定 | 用途 |
 |---|---|

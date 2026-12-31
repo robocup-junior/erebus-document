@@ -11,7 +11,7 @@ import PartOfRoboCupJunior from '@/components/PartOfRoboCupJunior.astro';
 import customizerScreenshot from '@/content/docs/docs/robot/customizer/customizer.png';
 import worldEditorScreenshot from '@/content/docs/docs/tools/world-editor/overview.png';
 import { copyright } from '@/data/copyright';
-import { downloadUrl as releaseZip, latestVersion } from '@/data/release';
+import { downloadUrl, latestVersion } from '@/data/release';
 import { versions } from '@/data/versions';
 import { localeCodes } from '@/i18n/locales.mjs';
 import { splitAround } from '@/i18n/utils';
@@ -26,7 +26,6 @@ const { t } = Astro.locals;
 const version = latestVersion;
 const rulesYear = '2027';
 const webots = versions.find((entry) => entry.current)?.webots;
-const downloadUrl = releaseZip(version);
 const [downloadBefore, downloadAfter] = splitAround(t, 'home.hero.download', 'version');
 
 // Hero clips, played in random order. Each is public/home/hero-<name>.mp4.

@@ -29,6 +29,8 @@ import CodeTabs from '@/components/CodeTabs.astro';
 ## 地図を確認する \{#reviewing-your-map\}
 コントロールウィンドウの **Save map** を押すと、地図がどのように採点されたかを確認できます。Erebus は結果を `match-results` にある試合の `map` フォルダーに保存し、ブラウザーで開きます。**Advanced setup** の **Automatic map result** を使うと、地図が評価されたらすぐに開きます。
 
+地図は **Reset を押す前に**保存してください。後から見直すには、試合フォルダーの `map/map-review.html` を開きます。リプレイの ZIP に地図は含まれないので、共有するときは `map` フォルダーも別に保存してください。
+
 ![例の地図の確認: すべてのセルが正しい](../../../../docs/programming/map-bonus/map-review.png)
 
 間違ったセルは赤く表示されます。セルをクリックすると、ロボットが送った値と正しい答えがわかります。**Save matrix** はロボットが送った地図を保存し、**Save PNG** は画像を保存します。

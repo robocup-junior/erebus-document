@@ -4,7 +4,7 @@ description: "RoboCupJunior Rescue Simulation 2027 규칙 요약: 경기장, 벽
 ---
 
 :::note
-이 페이지는 시작을 돕기 위한 요약이에요. 공식 규칙은 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf)뿐이에요. 이 요약은 2026-10-24에 마지막으로 갱신된 판을 따라요. 이 페이지와 공식 규칙이 다르면 공식 규칙이 적용돼요.
+이 페이지는 시작을 돕기 위한 요약이에요. 공식 규칙은 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf)뿐이에요. 이 요약은 2026-12-22에 마지막으로 갱신된 판을 따라요. 이 페이지와 공식 규칙이 다르면 공식 규칙이 적용돼요.
 
 규칙의 수정 사항과 보충 설명은 [공식 RoboCupJunior 포럼](https://junior.forum.robocup.org/)에 올라와요. 확인하는 것은 각 팀의 책임이에요.
 :::
@@ -123,6 +123,8 @@ description: "RoboCupJunior Rescue Simulation 2027 규칙 요약: 경기장, 벽
 - 팀은 주최 측이 제공하는 로봇 모델을 사용하며, **3000**의 예산 안에서 [Robot Customizer](https://robot.erebus.rcj.cloud/)로 커스터마이즈할 수 있어요. [로봇](/docs/robot/)을 참고하세요.
 - 로봇은 GPS, 컬러 센서, 거리 센서, RGB 카메라, 라이다, 자이로스코프, 가속도계를 사용할 수 있어요.
 - 시뮬레이션 센서에는 현실적인 노이즈가 있어요. 프로그램은 노이즈에 강해야 하며, 대회에서 주최 측은 노이즈 수준을 바꾸지 않아요.
+- 로봇은 자율적이어야 해요. 각 팀은 경기장에 로봇 한 대를 둬요.
+- 사전 매핑은 금지예요. 경기장과 벽 토큰의 위치 모두 해당하며, 알려진 위치를 바탕으로 미리 정해 둔 움직임도 포함돼요. 위반하면 그 라운드에서 즉시 실격돼요.
 
 ### 배터리 {#the-battery}
 로봇에는 모터 속도에 따라 줄어드는 배터리가 있어요. 배터리 잔량은 제어 창의 타이머 위에 표시돼요. 규칙은 정확한 소모율을 알려 주지 않아요. 팀이 테스트로 그 동작을 알아내야 해요.
@@ -132,8 +134,6 @@ description: "RoboCupJunior Rescue Simulation 2027 규칙 요약: 경기장, 벽
 - 배터리가 다 떨어지면 게임이 끝나요.
 
 [배터리](/docs/programming/battery/) 튜토리얼에서 프로그램이 배터리 잔량을 읽고 배터리를 교체하는 방법을 보여 줘요.
-- 로봇은 자율적이어야 해요. 각 팀은 경기장에 로봇 한 대를 둬요.
-- 사전 매핑은 금지예요. 경기장과 벽 토큰의 위치 모두 해당하며, 알려진 위치를 바탕으로 미리 정해 둔 움직임도 포함돼요. 위반하면 그 라운드에서 즉시 실격돼요.
 
 ## 게임 진행 {#playing-a-game}
 - 게임은 **시뮬레이션 시간 8분** 동안 진행돼요. 두 번째 타이머는 **10분** 제한으로 실제 시간에 따라 흘러요. 둘 중 어느 타이머든 다 되면 게임이 끝나요.

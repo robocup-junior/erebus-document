@@ -19,7 +19,7 @@ description: Sizes of the field, game times, scoring multipliers, robot limits a
 |---|---|
 | Game time | 8 minutes of simulated time |
 | Real-world time | 10 minutes |
-| Automatic lack of progress | After 20 seconds in a fixed location |
+| Automatic lack of progress | After 20 seconds of simulated time in a fixed location |
 | Stop time to report a wall token | At least 1 second |
 | Distance to report a wall token | Half a tile (6 cm), for both the centre of the robot and the position sent |
 | Battery | 100% at the start. It drains with the speed of the wheels, about 1.25% per second with two wheels at full speed. |

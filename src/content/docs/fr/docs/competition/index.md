@@ -5,6 +5,10 @@ description: Une liste de vérification pour être prêt pour une compétition R
 
 Cette page est un guide pour la compétition internationale selon les règles 2027. Les compétitions locales et régionales peuvent être différentes : renseignez-vous auprès de vos organisateurs. Les [règles](/docs/rules/) officielles s’appliquent toujours.
 
+## Composition de l’équipe {#team-requirements}
+
+Au championnat international, chaque équipe compte 2 à 4 élèves de 14 à 19 ans au 1er juillet 2027. Chacun doit jouer un rôle technique. Au moins un mentor inscrit de 19 ans ou plus doit être présent et joignable.
+
 ## Calendrier {#timeline}
 
 | Quand | Quoi |
@@ -24,6 +28,7 @@ Les modèles et les grilles d’évaluation se trouvent sur le [site de la commu
 - [ ] **Vidéo** présentant votre projet.
 - [ ] **Vidéo serveur-client :** une courte vidéo montrant comment vous lancez votre contrôleur sur une carte d’exemple dans la configuration serveur-client.
 - [ ] **Code source** et **formulaire web** pour les entretiens.
+- [ ] Vérifie comment remettre la liste des composants (BOM). Cite les sources externes et précise quels outils d’IA générative tu as utilisés et à quelles fins. La révision, la correction grammaticale et la traduction vers l’anglais sont exemptées.
 
 ## Configuration de la compétition {#competition-setup}
 Les parties se déroulent en configuration serveur-client : les organisateurs font tourner le serveur de jeu et fournissent une prise RJ-45, et votre programme s’exécute sur votre ordinateur. Consultez [Remote Controller](/docs/competition/remote-controller/).

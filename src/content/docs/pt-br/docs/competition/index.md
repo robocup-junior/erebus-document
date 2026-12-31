@@ -5,6 +5,10 @@ description: Uma lista de verificação para se preparar para uma competição d
 
 Esta página é um guia para a competição internacional com as regras de 2027. As competições locais e regionais podem ser diferentes, então confirme com a organização. As [regras](/docs/rules/) oficiais sempre valem.
 
+## Requisitos da equipe {#team-requirements}
+
+Na competição internacional, cada equipe tem de 2 a 4 estudantes com idade entre 14 e 19 anos em 1º de julho de 2027. Cada integrante deve ter uma função técnica. Pelo menos um mentor inscrito com 19 anos ou mais deve comparecer e estar acessível.
+
 ## Cronograma {#timeline}
 
 | Quando | O quê |
@@ -24,6 +28,7 @@ Os modelos e os critérios de avaliação estão no [site da comunidade RCJ Resc
 - [ ] **Vídeo** apresentando o seu projeto.
 - [ ] **Vídeo servidor-cliente:** um vídeo curto mostrando como você executa seu controlador em um mapa de exemplo na configuração servidor-cliente.
 - [ ] **Código-fonte** e o **formulário web** das entrevistas.
+- [ ] Confira como enviar a lista de materiais (BOM). Cite as fontes externas e informe quais ferramentas de IA generativa usou e para quê. Edição, correção gramatical e tradução para o inglês estão dispensadas.
 
 ## Configuração da competição {#competition-setup}
 As partidas rodam em uma configuração servidor-cliente: os organizadores rodam o servidor da partida e fornecem uma tomada RJ-45, e o seu programa roda no seu computador. Veja [Remote Controller](/docs/competition/remote-controller/).

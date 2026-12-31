@@ -10,12 +10,10 @@ Führe zuerst den Spielserver und dein Controller-Programm auf demselben Compute
 Öffne die Welt, drücke im Steuerfenster auf **Robot setup** und schalte **Remote mode** ein. Lade vorher deinen Roboter unter **Robot JSON**, falls du einen eigenen Roboter hast.  
 ![Remote mode, eingeschaltet in Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Wenn das Steuerfenster nicht angezeigt wird, klicke im Scene Tree mit der rechten Maustaste auf „DEF MAINSUPERVISOR Robot“ und wähle „Show Robot Window“.  
-![Die Option Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Wenn das Steuerfenster nicht angezeigt wird, klicke im Scene Tree mit der rechten Maustaste auf „DEF MAINSUPERVISOR Robot“ und wähle „Show Robot Window“.
 
 ## Dein Programm ausführen {#execute-your-program}
-Öffne PowerShell. Du findest die PowerShell normalerweise in der Liste der Apps.  
-![PowerShell in der Liste der Apps](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+Öffne PowerShell. Du findest die PowerShell normalerweise in der Liste der Apps.
 
 Führe den folgenden Befehl in PowerShell aus. Ersetze dabei `<Your controller path>` durch den Pfad zu deinem Controller-Programm.
 
@@ -23,8 +21,7 @@ Führe den folgenden Befehl in PowerShell aus. Ersetze dabei `<Your controller p
 
 Wenn der Befehl nicht gefunden wird, verwende seinen vollständigen Pfad, standardmäßig `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-Wenn du den Pfad zu deinem Controller-Programm nicht kennst, zieh die Datei per Drag-and-drop in das PowerShell-Fenster. Ihr Pfad wird dann automatisch eingefügt.  
-![Eine Datei in das PowerShell-Fenster ziehen](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Wenn du den Pfad zu deinem Controller-Programm nicht kennst, zieh die Datei per Drag-and-drop in das PowerShell-Fenster. Ihr Pfad wird dann automatisch eingefügt.
 
 Drücke dann die Eingabetaste, um den Befehl auszuführen. Der Controller verbindet sich mit Webots und wartet, bis das Spiel beginnt.
 

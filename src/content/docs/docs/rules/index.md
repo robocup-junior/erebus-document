@@ -4,7 +4,7 @@ description: "A summary of the RoboCupJunior Rescue Simulation 2027 rules: the f
 ---
 
 :::note
-This page is a summary to help you get started. The only official rules are the [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). This summary follows the version last updated on 2026-10-24. If this page and the official rules differ, the official rules apply.
+This page is a summary to help you get started. The only official rules are the [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). This summary follows the version last updated on 2026-12-22. If this page and the official rules differ, the official rules apply.
 
 Corrections and clarifications are posted on the [official RoboCupJunior Forum](https://junior.forum.robocup.org/). It is the responsibility of each team to check them.
 :::
@@ -15,7 +15,7 @@ Your robot is dropped into an unknown maze, alone. In 8 minutes, with no help fr
 1. **Explore** the maze without getting stuck or falling into holes.
 2. **Find the wall tokens**, the victims and cognitive targets on the walls, and report what each one is.
 3. **Keep its battery charged**, by stopping on a contact tile before it runs out.
-4. **Map** the maze, and send the map at the end.
+4. **Map** the maze, and submit the map before the game ends.
 5. **Return** to where it started.
 
 Everything below explains these five jobs in detail. You do not need to remember it all now: come back to it as you program each part.
@@ -123,6 +123,8 @@ The [Wall Tokens tutorial](/docs/programming/wall-tokens/) shows how to read a t
 - Teams use the robot model provided by the organizers, and may customize it with the [Robot Customizer](https://robot.erebus.rcj.cloud/) within a budget of **3000**. See [The Robot](/docs/robot/).
 - The robot can use a GPS, a colour sensor, distance sensors, RGB cameras, a LiDAR, a gyroscope and an accelerometer.
 - The simulated sensors have realistic noise. Your program must be robust to it, and organizers will not change the noise levels for the competition.
+- Robots must be autonomous. Each team has one robot in the field.
+- Pre-mapping is prohibited: this covers both the field and the location of wall tokens, including movements predefined from known positions. It results in immediate disqualification from the round.
 
 ### The battery
 The robot has a battery that drains depending on the speed of its motors. The battery level is shown in the control window, above the timers. The rules do not give the exact rate: teams are expected to find out how it behaves by testing.
@@ -132,8 +134,6 @@ The robot has a battery that drains depending on the speed of its motors. The ba
 - If the battery runs out, the game ends.
 
 The [Battery](/docs/programming/battery/) tutorial shows how your program can read the battery level and replace it.
-- Robots must be autonomous. Each team has one robot in the field.
-- Pre-mapping is prohibited: this covers both the field and the location of wall tokens, including movements predefined from known positions. It results in immediate disqualification from the round.
 
 ## Playing a game
 - A game lasts **8 minutes of simulated time**. A second timer runs in real time with a limit of **10 minutes**. The game ends when either timer expires.
@@ -145,7 +145,7 @@ The [Battery](/docs/programming/battery/) tutorial shows how your program can re
 A lack of progress (LoP) occurs when:
 
 - The robot has fallen into a hole.
-- The robot stays in a fixed location for 20 seconds or more (called automatically).
+- The robot stays in a fixed location for 20 seconds or more of simulated time (called automatically).
 - The referee determines that the robot is not static, but stuck in a motion sequence.
 - The robot calls it autonomously.
 - In other cases, the team captain may ask for it, and the referee makes the final decision. This may not apply, depending on how the game is executed.

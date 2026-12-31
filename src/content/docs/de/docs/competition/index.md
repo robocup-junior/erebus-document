@@ -5,6 +5,10 @@ description: Eine Checkliste, um dich auf einen Wettbewerb in RoboCupJunior Resc
 
 Diese Seite ist ein Leitfaden für den internationalen Wettbewerb nach den Regeln von 2027. Lokale und regionale Wettbewerbe können abweichen, also frag bei deinen Organisatoren nach. Die offiziellen [Regeln](/docs/rules/) gelten immer.
 
+## Teamvoraussetzungen {#team-requirements}
+
+Bei der WM besteht ein Team aus 2 bis 4 Jugendlichen, die am 1. Juli 2027 zwischen 14 und 19 Jahre alt sind. Alle übernehmen eine technische Aufgabe. Mindestens ein registrierter Junior Mentor ab 19 Jahren muss vor Ort erreichbar sein.
+
 ## Zeitplan {#timeline}
 
 | Wann | Was |
@@ -24,6 +28,7 @@ Vorlagen und Bewertungsbögen findest du auf der [RCJ Rescue Community-Website](
 - [ ] **Video**, das dein Projekt vorstellt.
 - [ ] **Server-Client-Video:** ein kurzes Video, das zeigt, wie du deinen Controller auf einer Beispielkarte im Server-Client-Setup ausführst.
 - [ ] **Quellcode** und das **Webformular** für die Interviews.
+- [ ] Kläre mit der Organisation, wie die Stückliste (BOM) einzureichen ist. Nenne externe Quellen und gib an, welche generativen KI-Tools du wofür verwendet hast. Reine Textbearbeitung, Grammatikkorrektur und Übersetzung ins Englische sind ausgenommen.
 
 ## Setup beim Wettbewerb {#competition-setup}
 Die Spiele laufen in einem Server-Client-Setup: Die Organisatoren betreiben den Spielserver und stellen eine RJ-45-Buchse bereit, und dein Programm läuft auf deinem Computer. Siehe [Remote Controller](/docs/competition/remote-controller/).

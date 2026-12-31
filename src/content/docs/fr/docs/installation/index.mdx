@@ -4,6 +4,7 @@ description: "Ce qu’il faut pour faire tourner Erebus v27 : Webots R2025a, Pyt
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DownloadErebus from '@/components/DownloadErebus.astro';
 import { latestVersion } from '@/data/release';
 
 ## Logiciels nécessaires \{#software-requirements\}
@@ -22,11 +23,13 @@ Le système de simulation se compose de trois éléments, que vous devez install
 * Carte graphique : NVIDIA ou AMD compatible OpenGL 3.3, avec 512 Mo de mémoire
 
 ## Bibliothèques Python \{#python-libraries\}
-Erebus a besoin des bibliothèques Python ci-dessous. La plupart sont installées automatiquement à son démarrage, mais **pas OpenCV** : vous devez l’installer vous-même. Le guide de chaque système d’exploitation inclut cette étape. Le fichier `requirements.txt` du dossier d’Erebus indique les versions avec lesquelles Erebus a été testé.
+Téléchargez <DownloadErebus /> et décompressez-le. Ouvre un terminal dans le dossier extrait contenant `requirements.txt` et exécute les commandes suivantes.
 
 ```bash
-python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+python3 -m pip install -r requirements.txt
 ```
+
+Windows (PowerShell) — `python -m pip install -r requirements.txt`
 
 ## Choisissez votre système d’exploitation \{#choose-your-operating-system\}
 

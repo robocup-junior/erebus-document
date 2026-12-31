@@ -10,7 +10,7 @@ For this, there is the online [Erebus World Editor](https://world.erebus.rcj.clo
 
 ![A finished map in the World Editor](./overview.png)
 
-If you are only building small maps for testing, whether the field follows the rules probably does not matter much. But if you plan to build a competition field, read the official [Simulation Rules](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). The editor checks your map against the rules while you work.
+If you are only building small maps for testing, whether the field follows the rules probably does not matter much. But if you plan to build a competition field, read the official [Simulation Rules](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). The editor checks your map against the rules while you work.
 
 The editor has a built-in guide: press **Guide** at the bottom right for a hands-on lesson that makes a sample map (about 15 minutes), a tour of the screen, or a lesson on Room 4. The language of the editor can be changed next to it.
 

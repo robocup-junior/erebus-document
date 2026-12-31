@@ -8,23 +8,27 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. Open the terminal, and install pip and the required libraries:
+1. Install pip and the virtual environment tools.
 
    ```bash
-   sudo apt install python3-pip
-   python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+   sudo apt install python3-pip python3-venv
    ```
 
-   On Ubuntu 24.04, pip refuses to install libraries into the Python of the system, with an `externally-managed-environment` error. Add `--break-system-packages` to the second command, or install the libraries in a [virtual environment](https://docs.python.org/3/library/venv.html) and set its Python in the Webots preferences.
+2. Download <DownloadErebus /> and extract it. Open a terminal in the extracted folder containing `requirements.txt` and run the following commands.
 
-2. Download and install **Webots R2025a**:
+   ```bash
+   python3 -m venv .venv
+   .venv/bin/python -m pip install -r requirements.txt
+   ```
+
+3. Download and install **Webots R2025a**:
 
    ```bash
    wget https://github.com/cyberbotics/webots/releases/download/R2025a/webots_2025a_amd64.deb
    sudo apt install ./webots_2025a_amd64.deb
    ```
 
-3. Download <DownloadErebus /> and unzip it.
+   In Webots, set **Tools > Preferences > Python command** to the absolute path of `.venv/bin/python` in the extracted folder.
 
 </Steps>
 
@@ -36,7 +40,7 @@ Open the world from the terminal, changing the path to your Erebus folder:
 webots ~/EREBUS_FOLDER/game/worlds/world1.wbt
 ```
 
-Webots opens the Erebus control window in your web browser. The first time, Erebus installs some Python libraries and prepares the robot model, which may take a while. It is ready when the window shows **Ready** and the 08:00 game timer:
+Webots opens the Erebus control window in your web browser. The first time, Erebus prepares the robot model, which may take a while. It is ready when the window shows **Ready** and the 08:00 game timer:
 
 ![The Erebus control window, ready to start](../control-window-ready.png)
 

@@ -8,19 +8,15 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. [公式サイト](https://www.python.org/downloads/windows/)から 64 ビット版の **Python 3.10 以降** をインストールします。インストール中に、Python が PATH に追加されるようにしてください。
+1. [公式サイト](https://www.python.org/downloads/windows/)から 64 ビット版の **Python 3.10 以降** をインストールします。インストール中に、Python が PATH に追加されるようにしてください。新しい PowerShell ウィンドウで `python --version` を実行し、3.10 以降と表示されることを確認します。
 
-   ![Python インストーラーの Add Python to PATH オプション](../../../../docs/installation/windows/python-path.png)
-
-2. PowerShell を開き、必要なライブラリをインストールします。
+2. <DownloadErebus /> をダウンロードして展開します。`requirements.txt` があるフォルダーで PowerShell を開き、次のコマンドを実行します。
 
    ```powershell
-   python -m pip install numpy termcolor requests overrides pillow opencv-python
+   python -m pip install -r requirements.txt
    ```
 
 3. [公式リポジトリ](https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a_setup.exe)から **Webots R2025a** をインストールします。
-
-4. <DownloadErebus /> をダウンロードして展開します。
 
 </Steps>
 
@@ -28,7 +24,7 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 ワールドファイル `game/worlds/world1.wbt` をダブルクリックして、Webots で開きます。
 
-Webots が、Web ブラウザーで Erebus のコントロールウィンドウを開きます。初回は Erebus がいくつかの Python ライブラリをインストールし、ロボットモデルを準備するので、少し時間がかかることがあります。ウィンドウに **Ready** と 08:00 のゲームタイマーが表示されたら準備完了です。
+Webots が、Web ブラウザーで Erebus のコントロールウィンドウを開きます。初回は Erebus がロボットモデルを準備するので、少し時間がかかることがあります。ウィンドウに **Ready** と 08:00 のゲームタイマーが表示されたら準備完了です。
 
 ![開始準備ができた Erebus のコントロールウィンドウ](../../../../docs/installation/windows/../control-window-ready.png)
 

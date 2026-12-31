@@ -4,7 +4,7 @@ description: "Un resumen de las reglas de RoboCupJunior Rescue Simulation 2027: 
 ---
 
 :::note
-Esta página es un resumen para ayudarte a empezar. Las únicas reglas oficiales son las [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Este resumen sigue la versión actualizada el 2026-10-24. Si esta página y las reglas oficiales difieren, se aplican las reglas oficiales.
+Esta página es un resumen para ayudarte a empezar. Las únicas reglas oficiales son las [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Este resumen sigue la versión actualizada el 2026-12-22. Si esta página y las reglas oficiales difieren, se aplican las reglas oficiales.
 
 Las correcciones y aclaraciones se publican en el [foro oficial de RoboCupJunior](https://junior.forum.robocup.org/). Es responsabilidad de cada equipo consultarlas.
 :::
@@ -123,6 +123,8 @@ El [tutorial de marcas en las paredes](/docs/programming/wall-tokens/) muestra c
 - Los equipos usan el modelo de robot que proporcionan los organizadores, y pueden personalizarlo con el [Robot Customizer](https://robot.erebus.rcj.cloud/) dentro de un presupuesto de **3000**. Consulta [El robot](/docs/robot/).
 - El robot puede usar un GPS, un sensor de color, sensores de distancia, cámaras RGB, un LiDAR, un giroscopio y un acelerómetro.
 - Los sensores simulados tienen un ruido realista. Tu programa debe tolerarlo, y los organizadores no cambiarán los niveles de ruido para la competición.
+- Los robots deben ser autónomos. Cada equipo tiene un robot en el campo.
+- Está prohibido mapear de antemano: esto incluye tanto el campo como la ubicación de las marcas en las paredes, así como los movimientos predefinidos a partir de posiciones conocidas. Supone la descalificación inmediata de la ronda.
 
 ### La batería {#the-battery}
 El robot tiene una batería que se descarga según la velocidad de sus motores. El nivel de la batería se muestra en la ventana de control, encima de los temporizadores. Las reglas no indican el ritmo exacto: se espera que los equipos descubran su comportamiento con pruebas.
@@ -132,8 +134,6 @@ El robot tiene una batería que se descarga según la velocidad de sus motores. 
 - Si la batería se agota, la partida termina.
 
 El tutorial [Batería](/docs/programming/battery/) muestra cómo tu programa puede leer el nivel de la batería y reemplazarla.
-- Los robots deben ser autónomos. Cada equipo tiene un robot en el campo.
-- Está prohibido mapear de antemano: esto incluye tanto el campo como la ubicación de las marcas en las paredes, así como los movimientos predefinidos a partir de posiciones conocidas. Supone la descalificación inmediata de la ronda.
 
 ## Jugar una partida {#playing-a-game}
 - Una partida dura **8 minutos de tiempo simulado**. Un segundo temporizador corre en tiempo real con un límite de **10 minutos**. La partida termina cuando se acaba cualquiera de los dos.

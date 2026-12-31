@@ -4,7 +4,7 @@ description: "RoboCupJunior Rescue Simulation 2027 規則摘要：場地、牆�
 ---
 
 :::note
-本頁是幫助你入門的摘要。唯一的正式規則是 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf)。本摘要依據 2026-10-24 更新的版本。如果本頁與正式規則不同，以正式規則為準。
+本頁是幫助你入門的摘要。唯一的正式規則是 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf)。本摘要依據 2026-12-22 更新的版本。如果本頁與正式規則不同，以正式規則為準。
 
 更正和規則釐清會公布在[官方 RoboCupJunior 論壇](https://junior.forum.robocup.org/)上。查看這些內容是每支隊伍的責任。
 :::
@@ -123,6 +123,8 @@ description: "RoboCupJunior Rescue Simulation 2027 規則摘要：場地、牆�
 - 各隊使用主辦單位提供的機器人模型，並可以在 **3000** 的預算內用 [Robot Customizer](https://robot.erebus.rcj.cloud/) 自訂。請參閱[取得機器人](/docs/robot/)。
 - 機器人可以使用 GPS、顏色感測器、距離感測器、RGB 攝影機、光達（LiDAR）、陀螺儀和加速度計。
 - 模擬的感測器具有接近真實的雜訊。你的程式必須能夠應付雜訊，而主辦單位不會在比賽時改變雜訊程度。
+- 機器人必須是自主的。每隊在場地上有一台機器人。
+- 禁止預先建圖：這包括場地和牆上標記的位置，也包括根據已知位置預先設定的移動。違反者會立即被取消該輪的資格。
 
 ### 電池 {#the-battery}
 機器人有一顆電池，會依馬達的速度消耗。電池電量顯示在控制視窗中計時器的上方。規則沒有給出確切的消耗速度：各隊需要透過測試來了解它的特性。
@@ -132,8 +134,6 @@ description: "RoboCupJunior Rescue Simulation 2027 規則摘要：場地、牆�
 - 電池用完時，比賽結束。
 
 [電池](/docs/programming/battery/)教學說明了程式如何讀取電池電量並更換電池。
-- 機器人必須是自主的。每隊在場地上有一台機器人。
-- 禁止預先建圖：這包括場地和牆上標記的位置，也包括根據已知位置預先設定的移動。違反者會立即被取消該輪的資格。
 
 ## 進行一場比賽 {#playing-a-game}
 - 一場比賽持續 **8 分鐘的模擬時間**。另一個計時器以實際時間計算，上限是 **10 分鐘**。任一個計時器到期時，比賽就會結束。

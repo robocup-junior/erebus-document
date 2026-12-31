@@ -10,12 +10,10 @@ description: Remote Controller'ın Windows'ta nasıl kurulacağı.
 Dünyayı aç, kontrol penceresinde **Robot setup** düğmesine bas ve **Remote mode** seçeneğini aç. Özel bir robotun varsa önce onu **Robot JSON** altından yükle.  
 ![Robot setup içinde açılmış Remote mode](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Kontrol penceresi görünmüyorsa Scene Tree'de "DEF MAINSUPERVISOR Robot" öğesine sağ tıkla ve "Show Robot Window" seçeneğini seç.  
-![Show Robot Window seçeneği](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Kontrol penceresi görünmüyorsa Scene Tree'de "DEF MAINSUPERVISOR Robot" öğesine sağ tıkla ve "Show Robot Window" seçeneğini seç.
 
 ## Programını çalıştır {#execute-your-program}
-PowerShell'i aç. Genellikle uygulamalar listesinde bulabilirsin.  
-![Uygulamalar listesinde PowerShell](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+PowerShell'i aç. Genellikle uygulamalar listesinde bulabilirsin.
 
 PowerShell'de, `<Your controller path>` yerine denetleyici programının yolunu yazarak aşağıdaki komutu çalıştır.
 
@@ -23,8 +21,7 @@ PowerShell'de, `<Your controller path>` yerine denetleyici programının yolunu 
 
 Komut bulunamazsa komutun tam yolunu kullan; varsayılan yol `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe` şeklindedir.
 
-Denetleyici programının yolunu bilmiyorsan dosyayı PowerShell penceresine sürükleyip bırak; yolu otomatik olarak doldurulur.  
-![Bir dosyayı PowerShell penceresine sürükleme](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Denetleyici programının yolunu bilmiyorsan dosyayı PowerShell penceresine sürükleyip bırak; yolu otomatik olarak doldurulur.
 
 Ardından komutu çalıştırmak için Enter'a bas. Denetleyici Webots'a bağlanır ve oyun başlayana kadar bekler.
 

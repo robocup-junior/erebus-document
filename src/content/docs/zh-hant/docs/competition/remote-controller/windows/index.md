@@ -10,12 +10,10 @@ description: 如何在 Windows 上設定 Remote Controller。
 開啟世界，在控制視窗中按 **Robot setup**，然後開啟 **Remote mode**。如果你有自訂機器人，請先在 **Robot JSON** 下載入它。  
 ![在 Robot setup 中開啟的 Remote mode](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-如果沒有顯示控制視窗，請在 Scene Tree（場景樹）中的「DEF MAINSUPERVISOR Robot」上按右鍵，然後選擇「Show Robot Window」。  
-![Show Robot Window 選項](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+如果沒有顯示控制視窗，請在 Scene Tree（場景樹）中的「DEF MAINSUPERVISOR Robot」上按右鍵，然後選擇「Show Robot Window」。
 
 ## 執行你的程式 {#execute-your-program}
-開啟 PowerShell。通常可以在應用程式清單中找到它。  
-![應用程式清單中的 PowerShell](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+開啟 PowerShell。通常可以在應用程式清單中找到它。
 
 在 PowerShell 中執行以下指令，把 `<Your controller path>` 換成你的控制器程式的路徑。
 
@@ -23,8 +21,7 @@ description: 如何在 Windows 上設定 Remote Controller。
 
 如果找不到這個指令，請使用它的完整路徑，預設為 `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`。
 
-如果你不知道控制器程式的路徑，請把檔案拖放到 PowerShell 視窗中，它的路徑就會自動填入。  
-![把檔案拖進 PowerShell 視窗](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+如果你不知道控制器程式的路徑，請把檔案拖放到 PowerShell 視窗中，它的路徑就會自動填入。
 
 然後按下 Enter 執行指令。控制器會連接到 Webots，並等待比賽開始。
 

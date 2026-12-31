@@ -18,7 +18,7 @@ Erebus v27 は 2027 年ルールを実装しています。v26 から移行す�
 | Webots | R2023b | **R2025a** |
 | Python | 3.9 以降 | 3.10 以降 |
 
-Erebus v27 のコントロールウィンドウの使い方は、[初めての実行](/docs/getting-started/)で説明しています。
+[初めての実行](/docs/getting-started/)では、Match Studio でバッテリー残量と試合のイベントを確認し、イベントを CSV に保存する方法や 3D リプレイを再生する方法を紹介します。
 
 ## プログラムを更新する {#updating-your-program}
 

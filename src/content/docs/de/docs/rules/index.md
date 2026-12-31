@@ -4,7 +4,7 @@ description: "Eine Zusammenfassung der Regeln der RoboCupJunior Rescue Simulatio
 ---
 
 :::note
-Diese Seite ist eine Zusammenfassung für den Einstieg. Die einzigen offiziellen Regeln sind die [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Diese Zusammenfassung folgt der Fassung vom 2026-10-24. Wenn sich diese Seite und die offiziellen Regeln unterscheiden, gelten die offiziellen Regeln.
+Diese Seite ist eine Zusammenfassung für den Einstieg. Die einzigen offiziellen Regeln sind die [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Diese Zusammenfassung folgt der Fassung vom 2026-12-22. Wenn sich diese Seite und die offiziellen Regeln unterscheiden, gelten die offiziellen Regeln.
 
 Korrekturen und Klarstellungen werden im [offiziellen RoboCupJunior-Forum](https://junior.forum.robocup.org/) veröffentlicht. Jedes Team ist selbst dafür verantwortlich, sie zu prüfen.
 :::
@@ -123,6 +123,8 @@ Das [Tutorial zu Wandmarkierungen](/docs/programming/wall-tokens/) zeigt, wie du
 - Die Teams verwenden das von den Organisatoren bereitgestellte Robotermodell und können es mit dem [Robot Customizer](https://robot.erebus.rcj.cloud/) im Rahmen eines Budgets von **3000** anpassen. Siehe [Roboter besorgen](/docs/robot/).
 - Der Roboter kann ein GPS, einen Farbsensor, Abstandssensoren, RGB-Kameras, ein Lidar, ein Gyroskop und einen Beschleunigungssensor verwenden.
 - Die simulierten Sensoren haben realistisches Rauschen. Dein Programm muss damit zurechtkommen, und die Organisatoren ändern die Rauschpegel für den Wettbewerb nicht.
+- Roboter müssen autonom sein. Jedes Team hat einen Roboter auf dem Spielfeld.
+- Vorab-Kartierung ist verboten: Das gilt sowohl für das Spielfeld als auch für die Position der Wandmarkierungen, einschließlich vordefinierter Bewegungen von bekannten Positionen aus. Sie führt zur sofortigen Disqualifikation für die Runde.
 
 ### Der Akku {#the-battery}
 Der Roboter hat einen Akku, der sich je nach Geschwindigkeit seiner Motoren entlädt. Der Akkustand wird im Steuerfenster über den Timern angezeigt. Die Regeln nennen die genaue Rate nicht: Von den Teams wird erwartet, dass sie sein Verhalten durch Tests herausfinden.
@@ -132,8 +134,6 @@ Der Roboter hat einen Akku, der sich je nach Geschwindigkeit seiner Motoren entl
 - Ist der Akku leer, endet das Spiel.
 
 Das Tutorial [Akku](/docs/programming/battery/) zeigt, wie dein Programm den Akkustand lesen und den Akku austauschen kann.
-- Roboter müssen autonom sein. Jedes Team hat einen Roboter auf dem Spielfeld.
-- Vorab-Kartierung ist verboten: Das gilt sowohl für das Spielfeld als auch für die Position der Wandmarkierungen, einschließlich vordefinierter Bewegungen von bekannten Positionen aus. Sie führt zur sofortigen Disqualifikation für die Runde.
 
 ## Ein Spiel spielen {#playing-a-game}
 - Ein Spiel dauert **8 Minuten simulierte Zeit**. Ein zweiter Timer läuft in Echtzeit mit einem Limit von **10 Minuten**. Das Spiel endet, wenn einer der beiden Timer abläuft.

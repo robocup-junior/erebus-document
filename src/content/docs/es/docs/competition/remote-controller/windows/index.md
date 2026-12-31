@@ -10,12 +10,10 @@ Primero, prueba a ejecutar el servidor de la partida y tu programa controlador e
 Abre el mundo, pulsa **Robot setup** en la ventana de control y activa **Remote mode**. Si tienes un robot personalizado, carga antes tu robot en **Robot JSON**.  
 ![Remote mode, activado en Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Si no se muestra la ventana de control, haz clic derecho en "DEF MAINSUPERVISOR Robot" en el Scene Tree y elige "Show Robot Window".  
-![La opción Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Si no se muestra la ventana de control, haz clic derecho en "DEF MAINSUPERVISOR Robot" en el Scene Tree y elige "Show Robot Window".
 
 ## Ejecutar tu programa {#execute-your-program}
-Abre PowerShell. Normalmente lo encontrarás en la lista de aplicaciones.  
-![PowerShell en la lista de aplicaciones](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+Abre PowerShell. Normalmente lo encontrarás en la lista de aplicaciones.
 
 Ejecuta el siguiente comando en PowerShell, sustituyendo `<Your controller path>` por la ruta de tu programa controlador.
 
@@ -23,8 +21,7 @@ Ejecuta el siguiente comando en PowerShell, sustituyendo `<Your controller path>
 
 Si no se encuentra el comando, usa su ruta completa, que por defecto es `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-Si no conoces la ruta de tu programa controlador, arrastra el archivo y suéltalo en la ventana de PowerShell: su ruta se escribe automáticamente.  
-![Arrastrar un archivo a la ventana de PowerShell](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Si no conoces la ruta de tu programa controlador, arrastra el archivo y suéltalo en la ventana de PowerShell: su ruta se escribe automáticamente.
 
 Después, pulsa Intro para ejecutar el comando. El controlador se conecta a Webots y espera hasta que empieza la partida.
 

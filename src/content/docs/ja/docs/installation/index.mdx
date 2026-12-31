@@ -4,6 +4,7 @@ description: "Erebus v27 の実行に必要なもの: Webots R2025a、Python 3.1
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DownloadErebus from '@/components/DownloadErebus.astro';
 import { latestVersion } from '@/data/release';
 
 ## 必要なソフトウェア \{#software-requirements\}
@@ -22,11 +23,13 @@ import { latestVersion } from '@/data/release';
 * グラフィックス: OpenGL 3.3 に対応し、512 MB のメモリーを搭載した NVIDIA または AMD のグラフィックスカード
 
 ## Python ライブラリ \{#python-libraries\}
-Erebus には、以下の Python ライブラリが必要です。ほとんどは起動時に自動でインストールされますが、**OpenCV はインストールされない** ので、自分でインストールする必要があります。各 OS のガイドにはこの手順が含まれています。 Erebus フォルダーの `requirements.txt` には、Erebus のテストに使われたバージョンが書かれています。
+<DownloadErebus /> を展開し、`requirements.txt` があるフォルダーでターミナルを開きます。Webots が使う Python で、動作確認済みの NumPy、requests、termcolor、overrides、Pillow、OpenCV をインストールします。リリース時のテスト環境は Python 3.10 です。
 
 ```bash
-python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+python3 -m pip install -r requirements.txt
 ```
+
+Windows では `python3` を `python` に置き換えます。詳しい手順は次の OS 別ガイドを参照してください。
 
 ## OS を選ぶ \{#choose-your-operating-system\}
 

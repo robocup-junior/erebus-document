@@ -52,7 +52,9 @@ const redirects = {
 // Cloudflare Pages builds every branch, and tells the build its name. A release/vNN
 // branch is the site of an old version, published at vNN.erebus.rcj.cloud.
 const branch = process.env.CF_PAGES_BRANCH ?? '';
-const archivedVersion = process.env.PUBLIC_ARCHIVED_VERSION ?? branch.match(/^release\/(v\d+)$/)?.[1] ?? '';
+const branchVersion = branch.match(/^release\/(v\d+)$/)?.[1];
+const currentVersion = `v${JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')).version.split('.')[0]}`;
+const archivedVersion = process.env.PUBLIC_ARCHIVED_VERSION ?? (branchVersion === currentVersion ? '' : branchVersion ?? '');
 const archived = Boolean(archivedVersion);
 const site = archived ? `https://${archivedVersion}.erebus.rcj.cloud` : 'https://erebus.rcj.cloud';
 

@@ -4,6 +4,7 @@ description: "Erebus v27을 실행하는 데 필요한 것: Webots R2025a, Pytho
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DownloadErebus from '@/components/DownloadErebus.astro';
 import { latestVersion } from '@/data/release';
 
 ## 소프트웨어 요구 사항 \{#software-requirements\}
@@ -22,11 +23,13 @@ import { latestVersion } from '@/data/release';
 * 그래픽: OpenGL 3.3을 지원하고 메모리가 512 MB인 NVIDIA 또는 AMD 그래픽 카드
 
 ## Python 라이브러리 \{#python-libraries\}
-Erebus에는 아래의 Python 라이브러리가 필요해요. 대부분은 Erebus가 시작될 때 자동으로 설치되지만, **OpenCV는 그렇지 않으므로** 직접 설치해야 해요. 각 운영 체제의 가이드에 이 단계가 포함되어 있어요. Erebus 폴더의 `requirements.txt` 파일에는 Erebus를 테스트할 때 사용한 버전이 적혀 있어요.
+<DownloadErebus /> 파일을 다운로드하고 압축을 푸세요. 압축을 푼 폴더에서 `requirements.txt`가 있는 위치에 터미널을 열고 다음 명령을 실행하세요.
 
 ```bash
-python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+python3 -m pip install -r requirements.txt
 ```
+
+Windows (PowerShell) — `python -m pip install -r requirements.txt`
 
 ## 운영 체제 선택하기 \{#choose-your-operating-system\}
 

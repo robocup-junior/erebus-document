@@ -10,12 +10,10 @@ Primeiro, tente executar o servidor da partida e o seu programa controlador no m
 Abra o mundo, clique em **Robot setup** na janela de controle e ative **Remote mode**. Se você tem um robô personalizado, carregue antes seu robô em **Robot JSON**.  
 ![Remote mode, ativado em Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Se a janela de controle não aparecer, clique com o botão direito em "DEF MAINSUPERVISOR Robot" na Scene Tree (árvore da cena) e escolha "Show Robot Window".  
-![A opção Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Se a janela de controle não aparecer, clique com o botão direito em "DEF MAINSUPERVISOR Robot" na Scene Tree (árvore da cena) e escolha "Show Robot Window".
 
 ## Execute o seu programa {#execute-your-program}
-Abra o PowerShell. Normalmente você o encontra na lista de aplicativos.  
-![O PowerShell na lista de aplicativos](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+Abra o PowerShell. Normalmente você o encontra na lista de aplicativos.
 
 Execute o comando a seguir no PowerShell, substituindo `<Your controller path>` pelo caminho do seu programa controlador.
 
@@ -23,8 +21,7 @@ Execute o comando a seguir no PowerShell, substituindo `<Your controller path>` 
 
 Se o comando não for encontrado, use o caminho completo dele, que por padrão é `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-Se você não souber o caminho do seu programa controlador, arraste e solte o arquivo na janela do PowerShell, e o caminho será preenchido automaticamente.  
-![Arrastando um arquivo para a janela do PowerShell](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Se você não souber o caminho do seu programa controlador, arraste e solte o arquivo na janela do PowerShell, e o caminho será preenchido automaticamente.
 
 Depois, pressione Enter para executar o comando. O controlador se conecta ao Webots e espera até a partida começar.
 

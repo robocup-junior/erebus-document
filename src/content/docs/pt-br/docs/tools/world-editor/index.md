@@ -10,7 +10,7 @@ Para isso, existe o [Erebus World Editor](https://world.erebus.rcj.cloud/) onlin
 
 ![Um mapa pronto no World Editor](../../../../docs/tools/world-editor/overview.png)
 
-Se você está só criando mapas pequenos para testes, provavelmente não importa muito se o campo segue as regras. Mas, se pretende montar um campo de competição, leia as [Regras de simulação](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf) oficiais. O editor confere o seu mapa com as regras enquanto você trabalha.
+Se você está só criando mapas pequenos para testes, provavelmente não importa muito se o campo segue as regras. Mas, se pretende montar um campo de competição, leia as [Regras de simulação](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf) oficiais. O editor confere o seu mapa com as regras enquanto você trabalha.
 
 O editor tem um guia embutido: pressione **Guide** no canto inferior direito para uma aula prática que monta um mapa de exemplo (cerca de 15 minutos), um tour pela tela ou uma aula sobre a Room 4. O idioma do editor pode ser alterado ao lado.
 

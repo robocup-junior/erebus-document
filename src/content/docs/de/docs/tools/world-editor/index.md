@@ -10,7 +10,7 @@ Dafür gibt es den Online-[Erebus World Editor](https://world.erebus.rcj.cloud/)
 
 ![Eine fertige Karte im World Editor](../../../../docs/tools/world-editor/overview.png)
 
-Wenn du nur kleine Karten zum Testen baust, spielt es wahrscheinlich keine große Rolle, ob das Spielfeld den Regeln entspricht. Wenn du aber ein Wettbewerbsfeld bauen möchtest, lies die offiziellen [Simulationsregeln](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Der Editor prüft deine Karte während der Arbeit anhand der Regeln.
+Wenn du nur kleine Karten zum Testen baust, spielt es wahrscheinlich keine große Rolle, ob das Spielfeld den Regeln entspricht. Wenn du aber ein Wettbewerbsfeld bauen möchtest, lies die offiziellen [Simulationsregeln](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Der Editor prüft deine Karte während der Arbeit anhand der Regeln.
 
 Der Editor hat eine eingebaute Anleitung: Drücke unten rechts auf **Guide**, um eine praktische Lektion zu starten, in der du eine Beispielkarte erstellst (etwa 15 Minuten), eine Tour durch die Oberfläche oder eine Lektion zu Raum 4. Daneben kannst du die Sprache des Editors ändern.
 

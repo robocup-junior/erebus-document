@@ -4,7 +4,7 @@ description: "Un résumé des règles de la RoboCupJunior Rescue Simulation 2027
 ---
 
 :::note
-Cette page est un résumé pour bien démarrer. Les seules règles officielles sont les [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Ce résumé suit la version mise à jour le 2026-10-24. Si cette page et les règles officielles diffèrent, ce sont les règles officielles qui s’appliquent.
+Cette page est un résumé pour bien démarrer. Les seules règles officielles sont les [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Ce résumé suit la version mise à jour le 2026-12-22. Si cette page et les règles officielles diffèrent, ce sont les règles officielles qui s’appliquent.
 
 Les corrections et clarifications sont publiées sur le [Forum officiel de la RoboCupJunior](https://junior.forum.robocup.org/). Il appartient à chaque équipe de les consulter.
 :::
@@ -123,6 +123,8 @@ Le [tutoriel Marqueurs muraux](/docs/programming/wall-tokens/) montre comment li
 - Les équipes utilisent le modèle de robot fourni par les organisateurs, et peuvent le personnaliser avec le [Robot Customizer](https://robot.erebus.rcj.cloud/) dans la limite d’un budget de **3000**. Consultez [Le robot](/docs/robot/).
 - Le robot peut utiliser un GPS, un capteur de couleur, des capteurs de distance, des caméras RVB (RGB), un LIDAR, un gyroscope et un accéléromètre.
 - Les capteurs simulés ont un bruit réaliste. Votre programme doit y être robuste, et les organisateurs ne modifieront pas les niveaux de bruit pour la compétition.
+- Les robots doivent être autonomes. Chaque équipe a un robot sur le terrain.
+- La cartographie préalable est interdite : cela concerne à la fois le terrain et l’emplacement des marqueurs muraux, y compris les mouvements prédéfinis à partir de positions connues. Elle entraîne la disqualification immédiate pour la manche.
 
 ### La batterie {#the-battery}
 Le robot a une batterie qui se vide selon la vitesse de ses moteurs. Son niveau s’affiche dans la fenêtre de contrôle, au-dessus des chronomètres. Les règles ne donnent pas le rythme exact : les équipes doivent découvrir son comportement par des tests.
@@ -132,8 +134,6 @@ Le robot a une batterie qui se vide selon la vitesse de ses moteurs. Son niveau 
 - Si la batterie est vide, le jeu se termine.
 
 Le tutoriel [Batterie](/docs/programming/battery/) montre comment votre programme peut lire le niveau de la batterie et la remplacer.
-- Les robots doivent être autonomes. Chaque équipe a un robot sur le terrain.
-- La cartographie préalable est interdite : cela concerne à la fois le terrain et l’emplacement des marqueurs muraux, y compris les mouvements prédéfinis à partir de positions connues. Elle entraîne la disqualification immédiate pour la manche.
 
 ## Déroulement d’une partie {#playing-a-game}
 - Une partie dure **8 minutes de temps simulé**. Un second chronomètre tourne en temps réel, avec une limite de **10 minutes**. La partie se termine dès que l’un des deux chronomètres expire.

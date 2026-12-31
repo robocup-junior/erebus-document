@@ -10,7 +10,7 @@ description: 如何用 Erebus World Editor 创建你自己的世界。
 
 ![World Editor 中一张完成的地图](../../../../docs/tools/world-editor/overview.png)
 
-如果你只是制作用于测试的小地图，场地是否符合规则可能并不重要。但如果你打算制作比赛用的场地，请阅读官方的[仿真规则](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf)。编辑器会在你工作时根据规则检查你的地图。
+如果你只是制作用于测试的小地图，场地是否符合规则可能并不重要。但如果你打算制作比赛用的场地，请阅读官方的[仿真规则](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf)。编辑器会在你工作时根据规则检查你的地图。
 
 编辑器内置了指南：按右下角的 **Guide**，可以选择一堂制作示例地图的实践课（约 15 分钟）、一次界面导览，或者一堂关于房间 4 的课。编辑器的语言可以在它旁边切换。
 

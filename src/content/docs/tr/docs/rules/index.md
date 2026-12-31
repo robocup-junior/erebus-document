@@ -4,7 +4,7 @@ description: "RoboCupJunior Rescue Simulation 2027 kurallarının özeti: saha, 
 ---
 
 :::note
-Bu sayfa başlaman için hazırlanmış bir özettir. Tek resmi kurallar [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf) belgesidir. Bu özet, 2026-10-24 tarihinde güncellenen sürümü temel alır. Bu sayfa ile resmi kurallar farklıysa resmi kurallar geçerlidir.
+Bu sayfa başlaman için hazırlanmış bir özettir. Tek resmi kurallar [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf) belgesidir. Bu özet, 2026-12-22 tarihinde güncellenen sürümü temel alır. Bu sayfa ile resmi kurallar farklıysa resmi kurallar geçerlidir.
 
 Düzeltmeler ve açıklamalar [resmî RoboCupJunior Forumu](https://junior.forum.robocup.org/) üzerinde yayımlanır. Bunları kontrol etmek her takımın sorumluluğundadır.
 :::
@@ -123,6 +123,8 @@ Soldaki hedef, merkezden dışa doğru sarı, mavi, kırmızı, siyah ve yeşild
 - Takımlar organizatörlerin sağladığı robot modelini kullanır ve onu **3000**'lik bir bütçe dahilinde [Robot Customizer](https://robot.erebus.rcj.cloud/) ile özelleştirebilir. [Robot](/docs/robot/) sayfasına bak.
 - Robot bir GPS, bir renk sensörü, mesafe sensörleri, RGB kameralar, bir LiDAR, bir jiroskop ve bir ivmeölçer kullanabilir.
 - Simüle edilen sensörlerde gerçekçi gürültü vardır. Programın buna karşı dayanıklı olmalıdır; organizatörler yarışma için gürültü seviyelerini değiştirmez.
+- Robotlar otonom olmalıdır. Her takımın sahada bir robotu vardır.
+- Önceden haritalama yasaktır: bu yasak hem sahayı hem de duvar işaretlerinin konumlarını kapsar; bilinen konumlardan yola çıkan önceden tanımlanmış hareketler de buna dahildir. Önceden haritalama yapan takım o turdan derhal diskalifiye edilir.
 
 ### Batarya {#the-battery}
 Robotun, motorlarının hızına bağlı olarak azalan bir bataryası vardır. Batarya seviyesi kontrol penceresinde, sayaçların üstünde gösterilir. Kurallar tam azalma hızını vermez: takımların bunu test ederek bulmaları beklenir.
@@ -132,8 +134,6 @@ Robotun, motorlarının hızına bağlı olarak azalan bir bataryası vardır. B
 - Batarya biterse oyun sona erer.
 
 [Batarya](/docs/programming/battery/) eğitimi, programının batarya seviyesini nasıl okuyup bataryayı nasıl değiştirebileceğini gösterir.
-- Robotlar otonom olmalıdır. Her takımın sahada bir robotu vardır.
-- Önceden haritalama yasaktır: bu yasak hem sahayı hem de duvar işaretlerinin konumlarını kapsar; bilinen konumlardan yola çıkan önceden tanımlanmış hareketler de buna dahildir. Önceden haritalama yapan takım o turdan derhal diskalifiye edilir.
 
 ## Bir oyun oynama {#playing-a-game}
 - Bir oyun **8 dakika simülasyon zamanı** sürer. İkinci bir sayaç da gerçek zamanlı olarak, **10 dakika** sınırıyla çalışır. Sayaçlardan herhangi biri dolduğunda oyun biter.

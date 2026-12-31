@@ -10,12 +10,10 @@ description: Windows で Remote Controller をセットアップする方法で�
 ワールドを開き、コントロールウィンドウで **Robot setup** を押して、**Remote mode** をオンにします。カスタムロボットがある場合は、先に **Robot JSON** でロボットを読み込んでおきます。  
 ![Robot setup で Remote mode をオンにしたところ](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-コントロールウィンドウが表示されない場合は、Scene Tree で「DEF MAINSUPERVISOR Robot」を右クリックし、「Show Robot Window」を選んでください。  
-![Show Robot Window の項目](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+コントロールウィンドウが表示されない場合は、Scene Tree で「DEF MAINSUPERVISOR Robot」を右クリックし、「Show Robot Window」を選んでください。
 
 ## プログラムを実行する {#execute-your-program}
-PowerShell を開きます。通常はアプリの一覧にあります。  
-![アプリの一覧にある PowerShell](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+スタートメニューから PowerShell を開きます。
 
 PowerShell で次のコマンドを実行します。`<Your controller path>` は、コントローラープログラムのパスに置き換えてください。
 
@@ -23,8 +21,7 @@ PowerShell で次のコマンドを実行します。`<Your controller path>` �
 
 コマンドが見つからない場合は、フルパスを使ってください。デフォルトでは `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe` です。
 
-コントローラープログラムのパスがわからない場合は、そのファイルを PowerShell のウィンドウにドラッグ＆ドロップすると、パスが自動で入力されます。  
-![PowerShell のウィンドウにファイルをドラッグする様子](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+コントローラープログラムのパスがわからない場合は、そのファイルを PowerShell のウィンドウにドラッグ＆ドロップすると、パスが自動で入力されます。
 
 Enter キーを押してコマンドを実行します。コントローラーは Webots に接続し、ゲームが始まるまで待機します。
 

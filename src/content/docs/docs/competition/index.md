@@ -5,6 +5,10 @@ description: A checklist to get ready for a RoboCupJunior Rescue Simulation comp
 
 This page is a guide for the international competition under the 2027 rules. Local and regional competitions may differ, so check with your organizer. The official [rules](/docs/rules/) always apply.
 
+## Team requirements
+
+For the international Rescue competition, register **2 to 4 students aged 14 to 19** on 1 July 2027. Each student needs a technical role they can explain. Register at least one Junior Mentor aged 19 or older on that date who will attend and remain reachable. If fewer than two students can attend, contact the organizers early.
+
 ## Timeline
 
 | When | What |
@@ -19,11 +23,13 @@ This page is a guide for the international competition under the 2027 rules. Loc
 ## Documents to submit
 Templates and rubrics are on the [RCJ Rescue Community Website](https://rescue.rcj.cloud/).
 
-- [ ] **Technical Description Paper (TDP).** Follow the template strictly: otherwise, the score for the document is 0.
+- [ ] **Technical Description Paper (TDP).** Follow the web form instructions or the PDF template exactly to avoid a zero score.
 - [ ] **Poster,** as a file and as a physical poster at the venue, no larger than A1.
 - [ ] **Video** showcasing your project.
 - [ ] **Server-client video:** a short video showing how you run your controller on an example map in the server-client setup.
 - [ ] **Source code** and the **web form** for the interviews.
+- [ ] **Bill of materials.** Section 1.4.3 of the general rules requires a parts list. Check the organizers’ submission instructions for the simulated robot.
+- [ ] **Credits and AI disclosure.** Credit outside work and follow its license. Name each generative AI tool used to create code or documentation and describe its use. Editing, grammar correction and translation into English are exempt (§1.4.6).
 
 ## Competition setup
 Games run in a server-client setup: organizers run the game server and provide one RJ-45 socket, and your program runs on your computer. See [Remote Controller](/docs/competition/remote-controller/).
@@ -56,11 +62,11 @@ Unless organizers announce otherwise, the following settings are used. They affe
 ## During the competition
 - Only the captain and co-captain may access the competition area, unless a referee says otherwise.
 - The referee operates the simulation. You cannot touch game equipment after the game starts.
-- Mentors cannot help during the competition.
+- Mentors cannot help during the competition. Do not accept remote assistance with your robot, code or strategy from outside the team.
 - Be ready to explain your work: each team member should have a technical role and know how it works.
 
 ## Final score
-The final score at international competitions combines:
+Divide each field score by the best score in that round. Drop the lowest normalized round or rounds, then average the rest. Normalize each rubric and the Technical Challenge separately against the best score in that category.
 
 | Part | Weight | Contents |
 |---|---|---|

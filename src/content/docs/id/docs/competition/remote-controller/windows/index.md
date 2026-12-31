@@ -10,12 +10,10 @@ Pertama, coba jalankan server permainan dan program controller-mu di komputer ya
 Buka world, tekan **Robot setup** di jendela kontrol, dan aktifkan **Remote mode**. Jika kamu punya robot kustom, muat dulu robotmu di bawah **Robot JSON**.  
 ![Remote mode, diaktifkan di Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Jika jendela kontrol tidak muncul, klik kanan "DEF MAINSUPERVISOR Robot" di Scene Tree, lalu pilih "Show Robot Window".  
-![Opsi Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Jika jendela kontrol tidak muncul, klik kanan "DEF MAINSUPERVISOR Robot" di Scene Tree, lalu pilih "Show Robot Window".
 
 ## Menjalankan programmu {#execute-your-program}
-Buka PowerShell. Biasanya kamu bisa menemukannya di daftar aplikasi.  
-![PowerShell di daftar aplikasi](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+Buka PowerShell. Biasanya kamu bisa menemukannya di daftar aplikasi.
 
 Jalankan perintah berikut di PowerShell. Ganti `<Your controller path>` dengan path ke program controller-mu.
 
@@ -23,8 +21,7 @@ Jalankan perintah berikut di PowerShell. Ganti `<Your controller path>` dengan p
 
 Jika perintahnya tidak ditemukan, gunakan path lengkapnya, yang secara bawaan adalah `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-Jika kamu tidak tahu path ke program controller-mu, seret dan lepas (drag and drop) berkasnya ke jendela PowerShell, dan path-nya akan terisi otomatis.  
-![Menyeret berkas ke jendela PowerShell](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Jika kamu tidak tahu path ke program controller-mu, seret dan lepas (drag and drop) berkasnya ke jendela PowerShell, dan path-nya akan terisi otomatis.
 
 Lalu tekan Enter untuk menjalankan perintahnya. Controller akan terhubung ke Webots dan menunggu sampai permainan dimulai.
 

@@ -4,7 +4,7 @@ description: "RoboCupJunior Rescue Simulation 2027 规则摘要：场地、墙�
 ---
 
 :::note
-本页是帮助你入门的摘要。唯一的官方规则是 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf)。本摘要依据 2026-10-24 更新的版本。如果本页与官方规则不一致，以官方规则为准。
+本页是帮助你入门的摘要。唯一的官方规则是 [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf)。本摘要依据 2026-12-22 更新的版本。如果本页与官方规则不一致，以官方规则为准。
 
 更正和规则澄清会发布在 [RoboCupJunior 官方论坛](https://junior.forum.robocup.org/)上。检查这些内容是每支队伍自己的责任。
 :::
@@ -123,6 +123,8 @@ description: "RoboCupJunior Rescue Simulation 2027 规则摘要：场地、墙�
 - 各队使用组织者提供的机器人模型，并可以在 **3000** 的预算内用 [Robot Customizer](https://robot.erebus.rcj.cloud/) 对它进行定制。请参阅[获取机器人](/docs/robot/)。
 - 机器人可以使用 GPS、颜色传感器、距离传感器、RGB 摄像头、激光雷达（LiDAR）、陀螺仪和加速度计。
 - 仿真的传感器带有真实的噪声。你的程序必须能够应对噪声，而且组织者在比赛中不会改变噪声水平。
+- 机器人必须是自主的。每支队伍在场地上只有一个机器人。
+- 禁止事先绘制地图（pre-mapping）：这既包括场地，也包括墙面标识的位置，还包括根据已知位置预先设定的动作。违反者会被立即取消该轮比赛的资格。
 
 ### 电池 {#the-battery}
 机器人有一块电池，它会根据电机的速度消耗。电池电量显示在控制窗口中计时器的上方。规则没有给出确切的消耗速度：各队需要通过测试来了解它的特性。
@@ -132,8 +134,6 @@ description: "RoboCupJunior Rescue Simulation 2027 规则摘要：场地、墙�
 - 电池耗尽时，比赛结束。
 
 [电池](/docs/programming/battery/)教程介绍了程序如何读取电池电量并更换电池。
-- 机器人必须是自主的。每支队伍在场地上只有一个机器人。
-- 禁止事先绘制地图（pre-mapping）：这既包括场地，也包括墙面标识的位置，还包括根据已知位置预先设定的动作。违反者会被立即取消该轮比赛的资格。
 
 ## 进行一场比赛 {#playing-a-game}
 - 一场比赛持续 **8 分钟仿真时间**。另一个计时器按真实时间计时，上限为 **10 分钟**。任意一个计时器到时，比赛就结束。

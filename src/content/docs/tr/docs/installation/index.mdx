@@ -4,6 +4,7 @@ description: "Erebus v27'yı çalıştırmak için gerekenler: Webots R2025a, Py
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DownloadErebus from '@/components/DownloadErebus.astro';
 import { latestVersion } from '@/data/release';
 
 ## Yazılım gereksinimleri \{#software-requirements\}
@@ -22,11 +23,13 @@ Simülasyon sistemi üç bileşenden oluşur ve her birini kurman gerekir. Kurul
 * Grafik: OpenGL 3.3 destekli ve 512 MB belleğe sahip bir NVIDIA ya da AMD ekran kartı
 
 ## Python kütüphaneleri \{#python-libraries\}
-Erebus'un aşağıdaki Python kütüphanelerine ihtiyacı var. Çoğu, Erebus başladığında otomatik olarak kurulur, ama **OpenCV kurulmaz**; bu yüzden onu kendin kurmalısın. Her işletim sisteminin kurulum kılavuzunda bu adım yer alır. Erebus klasöründeki `requirements.txt` dosyası, Erebus'un test edildiği sürümleri listeler.
+<DownloadErebus /> dosyasını indir ve zip'ten çıkar. Çıkardığın dosyalar arasında `requirements.txt` dosyasının bulunduğu klasörde bir terminal aç ve aşağıdaki komutları çalıştır.
 
 ```bash
-python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+python3 -m pip install -r requirements.txt
 ```
+
+Windows (PowerShell) — `python -m pip install -r requirements.txt`
 
 ## İşletim sistemini seç \{#choose-your-operating-system\}
 

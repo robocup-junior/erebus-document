@@ -10,7 +10,7 @@ Pour cela, il existe le [World Editor d’Erebus](https://world.erebus.rcj.cloud
 
 ![Une carte terminée dans le World Editor](../../../../docs/tools/world-editor/overview.png)
 
-Si vous créez seulement de petites cartes pour vos tests, la conformité du terrain aux règles n’a sans doute pas beaucoup d’importance. Mais si vous prévoyez de construire un terrain de compétition, lisez les [Règles de la simulation](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf) officielles. L’éditeur vérifie votre carte par rapport aux règles pendant que vous travaillez.
+Si vous créez seulement de petites cartes pour vos tests, la conformité du terrain aux règles n’a sans doute pas beaucoup d’importance. Mais si vous prévoyez de construire un terrain de compétition, lisez les [Règles de la simulation](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf) officielles. L’éditeur vérifie votre carte par rapport aux règles pendant que vous travaillez.
 
 L’éditeur dispose d’un guide intégré : appuyez sur **Guide** en bas à droite pour une leçon pratique qui crée une carte d’exemple (environ 15 minutes), une visite de l’écran, ou une leçon sur la salle 4 (Room 4). La langue de l’éditeur peut être changée juste à côté.
 

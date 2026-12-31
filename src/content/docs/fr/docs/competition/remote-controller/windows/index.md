@@ -10,12 +10,10 @@ Commencez par faire tourner le serveur de jeu et votre programme contrôleur sur
 Ouvrez le monde, appuyez sur **Robot setup** dans la fenêtre de contrôle, et activez **Remote mode**. Chargez d’abord votre robot sous **Robot JSON**, si vous avez un robot personnalisé.  
 ![Remote mode, activé dans Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-Si la fenêtre de contrôle n’est pas affichée, faites un clic droit sur « DEF MAINSUPERVISOR Robot » dans le Scene Tree (arbre de scène) et choisissez « Show Robot Window ».  
-![L’option Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+Si la fenêtre de contrôle n’est pas affichée, faites un clic droit sur « DEF MAINSUPERVISOR Robot » dans le Scene Tree (arbre de scène) et choisissez « Show Robot Window ».
 
 ## Lancer votre programme {#execute-your-program}
-Ouvrez PowerShell. Vous le trouverez généralement dans la liste des applications.  
-![PowerShell dans la liste des applications](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+Ouvrez PowerShell. Vous le trouverez généralement dans la liste des applications.
 
 Exécutez la commande suivante dans PowerShell, en remplaçant `<Your controller path>` par le chemin de votre programme contrôleur.
 
@@ -23,8 +21,7 @@ Exécutez la commande suivante dans PowerShell, en remplaçant `<Your controller
 
 Si la commande est introuvable, utilisez son chemin complet, qui est par défaut `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-Si vous ne connaissez pas le chemin de votre programme contrôleur, faites glisser le fichier dans la fenêtre PowerShell : son chemin est inséré automatiquement.  
-![Glisser un fichier dans la fenêtre PowerShell](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+Si vous ne connaissez pas le chemin de votre programme contrôleur, faites glisser le fichier dans la fenêtre PowerShell : son chemin est inséré automatiquement.
 
 Appuyez ensuite sur Entrée pour exécuter la commande. Le contrôleur se connecte à Webots et attend le début de la partie.
 

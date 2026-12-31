@@ -10,12 +10,10 @@ First, try running the game server and your controller program on the same compu
 Open the world, press **Robot setup** in the control window, and turn on **Remote mode**. Load your robot under **Robot JSON** first, if you have a custom robot.  
 ![Remote mode, turned on in Robot setup](../mac/toggle_remote.png)
 
-If the control window is not displayed, right-click "DEF MAINSUPERVISOR Robot" in the Scene Tree and choose "Show Robot Window".  
-![The Show Robot Window option](./showRobotWindow.png)
+If the control window is not displayed, right-click "DEF MAINSUPERVISOR Robot" in the Scene Tree and choose "Show Robot Window".
 
 ## Execute your program
-Open PowerShell. You can usually find it in the list of applications.  
-![PowerShell in the list of applications](./powerShell.png)
+Open PowerShell from the Start menu.
 
 Run the following command in PowerShell, replacing `<Your controller path>` with the path to your controller program.
 
@@ -23,8 +21,7 @@ Run the following command in PowerShell, replacing `<Your controller path>` with
 
 If the command is not found, use its full path, which by default is `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`.
 
-If you do not know the path to your controller program, drag and drop the file into the PowerShell window, and its path is filled in automatically.  
-![Dragging a file into the PowerShell window](./dragAndDrop.png)
+If you do not know the path to your controller program, drag and drop the file into the PowerShell window, and its path is filled in automatically.
 
 Then press Enter to run the command. The controller connects to Webots and waits until the game starts.
 

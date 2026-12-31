@@ -10,7 +10,7 @@ Bunun için çevrim içi [Erebus World Editor](https://world.erebus.rcj.cloud/) 
 
 ![World Editor'da bitmiş bir harita](../../../../docs/tools/world-editor/overview.png)
 
-Yalnızca test için küçük haritalar yapıyorsan sahanın kurallara uyup uymadığı muhtemelen pek önemli değildir. Ama bir yarışma sahası yapmayı planlıyorsan resmî [Simülasyon Kurallarını](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf) oku. Editör, sen çalışırken haritanı kurallara göre kontrol eder.
+Yalnızca test için küçük haritalar yapıyorsan sahanın kurallara uyup uymadığı muhtemelen pek önemli değildir. Ama bir yarışma sahası yapmayı planlıyorsan resmî [Simülasyon Kurallarını](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf) oku. Editör, sen çalışırken haritanı kurallara göre kontrol eder.
 
 Editörün yerleşik bir rehberi var: örnek bir harita yapan uygulamalı bir ders (yaklaşık 15 dakika), ekranın tanıtımı ya da Room 4 (4. oda) hakkında bir ders için sağ alttaki **Guide** düğmesine bas. Editörün dili hemen yanından değiştirilebilir.
 

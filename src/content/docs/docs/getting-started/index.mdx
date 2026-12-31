@@ -19,7 +19,7 @@ These are the main folders of the release you downloaded:
 
 ## The control window
 1. Open `game/worlds/world1.wbt` in Webots.
-1. Webots opens the Erebus control window (the robot window of the Main Supervisor) in your web browser. This is where you load your program and run the game.
+1. Webots opens the Erebus control window (Match Studio) in your web browser. This is where you load your program and run the game.
 
 ![The Erebus control window](./control_window.png)
 
@@ -89,7 +89,9 @@ While the game is running, the match events appear at the bottom of the window. 
 
 `maze.py` drives at full speed and never replaces its battery, so on `world1.wbt` the game ends after less than two minutes, with `Battery depleted`. You will learn to look after the battery in [Battery](/docs/programming/battery/).
 
-At the end of the game, the same information is saved in the `game/logs` folder. The match is also saved as an interactive 3D replay in the `match-results` folder: open `recording/replay.html` in your browser to watch it again.
+Before pressing **Reset**, use **Export CSV** to save the events in chronological order. The timestamps show elapsed match time. Reset clears the list. Erebus also writes a log to `game/logs` when the game ends.
+
+With **HTML replay recording** enabled (the default), open `recording/replay.html` in the match folder under `match-results`. The viewer needs internet access and WebGL. Drag the timeline to an event, then rotate or zoom the view to inspect the robot’s position.
 
 ## Using other worlds
 Press **Worlds** to change to another world. Search for a world by its name, choose it, and press **Load world**. You can also add your own, made with the [World Editor](/docs/tools/world-editor/).
@@ -109,6 +111,10 @@ The worlds included in Erebus v27 are:
 
 ## Advanced setup
 ![The Advanced setup panel of the control window](./settings.png)
+
+By default, **Show head-up display** and **HTML replay recording** are on. The HUD shows elapsed time in Webots. Match Studio shows the time remaining.
+
+![Webots HUD with the score, elapsed time and a checkpoint event](./webots-hud.png)
 
 | Setting | Use |
 |---|---|

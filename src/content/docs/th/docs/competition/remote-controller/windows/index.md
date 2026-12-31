@@ -10,12 +10,10 @@ description: วิธีตั้งค่า Remote Controller บน Windows
 เปิดโลก กด **Robot setup** ในหน้าต่างควบคุม แล้วเปิด **Remote mode** ถ้ามีหุ่นยนต์แบบกำหนดเอง ให้โหลดหุ่นยนต์ใต้ **Robot JSON** ก่อน  
 ![Remote mode ที่เปิดใน Robot setup](../../../../../docs/competition/remote-controller/windows/../mac/toggle_remote.png)
 
-หากหน้าต่างควบคุมไม่แสดง ให้คลิกขวาที่ "DEF MAINSUPERVISOR Robot" ใน Scene Tree แล้วเลือก "Show Robot Window"  
-![ตัวเลือก Show Robot Window](../../../../../docs/competition/remote-controller/windows/showRobotWindow.png)
+หากหน้าต่างควบคุมไม่แสดง ให้คลิกขวาที่ "DEF MAINSUPERVISOR Robot" ใน Scene Tree แล้วเลือก "Show Robot Window"
 
 ## รันโปรแกรมของคุณ {#execute-your-program}
-เปิด PowerShell ซึ่งปกติจะอยู่ในรายการแอปพลิเคชัน  
-![PowerShell ในรายการแอปพลิเคชัน](../../../../../docs/competition/remote-controller/windows/powerShell.png)
+เปิด PowerShell ซึ่งปกติจะอยู่ในรายการแอปพลิเคชัน
 
 รันคำสั่งต่อไปนี้ใน PowerShell โดยแทนที่ `<Your controller path>` ด้วยพาธของโปรแกรมคอนโทรลเลอร์ของคุณ
 
@@ -23,8 +21,7 @@ description: วิธีตั้งค่า Remote Controller บน Windows
 
 หากไม่พบคำสั่งนี้ ให้ใช้พาธเต็มของคำสั่ง ซึ่งโดยค่าเริ่มต้นคือ `C:\Program Files\Webots\msys64\mingw64\bin\webots-controller.exe`
 
-หากไม่รู้พาธของโปรแกรมคอนโทรลเลอร์ ให้ลากไฟล์นั้นมาวางในหน้าต่าง PowerShell แล้วพาธของไฟล์จะถูกใส่ให้โดยอัตโนมัติ  
-![การลากไฟล์มาวางในหน้าต่าง PowerShell](../../../../../docs/competition/remote-controller/windows/dragAndDrop.png)
+หากไม่รู้พาธของโปรแกรมคอนโทรลเลอร์ ให้ลากไฟล์นั้นมาวางในหน้าต่าง PowerShell แล้วพาธของไฟล์จะถูกใส่ให้โดยอัตโนมัติ
 
 จากนั้นกด Enter เพื่อรันคำสั่ง คอนโทรลเลอร์จะเชื่อมต่อกับ Webots และรอจนกว่าเกมจะเริ่ม
 

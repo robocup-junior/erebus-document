@@ -4,7 +4,7 @@ description: "Um resumo das regras da RoboCupJunior Rescue Simulation 2027: o ca
 ---
 
 :::note
-Esta página é um resumo para ajudar você a começar. As únicas regras oficiais são as [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Este resumo segue a versão atualizada em 2026-10-24. Se esta página e as regras oficiais forem diferentes, valem as regras oficiais.
+Esta página é um resumo para ajudar você a começar. As únicas regras oficiais são as [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Este resumo segue a versão atualizada em 2026-12-22. Se esta página e as regras oficiais forem diferentes, valem as regras oficiais.
 
 Correções e esclarecimentos são publicados no [fórum oficial da RoboCupJunior](https://junior.forum.robocup.org/). É responsabilidade de cada equipe acompanhá-los.
 :::
@@ -123,6 +123,8 @@ O [tutorial Marcadores nas paredes](/docs/programming/wall-tokens/) mostra como 
 - As equipes usam o modelo de robô fornecido pelos organizadores e podem personalizá-lo com o [Robot Customizer](https://robot.erebus.rcj.cloud/) dentro de um orçamento de **3000**. Veja [Obtenha seu robô](/docs/robot/).
 - O robô pode usar um GPS, um sensor de cor, sensores de distância, câmeras RGB, um LiDAR, um giroscópio e um acelerômetro.
 - Os sensores simulados têm ruído realista. O seu programa precisa ser robusto a ele, e os organizadores não vão mudar os níveis de ruído na competição.
+- Os robôs precisam ser autônomos. Cada equipe tem um robô no campo.
+- O mapeamento prévio é proibido: isso vale tanto para o campo quanto para a localização dos marcadores, incluindo movimentos predefinidos a partir de posições conhecidas. Ele resulta em desclassificação imediata da rodada.
 
 ### A bateria {#the-battery}
 O robô tem uma bateria que descarrega conforme a velocidade dos motores. O nível da bateria aparece na janela de controle, acima dos cronômetros. As regras não dizem o ritmo exato: espera-se que as equipes descubram o comportamento dela com testes.
@@ -132,8 +134,6 @@ O robô tem uma bateria que descarrega conforme a velocidade dos motores. O nív
 - Se a bateria acabar, a partida termina.
 
 O tutorial [Bateria](/docs/programming/battery/) mostra como seu programa pode ler o nível da bateria e substituí-la.
-- Os robôs precisam ser autônomos. Cada equipe tem um robô no campo.
-- O mapeamento prévio é proibido: isso vale tanto para o campo quanto para a localização dos marcadores, incluindo movimentos predefinidos a partir de posições conhecidas. Ele resulta em desclassificação imediata da rodada.
 
 ## Jogando uma partida {#playing-a-game}
 - Uma partida dura **8 minutos de tempo simulado**. Um segundo cronômetro corre em tempo real, com limite de **10 minutos**. A partida termina quando qualquer um dos cronômetros acaba.

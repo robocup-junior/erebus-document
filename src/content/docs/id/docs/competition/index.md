@@ -5,6 +5,10 @@ description: Daftar periksa untuk bersiap menghadapi kompetisi RoboCupJunior Res
 
 Halaman ini adalah panduan untuk kompetisi internasional dengan aturan 2027. Kompetisi lokal dan regional mungkin berbeda, jadi tanyakan kepada panitiamu. [Aturan](/docs/rules/) resmi selalu berlaku.
 
+## Persyaratan tim {#team-requirements}
+
+Di tingkat internasional, tim terdiri dari 2 hingga 4 siswa berusia 14 hingga 19 tahun pada 1 Juli 2027. Setiap anggota harus memiliki peran teknis. Setidaknya satu mentor terdaftar berusia 19 tahun ke atas harus hadir dan bisa dihubungi.
+
 ## Jadwal {#timeline}
 
 | Kapan | Apa |
@@ -24,6 +28,7 @@ Templat dan rubrik ada di [Situs Web Komunitas RCJ Rescue](https://rescue.rcj.cl
 - [ ] **Video** yang menampilkan proyekmu.
 - [ ] **Video server-klien:** video singkat yang menunjukkan cara kamu menjalankan controller pada peta contoh dalam pengaturan server-klien.
 - [ ] **Kode sumber** dan **formulir web** untuk wawancara.
+- [ ] Tanyakan cara mengirim daftar komponen (BOM). Cantumkan sumber eksternal serta nama dan tujuan penggunaan alat AI generatif. Penyuntingan, koreksi tata bahasa dan penerjemahan ke bahasa Inggris dikecualikan.
 
 ## Pengaturan kompetisi {#competition-setup}
 Permainan berjalan dengan pengaturan server-klien: panitia menjalankan server permainan dan menyediakan satu soket RJ-45, dan programmu berjalan di komputermu. Lihat [Remote Controller](/docs/competition/remote-controller/).

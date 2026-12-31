@@ -10,7 +10,7 @@ description: Erebus World Editor で自分のワールドを作る方法です�
 
 ![World Editor で完成したマップ](../../../../docs/tools/world-editor/overview.png)
 
-テスト用の小さなマップを作るだけなら、フィールドがルールどおりかどうかはそれほど重要ではありません。しかし、競技用のフィールドを作るつもりなら、公式の[シミュレーションルール](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf)を読んでおきましょう。エディターは、作業中にマップがルールに合っているかをチェックしてくれます。
+テスト用の小さなマップを作るだけなら、フィールドがルールどおりかどうかはそれほど重要ではありません。しかし、競技用のフィールドを作るつもりなら、公式の[シミュレーションルール](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf)を読んでおきましょう。エディターは、作業中にマップがルールに合っているかをチェックしてくれます。
 
 エディターにはガイドが組み込まれています。右下の **Guide** を押すと、サンプルマップを作る実践レッスン（約 15 分）、画面のツアー、Room 4 のレッスンを選べます。その横でエディターの言語を変更できます。
 

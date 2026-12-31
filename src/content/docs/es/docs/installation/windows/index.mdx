@@ -8,19 +8,15 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 <Steps>
 
-1. Instala **Python 3.10 o posterior** (64 bits) desde el [sitio web oficial](https://www.python.org/downloads/windows/). Durante la instalación, asegúrate de que Python se añade a tu PATH:
+1. Instala **Python 3.10 o posterior** (64 bits) desde el [sitio web oficial](https://www.python.org/downloads/windows/). Durante la instalación, asegúrate de que Python se añade a tu PATH (`python --version`)
 
-   ![La opción Add Python to PATH del instalador de Python](../../../../docs/installation/windows/python-path.png)
-
-2. Abre PowerShell e instala las bibliotecas necesarias:
+2. Descarga <DownloadErebus /> y descomprímelo. Abre una terminal en la carpeta descomprimida que contiene `requirements.txt` y ejecuta estos comandos.
 
    ```powershell
-   python -m pip install numpy termcolor requests overrides pillow opencv-python
+   python -m pip install -r requirements.txt
    ```
 
 3. Instala **Webots R2025a** desde el [repositorio oficial](https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a_setup.exe).
-
-4. Descarga <DownloadErebus /> y descomprímelo.
 
 </Steps>
 

@@ -4,6 +4,7 @@ description: "สิ่งที่คุณต้องใช้ในการ
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import DownloadErebus from '@/components/DownloadErebus.astro';
 import { latestVersion } from '@/data/release';
 
 ## ซอฟต์แวร์ที่ต้องใช้ \{#software-requirements\}
@@ -22,11 +23,13 @@ import { latestVersion } from '@/data/release';
 * กราฟิก: การ์ดจอ NVIDIA หรือ AMD ที่รองรับ OpenGL 3.3 และมีหน่วยความจำ 512 MB
 
 ## ไลบรารี Python \{#python-libraries\}
-Erebus ต้องใช้ไลบรารี Python ด้านล่างนี้ ส่วนใหญ่จะถูกติดตั้งโดยอัตโนมัติเมื่อเริ่มทำงาน แต่ **OpenCV จะไม่ถูกติดตั้งอัตโนมัติ** คุณจึงต้องติดตั้งเอง คู่มือการติดตั้งของแต่ละระบบปฏิบัติการมีขั้นตอนนี้อยู่แล้ว ไฟล์ `requirements.txt` ในโฟลเดอร์ Erebus ระบุเวอร์ชันที่ใช้ทดสอบ Erebus
+ดาวน์โหลด <DownloadErebus /> แล้วแตกไฟล์ เปิดเทอร์มินัลในโฟลเดอร์ที่แตกไฟล์แล้วและมี `requirements.txt` จากนั้นรันคำสั่งต่อไปนี้
 
 ```bash
-python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+python3 -m pip install -r requirements.txt
 ```
+
+Windows (PowerShell) — `python -m pip install -r requirements.txt`
 
 ## เลือกระบบปฏิบัติการของคุณ \{#choose-your-operating-system\}
 

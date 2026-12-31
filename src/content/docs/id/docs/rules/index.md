@@ -4,7 +4,7 @@ description: "Ringkasan aturan RoboCupJunior Rescue Simulation 2027: lapangan, p
 ---
 
 :::note
-Halaman ini adalah ringkasan untuk membantumu memulai. Satu-satunya aturan resmi adalah [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/09/RCJRescueSimulation2027-draft.pdf). Ringkasan ini mengikuti versi yang diperbarui pada 2026-10-24. Jika halaman ini dan aturan resmi berbeda, aturan resmi yang berlaku.
+Halaman ini adalah ringkasan untuk membantumu memulai. Satu-satunya aturan resmi adalah [RoboCupJunior Rescue Simulation Rules 2027](https://junior.robocup.org/wp-content/uploads/2026/11/RCJRescueSimulation2027-final.pdf). Ringkasan ini mengikuti versi yang diperbarui pada 2026-12-22. Jika halaman ini dan aturan resmi berbeda, aturan resmi yang berlaku.
 
 Koreksi dan klarifikasi diumumkan di [Forum resmi RoboCupJunior](https://junior.forum.robocup.org/). Setiap tim bertanggung jawab untuk memeriksanya.
 :::
@@ -123,6 +123,8 @@ Target kiri berwarna Kuning, Biru, Merah, Hitam, Hijau dari tengah ke luar: 0 + 
 - Tim menggunakan model robot yang disediakan panitia, dan boleh memodifikasinya dengan [Robot Customizer](https://robot.erebus.rcj.cloud/) dalam anggaran **3000**. Lihat [Robot](/docs/robot/).
 - Robot bisa menggunakan GPS, sensor warna, sensor jarak, kamera RGB, LiDAR, giroskop, dan akselerometer.
 - Sensor simulasi punya derau yang realistis. Programmu harus tahan terhadapnya, dan panitia tidak akan mengubah tingkat derau untuk kompetisi.
+- Robot harus otonom. Setiap tim hanya punya satu robot di arena.
+- Pemetaan sebelumnya (pre-mapping) dilarang: ini mencakup arena maupun lokasi penanda dinding, termasuk gerakan yang ditentukan sebelumnya dari posisi yang sudah diketahui. Pelanggarannya berakibat diskualifikasi langsung dari ronde tersebut.
 
 ### Baterai {#the-battery}
 Robot memiliki baterai yang berkurang sesuai kecepatan motornya. Level baterai ditampilkan di jendela kontrol, di atas pewaktu. Aturan tidak menyebutkan lajunya secara pasti: tim diharapkan mengetahui perilakunya melalui pengujian.
@@ -132,8 +134,6 @@ Robot memiliki baterai yang berkurang sesuai kecepatan motornya. Level baterai d
 - Jika baterai habis, permainan berakhir.
 
 Tutorial [Baterai](/docs/programming/battery/) menunjukkan bagaimana programmu dapat membaca level baterai dan menggantinya.
-- Robot harus otonom. Setiap tim hanya punya satu robot di arena.
-- Pemetaan sebelumnya (pre-mapping) dilarang: ini mencakup arena maupun lokasi penanda dinding, termasuk gerakan yang ditentukan sebelumnya dari posisi yang sudah diketahui. Pelanggarannya berakibat diskualifikasi langsung dari ronde tersebut.
 
 ## Memainkan permainan {#playing-a-game}
 - Satu permainan berlangsung **8 menit waktu simulasi**. Pewaktu kedua berjalan dalam waktu nyata dengan batas **10 menit**. Permainan berakhir saat salah satu pewaktu habis.

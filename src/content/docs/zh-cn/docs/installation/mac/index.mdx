@@ -10,17 +10,13 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 1. 从[官方网站](https://www.python.org/downloads/macos/)安装 **Python 3.10 或更高版本**。
 
-   即使你已经通过 Homebrew、Anaconda 或类似工具安装了 Python，我们也建议用这种方式安装。否则，仿真可能无法正常运行。
-
-2. 打开终端，安装所需的库：
+2. 下载 <DownloadErebus />，然后解压。 在解压后的文件夹中找到 `requirements.txt`，在该目录打开终端并运行以下命令。
 
    ```bash
-   python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+   python3 -m pip install -r requirements.txt
    ```
 
 3. 从[官方仓库](https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a.dmg)安装 **Webots R2025a**。
-
-4. 下载 <DownloadErebus />，然后解压。
 
 </Steps>
 

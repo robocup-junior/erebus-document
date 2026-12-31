@@ -10,17 +10,13 @@ import DownloadErebus from '@/components/DownloadErebus.astro';
 
 1. [공식 웹사이트](https://www.python.org/downloads/macos/)에서 **Python 3.10 이상**을 설치하세요.
 
-   Homebrew, Anaconda 등으로 이미 Python을 설치했더라도 이 방법으로 설치하는 것을 권장해요. 그렇지 않으면 시뮬레이션이 제대로 작동하지 않을 수 있어요.
-
-2. 터미널을 열고 필요한 라이브러리를 설치하세요.
+2. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요. 압축을 푼 폴더에서 `requirements.txt`가 있는 위치에 터미널을 열고 다음 명령을 실행하세요.
 
    ```bash
-   python3 -m pip install numpy termcolor requests overrides pillow opencv-python
+   python3 -m pip install -r requirements.txt
    ```
 
 3. [공식 저장소](https://github.com/cyberbotics/webots/releases/download/R2025a/webots-R2025a.dmg)에서 **Webots R2025a**를 설치하세요.
-
-4. <DownloadErebus /> 파일을 다운로드하고 압축을 푸세요.
 
 </Steps>
 
