@@ -33,7 +33,7 @@ import CodeTabs from '@/components/CodeTabs.astro';
 
 <CodeTabs file="report" />
 
-机器人必须和标识在墙的同一侧，并且机器人的中心和你发送的位置都必须在离标识半个地块（6 cm）以内。
+机器人必须位于墙面贴有标识的一侧。机器人中心和上报的坐标与标识之间的距离都不得超过半个地块（6 cm）。
 
 在 `world1.wbt` 的起点运行这个程序：那里没有标识，所以控制窗口的比赛事件中会显示 `Misidentification of Victim -5`。错误的报告（包括报告假标识）会扣 5 分，并且每个标识只能得分一次。
 

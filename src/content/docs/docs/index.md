@@ -3,7 +3,7 @@ title: Documentation
 description: The learning path of Erebus, from installation to the competition.
 ---
 
-Erebus is a robot simulation competition environment. You design a robot, and program it to autonomously explore a maze, find and identify wall tokens, avoid obstacles and traps, keep its battery charged, and build a map of the environment.
+Erebus lets you design and program a robot for a simulated rescue competition. Your robot must explore a maze on its own, identify wall tokens and draw a map while avoiding obstacles and traps. It also needs to reach a contact tile before its battery runs out.
 
 This documentation covers **Erebus v27**, for the **RoboCupJunior Rescue Simulation 2027** rules. See [Versions](/docs/reference/versions/) for the other supported versions.
 

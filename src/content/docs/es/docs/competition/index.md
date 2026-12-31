@@ -7,7 +7,7 @@ Esta página es una guía para la competición internacional con las reglas de 2
 
 ## Requisitos del equipo {#team-requirements}
 
-En el campeonato internacional participan equipos de 2 a 4 estudiantes de entre 14 y 19 años a fecha del 1 de julio de 2027. Cada integrante debe tener una función técnica. Al menos un mentor registrado de 19 años o más debe asistir y estar localizable. Si pueden asistir menos de dos estudiantes, avisa con antelación a la organización.
+En el campeonato internacional de Rescue, cada equipo debe tener **entre 2 y 4 estudiantes de 14 a 19 años** cumplidos a 1 de julio de 2027. Cada integrante debe poder explicar su función técnica. El equipo debe inscribir al menos a un mentor júnior que tenga 19 años o más en esa fecha, asista a la competición y esté localizable durante todo el evento. Si van a asistir menos de dos estudiantes, avisa cuanto antes a la organización.
 
 ## Calendario {#timeline}
 

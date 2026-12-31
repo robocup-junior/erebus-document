@@ -10,7 +10,7 @@ Koreksi dan klarifikasi diumumkan di [Forum resmi RoboCupJunior](https://junior.
 :::
 
 ## Permainan dalam satu menit {#the-game-in-one-minute}
-Robotmu dijatuhkan ke dalam labirin yang tidak dikenal, sendirian. Dalam 8 menit, tanpa bantuan darimu, robot harus:
+Robotmu punya waktu 8 menit untuk menyelesaikan lima tugas di labirin yang belum dikenalnya tanpa bantuanmu.
 
 1. **Menjelajahi** labirin tanpa terjebak atau jatuh ke lubang.
 2. **Menemukan penanda dinding** (wall token), yaitu korban dan target kognitif di dinding, lalu melaporkan jenis masing-masing penanda.
@@ -18,7 +18,7 @@ Robotmu dijatuhkan ke dalam labirin yang tidak dikenal, sendirian. Dalam 8 menit
 4. **Memetakan** labirin, dan mengirim peta sebelum permainan berakhir.
 5. **Kembali** ke tempat ia mulai.
 
-Semua yang ada di bawah menjelaskan kelima tugas ini secara rinci. Kamu tidak perlu mengingat semuanya sekarang: kembali ke sini saat memprogram setiap bagian.
+Bagian berikut menjelaskan setiap tugas secara terperinci. Kamu bisa membacanya kembali saat memprogram robot.
 
 ## Misi dan tujuan {#mission-and-objective}
 ![Tampilan atas arena Erebus dengan empat area](../../../docs/rules/rules_environment.png)

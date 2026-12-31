@@ -3,7 +3,7 @@ title: Consigue tu robot
 description: Cada programa funciona en un robot que diseñas tú. Descarga el robot inicial o constrúyelo tú mismo.
 ---
 
-En Erebus, **tú diseñas tu robot**: eliges sus sensores y dónde van, sin salirte del presupuesto. Todo programa necesita uno, así que el primer paso es conseguir un robot y cargarlo en Erebus.
+En Erebus, **tú diseñas el robot**. Elige los sensores y decide dónde colocarlos sin superar el presupuesto. Antes de ejecutar un programa, carga el robot en Erebus.
 
 ![Un robot e-puck real](../../../docs/robot/real_robot.thumbnail.jpg)
 

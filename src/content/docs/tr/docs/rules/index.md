@@ -10,7 +10,7 @@ Düzeltmeler ve açıklamalar [resmî RoboCupJunior Forumu](https://junior.forum
 :::
 
 ## Bir dakikada oyun {#the-game-in-one-minute}
-Robotun, bilinmeyen bir labirente tek başına bırakılır. 8 dakika içinde, senden hiçbir yardım almadan şunları yapmalıdır:
+Robotunun bilmediği bir labirentte beş görevi yardım almadan tamamlamak için 8 dakikası var.
 
 1. Sıkışmadan ya da çukurlara düşmeden labirenti **keşfetmek**.
 2. Duvarlardaki **duvar işaretlerini** (wall tokens), yani kazazedeleri ve bilişsel hedefleri **bulmak** ve her birinin ne olduğunu bildirmek.
@@ -18,7 +18,7 @@ Robotun, bilinmeyen bir labirente tek başına bırakılır. 8 dakika içinde, s
 4. Labirentin **haritasını çıkarmak** ve haritayı oyun bitmeden önce göndermek.
 5. Başladığı yere **dönmek**.
 
-Aşağıdaki her şey bu beş görevi ayrıntılı olarak açıklar. Şimdi hepsini aklında tutman gerekmiyor: her bölümü programlarken buraya geri dön.
+Aşağıda her görevin ayrıntılarını bulabilirsin. Robotunu programlarken ihtiyaç duyduğun bölümlere geri dön.
 
 ## Görev ve amaç {#mission-and-objective}
 ![Dört alanlı bir Erebus sahasının üstten görünümü](../../../docs/rules/rules_environment.png)

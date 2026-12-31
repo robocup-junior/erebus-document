@@ -3,7 +3,7 @@ title: Dokumentasi
 description: Jalur belajar Erebus, dari instalasi hingga kompetisi.
 ---
 
-Erebus adalah lingkungan kompetisi simulasi robot. Kamu merancang robot, lalu memprogramnya agar secara mandiri menjelajahi labirin, menemukan dan mengidentifikasi penanda dinding, menghindari rintangan dan jebakan, menjaga baterainya tetap terisi, serta membuat peta lingkungannya.
+Di Erebus, kamu merancang dan memprogram robot untuk kompetisi simulasi penyelamatan. Robot harus menjelajahi labirin secara mandiri, mengenali penanda dinding, dan membuat peta. Robot juga harus menghindari rintangan dan jebakan serta mencapai ubin kontak sebelum baterainya habis.
 
 Dokumentasi ini membahas **Erebus v27**, untuk aturan **RoboCupJunior Rescue Simulation 2027**. Lihat [Versi](/docs/reference/versions/) untuk versi lain yang didukung.
 

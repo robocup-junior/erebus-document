@@ -3,7 +3,7 @@ title: Novidades da v27
 description: As mudanças do Erebus v27 e das regras de 2027 que afetam seu robô.
 ---
 
-O Erebus v27 implementa as regras de 2027. Se você vem da v26, estas são as mudanças que afetam seu robô.
+O Erebus v27 segue as regras de 2027. Se você usava a versão 26, veja o que muda para o seu robô.
 
 | Assunto | Até 2026 | A partir de 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ Em [Sua primeira execução](/docs/getting-started/), aprenda a usar o Match Stu
 1. Leia a resposta a `G` como 20 bytes. Um programa que só aceita 16 bytes não recebe mais as informações da partida.
 1. Acompanhe o nível da bateria e planeje sua rota para que o robô chegue a um ladrilho de contato antes que ela acabe. Veja [Bateria](/docs/programming/battery/).
 1. Adicione os ladrilhos de contato ao seu mapa, como `k`.
-1. Atualize sua detecção de vítimas para os rostos smiley. As letras que você informa não mudam.
-1. Informe os marcadores de mais perto: o centro do robô, e a posição enviada, precisam estar a menos de meio ladrilho do marcador.
-1. Os pântanos agora gastam bateria em vez de tempo, então leve-os em conta no seu plano de bateria.
+1. Ajuste o programa para identificar o estado das vítimas pela expressão facial. As letras usadas para informar esse estado continuam as mesmas.
+1. Tanto o centro do robô quanto a posição informada devem ficar a uma distância de, no máximo, meio ladrilho (6 cm) do marcador.
+1. Ao planejar a rota, leve em conta que a bateria se descarrega mais rápido nos pântanos. O relógio da partida agora segue no ritmo normal.
 1. Instale o Webots R2025a e o Python 3.10 ou mais recente, e confira se seu programa ainda funciona. Veja [Instalação](/docs/installation/).

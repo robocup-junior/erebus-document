@@ -3,7 +3,7 @@ title: Dapatkan robotmu
 description: Setiap program berjalan di robot yang kamu rancang. Unduh robot pemula, atau rakit sendiri.
 ---
 
-Di Erebus, **kamu yang merancang robotmu**: kamu memilih sensornya dan tempat pemasangannya, sesuai anggaran. Setiap program membutuhkan robot, jadi langkah pertama adalah mendapatkan robot dan memuatnya di Erebus.
+Di Erebus, **kamu merancang robot sendiri**. Pilih sensor dan tentukan letak pemasangannya sesuai anggaran. Muat robot ke Erebus sebelum menjalankan program.
 
 ![Robot e-puck sungguhan](../../../docs/robot/real_robot.thumbnail.jpg)
 

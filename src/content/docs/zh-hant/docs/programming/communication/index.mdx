@@ -33,7 +33,7 @@ import CodeTabs from '@/components/CodeTabs.astro';
 
 <CodeTabs file="report" />
 
-機器人必須和標記在牆的同一側，而且機器人的中心和你傳送的位置都必須在離標記半個地塊（6 cm）以內。
+機器人必須位於牆面貼有標記的一側。機器人中心和回報的座標與標記之間的距離都不得超過半個地塊（6 cm）。
 
 在 `world1.wbt` 的起點執行這個程式：那裡沒有標記，所以控制視窗的比賽事件中會顯示 `Misidentification of Victim -5`。錯誤的回報（包括回報假標記）會扣 5 分，而且每個標記只能得分一次。
 

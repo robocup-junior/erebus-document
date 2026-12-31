@@ -7,7 +7,7 @@ Esta página é um guia para a competição internacional com as regras de 2027.
 
 ## Requisitos da equipe {#team-requirements}
 
-Na competição internacional, cada equipe tem de 2 a 4 estudantes com idade entre 14 e 19 anos em 1º de julho de 2027. Cada integrante deve ter uma função técnica. Pelo menos um mentor inscrito com 19 anos ou mais deve comparecer e estar acessível. Se menos de dois estudantes puderem comparecer, avise a organização com antecedência.
+Na competição internacional de Rescue, cada equipe deve ter **de 2 a 4 estudantes com idade entre 14 e 19 anos em 1º de julho de 2027**. Cada integrante deve saber explicar sua função técnica. Inscreva pelo menos um mentor júnior com 19 anos ou mais nessa data. Ele deve acompanhar a equipe e estar disponível para contato durante toda a competição. Se menos de dois estudantes puderem comparecer, avise a organização com antecedência.
 
 ## Cronograma {#timeline}
 

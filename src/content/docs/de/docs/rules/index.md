@@ -10,7 +10,7 @@ Korrekturen und Klarstellungen werden im [offiziellen RoboCupJunior-Forum](https
 :::
 
 ## Das Spiel in einer Minute {#the-game-in-one-minute}
-Dein Roboter wird allein in ein unbekanntes Labyrinth gesetzt. In 8 Minuten muss er ohne deine Hilfe:
+Dein Roboter hat 8 Minuten Zeit, um in einem unbekannten Labyrinth fünf Aufgaben ohne deine Hilfe zu lösen.
 
 1. Das Labyrinth **erkunden**, ohne steckenzubleiben oder in Löcher zu fallen.
 2. **Die Wandmarkierungen finden**, also die Opfer und kognitiven Ziele an den Wänden, und melden, was jede davon ist.
@@ -18,7 +18,7 @@ Dein Roboter wird allein in ein unbekanntes Labyrinth gesetzt. In 8 Minuten muss
 4. Das Labyrinth **kartieren** und die Karte vor Spielende senden.
 5. Dorthin **zurückkehren**, wo er gestartet ist.
 
-Alles Weitere erklärt diese fünf Aufgaben im Detail. Du musst dir jetzt nicht alles merken: Komm hierher zurück, wenn du den jeweiligen Teil programmierst.
+Die folgenden Abschnitte erklären die fünf Aufgaben. Du kannst die Einzelheiten beim Programmieren nachschlagen.
 
 ## Mission und Ziel {#mission-and-objective}
 ![Draufsicht auf ein Erebus-Spielfeld mit vier Bereichen](../../../docs/rules/rules_environment.png)

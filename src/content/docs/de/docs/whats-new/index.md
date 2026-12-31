@@ -3,7 +3,7 @@ title: Neu in v27
 description: Die Änderungen in Erebus v27 und den Regeln 2027, die deinen Roboter betreffen.
 ---
 
-Erebus v27 setzt die Regeln 2027 um. Wenn du von v26 kommst, sind das die Änderungen, die deinen Roboter betreffen.
+Für Erebus v27 gelten die Regeln von 2027. Hier siehst du, was sich beim Umstieg von v26 für deinen Roboter ändert.
 
 | Thema | Bis 2026 | Ab 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ Erebus v27 setzt die Regeln 2027 um. Wenn du von v26 kommst, sind das die Änder
 1. Lies die Antwort auf `G` als 20 Byte. Ein Programm, das nur 16 Byte akzeptiert, erhält keine Spielinformationen mehr.
 1. Behalte den Akkustand im Blick und plane deine Route so, dass der Roboter eine Kontaktkachel erreicht, bevor der Akku leer ist. Siehe [Akku](/docs/programming/battery/).
 1. Nimm Kontaktkacheln als `k` in deine Karte auf.
-1. Passe deine Opfererkennung an die Smiley-Gesichter an. Die Buchstaben, die du meldest, ändern sich nicht.
-1. Melde Markierungen aus geringerem Abstand: Der Mittelpunkt des Roboters und die gesendete Position müssen innerhalb einer halben Kachel von der Markierung liegen.
-1. Sümpfe kosten jetzt Akku statt Zeit. Berücksichtige sie in deiner Akkuplanung.
+1. Passe dein Programm so an, dass es die Opfer an ihren Gesichtsausdrücken erkennt. Die Buchstabencodes für die Meldung bleiben gleich.
+1. Sowohl der Mittelpunkt des Roboters als auch die gemeldete Position dürfen höchstens eine halbe Kachelbreite (6 cm) von der Markierung entfernt sein.
+1. Plane für Fahrten durch Sümpfe einen höheren Akkuverbrauch ein. Die Spielzeit läuft dort jetzt normal weiter.
 1. Installiere Webots R2025a und Python 3.10 oder neuer, und prüfe, ob dein Programm noch funktioniert. Siehe [Installation](/docs/installation/).

@@ -7,7 +7,7 @@ Cette page est un guide pour la compétition internationale selon les règles 20
 
 ## Composition de l’équipe {#team-requirements}
 
-Au championnat international, chaque équipe compte 2 à 4 élèves de 14 à 19 ans au 1er juillet 2027. Chacun doit jouer un rôle technique. Au moins un mentor inscrit de 19 ans ou plus doit être présent et joignable. Si moins de deux élèves peuvent participer, prévenez les organisateurs au plus tôt.
+Au championnat international de Rescue, chaque équipe doit compter **2 à 4 élèves âgés de 14 à 19 ans au 1er juillet 2027**. Chaque élève doit pouvoir expliquer son rôle technique. Inscrivez au moins un mentor junior âgé de 19 ans ou plus à cette date. Il doit accompagner l’équipe et rester joignable pendant toute la compétition. Si moins de deux élèves peuvent se déplacer, prévenez les organisateurs au plus tôt.
 
 ## Calendrier {#timeline}
 

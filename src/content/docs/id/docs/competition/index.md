@@ -7,7 +7,7 @@ Halaman ini adalah panduan untuk kompetisi internasional dengan aturan 2027. Kom
 
 ## Persyaratan tim {#team-requirements}
 
-Di tingkat internasional, tim terdiri dari 2 hingga 4 siswa berusia 14 hingga 19 tahun pada 1 Juli 2027. Setiap anggota harus memiliki peran teknis. Setidaknya satu mentor terdaftar berusia 19 tahun ke atas harus hadir dan bisa dihubungi. Jika kurang dari dua siswa bisa hadir, segera hubungi penyelenggara.
+Di kompetisi Rescue tingkat internasional, setiap tim harus terdiri atas **2 hingga 4 siswa yang berusia 14 hingga 19 tahun pada 1 Juli 2027**. Setiap siswa harus bisa menjelaskan tugas teknisnya. Daftarkan setidaknya satu mentor junior yang berusia minimal 19 tahun pada tanggal tersebut. Mentor harus mendampingi tim dan bisa dihubungi selama kompetisi. Jika kurang dari dua siswa bisa hadir, segera hubungi penyelenggara.
 
 ## Jadwal {#timeline}
 

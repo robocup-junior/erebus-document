@@ -3,7 +3,7 @@ title: Belgeler
 description: Kurulumdan yarışmaya, Erebus'un öğrenme yolu.
 ---
 
-Erebus bir robot simülasyonu yarışma ortamıdır. Bir robot tasarlarsın ve onu bir labirenti kendi başına keşfetmesi, duvar işaretlerini bulup tanıması, engellerden ve tuzaklardan kaçınması, bataryasını dolu tutması ve ortamın haritasını çıkarması için programlarsın.
+Erebus’ta simülasyon ortamında düzenlenen bir kurtarma yarışması için robot tasarlayıp programlarsın. Robotun labirenti kendi başına keşfetmeli, duvar işaretlerini tanımalı ve harita çıkarmalı. Ayrıca engellerden ve tuzaklardan kaçınmalı, bataryası bitmeden bir temas karesine ulaşmalı.
 
 Bu belgeler, **RoboCupJunior Rescue Simulation 2027** kuralları için **Erebus v27**'yı kapsar. Desteklenen diğer sürümler için [Sürümler](/docs/reference/versions/) sayfasına bak.
 

@@ -3,7 +3,7 @@ title: Robotunu edin
 description: Her program, senin tasarladığın bir robot üzerinde çalışır. Başlangıç robotunu indir ya da kendin yap.
 ---
 
-Erebus'ta **robotunu sen tasarlarsın**: bir bütçe dahilinde sensörlerini ve nereye yerleşeceklerini seçersin. Her programın bir robota ihtiyacı vardır, bu yüzden ilk adım bir robot edinip onu Erebus'a yüklemektir.
+Erebus’ta **robotunu sen tasarlarsın**. Bütçeni aşmadan hangi sensörleri nereye yerleştireceğine karar ver. Programı çalıştırmadan önce robotunu Erebus’a yükle.
 
 ![Gerçek bir e-puck robotu](../../../docs/robot/real_robot.thumbnail.jpg)
 

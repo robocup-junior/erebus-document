@@ -10,15 +10,15 @@ Corrections and clarifications are posted on the [official RoboCupJunior Forum](
 :::
 
 ## The game in one minute
-Your robot is dropped into an unknown maze, alone. In 8 minutes, with no help from you, it must:
+Your robot has 8 minutes to complete five tasks in an unfamiliar maze without your help.
 
 1. **Explore** the maze without getting stuck or falling into holes.
-2. **Find the wall tokens**, the victims and cognitive targets on the walls, and report what each one is.
-3. **Keep its battery charged**, by stopping on a contact tile before it runs out.
-4. **Map** the maze, and submit the map before the game ends.
+2. **Identify wall tokens** by finding victims and cognitive targets on the walls and reporting their types.
+3. **Keep its battery charged** by stopping on a contact tile before it runs out.
+4. **Map** the maze and submit the map before the game ends.
 5. **Return** to where it started.
 
-Everything below explains these five jobs in detail. You do not need to remember it all now: come back to it as you program each part.
+The sections below cover each task in detail. Refer back to them as you program your robot.
 
 ## Mission and objective
 ![Top view of an Erebus field with four areas](./rules_environment.png)

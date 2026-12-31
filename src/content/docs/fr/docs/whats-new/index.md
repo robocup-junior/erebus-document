@@ -3,7 +3,7 @@ title: Nouveautés de la v27
 description: Les changements d’Erebus v27 et des règles 2027 qui concernent votre robot.
 ---
 
-Erebus v27 applique les règles 2027. Si vous venez de la v26, voici les changements qui concernent votre robot.
+Erebus v27 applique le règlement de 2027. Si vous utilisiez la version 26, voici ce qui change pour votre robot.
 
 | Sujet | Jusqu’en 2026 | À partir de 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ Dans [Votre première exécution](/docs/getting-started/), découvrez comment su
 1. Lisez la réponse à `G` sur 20 octets. Un programme qui n’accepte que 16 octets ne reçoit plus les informations de jeu.
 1. Surveillez le niveau de la batterie, et prévoyez votre trajet pour que le robot atteigne une case de contact avant qu’elle soit vide. Voir [Batterie](/docs/programming/battery/).
 1. Ajoutez les cases de contact à votre carte, avec `k`.
-1. Adaptez votre détection des victimes aux visages smiley. Les lettres que vous signalez ne changent pas.
-1. Signalez les marqueurs de plus près : le centre du robot, et la position envoyée, doivent être à moins d’une demi-case du marqueur.
-1. Les marécages coûtent maintenant de la batterie au lieu du temps : tenez-en compte dans votre plan de batterie.
+1. Modifiez le programme pour qu’il identifie les victimes d’après leur expression faciale. Les lettres à transmettre restent les mêmes.
+1. Le centre du robot et la position signalée doivent tous deux se trouver à une demi-case (6 cm) au maximum du marqueur.
+1. Prévoyez une consommation de batterie plus élevée dans les marécages. Le chronomètre y avance désormais à la vitesse normale.
 1. Installez Webots R2025a et Python 3.10 ou plus récent, et vérifiez que votre programme fonctionne toujours. Voir [Installation](/docs/installation/).

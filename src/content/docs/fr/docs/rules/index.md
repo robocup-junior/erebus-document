@@ -10,7 +10,7 @@ Les corrections et clarifications sont publiées sur le [Forum officiel de la Ro
 :::
 
 ## Le jeu en une minute {#the-game-in-one-minute}
-Votre robot est lâché seul dans un labyrinthe inconnu. En 8 minutes, sans aucune aide de votre part, il doit :
+Votre robot dispose de 8 minutes pour accomplir cinq tâches en autonomie dans un labyrinthe inconnu.
 
 1. **Explorer** le labyrinthe sans rester bloqué ni tomber dans les trous.
 2. **Trouver les marqueurs muraux** (wall tokens), c’est-à-dire les victimes et les cibles cognitives placées sur les murs, et signaler ce qu’est chacun d’eux.
@@ -18,7 +18,7 @@ Votre robot est lâché seul dans un labyrinthe inconnu. En 8 minutes, sans aucu
 4. **Cartographier** le labyrinthe et envoyer la carte avant la fin du match.
 5. **Revenir** à son point de départ.
 
-La suite explique ces cinq tâches en détail. Inutile de tout retenir maintenant : revenez-y au moment de programmer chaque partie.
+Les sections suivantes détaillent chaque tâche. Vous pourrez les consulter au fur et à mesure que vous programmerez le robot.
 
 ## Mission et objectif {#mission-and-objective}
 ![Vue de dessus d’un terrain Erebus avec quatre zones](../../../docs/rules/rules_environment.png)

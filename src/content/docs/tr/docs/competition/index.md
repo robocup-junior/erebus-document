@@ -7,7 +7,7 @@ Bu sayfa, 2027 kurallarına göre uluslararası yarışma için bir kılavuzdur.
 
 ## Takım koşulları {#team-requirements}
 
-Uluslararası yarışmada takımlar 1 Temmuz 2027 tarihinde 14–19 yaşında olan 2 ila 4 öğrenciden oluşur. Her üye teknik bir görev üstlenmelidir. En az 19 yaşında kayıtlı en az bir mentor yarışmada bulunmalı ve ulaşılabilir olmalıdır. İkiden az öğrenci katılabilecekse organizatörlere erkenden haber ver.
+Uluslararası Rescue yarışmasında her takım **1 Temmuz 2027 tarihinde 14–19 yaşında olan 2 ila 4 öğrenciden** oluşur. Her öğrenci üstlendiği teknik görevi açıklayabilmelidir. Takım, o tarihte en az 19 yaşında olan bir veya daha fazla Junior Mentor kaydettirmelidir. Mentor takımla birlikte yarışmaya gelmeli ve etkinlik boyunca ulaşılabilir olmalıdır. İkiden az öğrenci katılabilecekse organizatörlere erkenden haber ver.
 
 ## Zaman çizelgesi {#timeline}
 

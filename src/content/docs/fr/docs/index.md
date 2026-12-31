@@ -3,7 +3,7 @@ title: Documentation
 description: Le parcours d’apprentissage d’Erebus, de l’installation à la compétition.
 ---
 
-Erebus est un environnement de compétition de simulation robotique. Vous concevez un robot et le programmez pour qu’il explore un labyrinthe en toute autonomie, trouve et identifie les marqueurs muraux, évite les obstacles et les pièges, garde sa batterie chargée, et dresse une carte de l’environnement.
+Dans Erebus, vous concevez et programmez un robot pour une compétition de sauvetage en simulation. Il doit explorer un labyrinthe en autonomie, identifier les marqueurs muraux et dresser une carte. Il doit aussi éviter les obstacles et les pièges et rejoindre une case de contact avant que sa batterie ne se décharge complètement.
 
 Cette documentation couvre **Erebus v27**, pour les règles de la **RoboCupJunior Rescue Simulation 2027**. Consultez [Versions](/docs/reference/versions/) pour les autres versions prises en charge.
 

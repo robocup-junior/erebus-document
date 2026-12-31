@@ -3,7 +3,7 @@ title: Novedades de la v27
 description: Los cambios de Erebus v27 y de las reglas de 2027 que afectan a tu robot.
 ---
 
-Erebus v27 aplica las reglas de 2027. Si vienes de la v26, estos son los cambios que afectan a tu robot.
+Erebus v27 aplica las reglas de 2027. Si usabas la versión 26, revisa cómo afectan estos cambios a tu robot.
 
 | Tema | Hasta 2026 | Desde 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ En [Tu primera ejecución](/docs/getting-started/) aprenderás a usar Match Stud
 1. Lee la respuesta a `G` como 20 bytes. Un programa que solo acepta 16 bytes ya no recibe la información de la partida.
 1. Vigila el nivel de la batería y planifica tu ruta para que el robot llegue a una baldosa de contacto antes de que se agote. Consulta [Batería](/docs/programming/battery/).
 1. Añade las baldosas de contacto a tu mapa, como `k`.
-1. Actualiza tu detección de víctimas a las caras smiley. Las letras que informas no cambian.
-1. Informa de las marcas desde más cerca: el centro del robot, y la posición que envías, deben estar a menos de media baldosa de la marca.
-1. Los pantanos ahora cuestan batería en lugar de tiempo, así que tenlos en cuenta en tu plan de batería.
+1. Adapta el programa para que identifique a las víctimas por su expresión facial. Sigue usando las mismas letras para informar de su estado.
+1. Tanto el centro del robot como la posición que envíes deben estar a una distancia máxima de media baldosa (6 cm) de la marca.
+1. Al planificar la ruta, ten en cuenta que en los pantanos la batería se agota más rápido. El reloj de la partida ya no se acelera.
 1. Instala Webots R2025a y Python 3.10 o posterior, y comprueba que tu programa sigue funcionando. Consulta [Instalación](/docs/installation/).

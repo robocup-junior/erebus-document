@@ -7,7 +7,7 @@ Diese Seite ist ein Leitfaden für den internationalen Wettbewerb nach den Regel
 
 ## Teamvoraussetzungen {#team-requirements}
 
-Bei der WM besteht ein Team aus 2 bis 4 Jugendlichen, die am 1. Juli 2027 zwischen 14 und 19 Jahre alt sind. Alle übernehmen eine technische Aufgabe. Mindestens ein registrierter Junior Mentor ab 19 Jahren muss vor Ort erreichbar sein. Wenn weniger als zwei Schüler teilnehmen können, kontaktiere frühzeitig die Veranstalter.
+Bei der internationalen Rescue-Meisterschaft besteht jedes Team aus **2 bis 4 Schülerinnen und Schülern**. Am 1. Juli 2027 müssen sie **14 bis 19 Jahre alt** sein. Alle müssen ihre eigene technische Aufgabe erklären können. Jedes Team muss mindestens einen Junior Mentor anmelden, der am Stichtag mindestens 19 Jahre alt ist, das Team begleitet und während des Wettbewerbs erreichbar bleibt. Können weniger als zwei Schülerinnen oder Schüler teilnehmen, informiere die Veranstalter frühzeitig.
 
 ## Zeitplan {#timeline}
 
@@ -63,7 +63,7 @@ Sofern die Organisatoren nichts anderes ankündigen, werden die folgenden Einste
 - Nur Kapitän und Co-Kapitän dürfen den Wettbewerbsbereich betreten, sofern ein Schiedsrichter nichts anderes sagt.
 - Der Schiedsrichter bedient die Simulation. Nach Spielbeginn darfst du die Spielgeräte nicht berühren.
 - Mentoren dürfen während des Wettbewerbs nicht helfen.
-- Nimm während des Wettbewerbs keine Hilfe von außerhalb des Teams per Fernzugriff, Telefon oder Nachrichten zu Roboter, Code oder Strategie an.
+- Während des Wettbewerbs darf dich niemand außerhalb deines Teams aus der Ferne bei Fragen zum Roboter, zum Code oder zur Strategie unterstützen.
 - Sei bereit, deine Arbeit zu erklären: Jedes Teammitglied sollte eine technische Rolle haben und wissen, wie sie funktioniert.
 
 ## Endpunktzahl {#final-score}

@@ -3,7 +3,7 @@ title: Obtenir votre robot
 description: Chaque programme s’exécute sur un robot que vous concevez. Téléchargez le robot de départ, ou construisez-le vous-même.
 ---
 
-Dans Erebus, **c’est vous qui concevez votre robot** : vous choisissez ses capteurs et leur emplacement, dans les limites d’un budget. Chaque programme en a besoin d’un : la première étape est donc d’obtenir un robot et de le charger dans Erebus.
+Dans Erebus, **vous concevez votre propre robot**. Choisissez les capteurs et leur emplacement en respectant votre budget. Chargez le robot dans Erebus avant de lancer un programme.
 
 ![Un vrai robot e-puck](../../../docs/robot/real_robot.thumbnail.jpg)
 

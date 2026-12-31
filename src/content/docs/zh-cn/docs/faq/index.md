@@ -32,7 +32,7 @@ description: 关于 Erebus 和比赛的常见问题。
 从起始地块出发，它位于区域 1。机器人总是朝向一个没有墙的方向。
 
 ### 机器人掉进坑洞会怎样？ {#what-happens-if-the-robot-falls-into-a-hole}
-会发生缺乏进展（Lack of progress）：机器人回到它最后经过的检查点，并扣 5 分。
+会被判定为缺乏进展（Lack of progress）：机器人回到它最后经过的检查点，并扣 5 分。
 
 ### 机器人必须返回起点吗？ {#does-the-robot-have-to-return-to-the-start}
 不需要。但只要机器人已经识别出至少一个墙面标识，回到起始地块并发送 `E` 就能获得 10% 的离场奖励（Exit bonus）。

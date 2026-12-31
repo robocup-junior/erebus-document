@@ -3,7 +3,7 @@ title: Dokumentation
 description: Der Lernpfad von Erebus, von der Installation bis zum Wettbewerb.
 ---
 
-Erebus ist eine Wettbewerbsumgebung für Robotersimulation. Du entwirfst einen Roboter und programmierst ihn so, dass er selbstständig ein Labyrinth erkundet, Wandmarkierungen findet und erkennt, Hindernissen und Fallen ausweicht, seinen Akku geladen hält und eine Karte der Umgebung erstellt.
+In Erebus entwickelst und programmierst du einen Roboter für einen simulierten Rettungseinsatz. Er muss selbstständig ein Labyrinth erkunden, Wandmarkierungen erkennen und eine Karte erstellen. Dabei muss er Hindernissen und Fallen ausweichen und rechtzeitig eine Kontaktkachel erreichen, bevor sein Akku leer ist.
 
 Diese Dokumentation behandelt **Erebus v27** für die Regeln von **RoboCupJunior Rescue Simulation 2027**. Die anderen unterstützten Versionen findest du unter [Versionen](/docs/reference/versions/).
 

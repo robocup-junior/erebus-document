@@ -3,7 +3,7 @@ title: What's new in v27
 description: The changes in Erebus v27 and the 2027 rules that affect your robot.
 ---
 
-Erebus v27 implements the 2027 rules. If you are coming from v26, these are the changes that affect your robot.
+Erebus v27 follows the 2027 rules. If you’re upgrading from v26, check how these changes affect your robot.
 
 | Topic | Until 2026 | From 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ In [Your first run](/docs/getting-started/), learn how to use Match Studio to mo
 1. Read the `G` reply as 20 bytes. A program that only accepts 16 bytes no longer receives the game information.
 1. Watch the battery level, and plan your route so that the robot reaches a contact tile before the battery runs out. See [Battery](/docs/programming/battery/).
 1. Add contact tiles to your map, as `k`.
-1. Update your victim detection to the smiley faces. The letters you report do not change.
-1. Report tokens from closer: the centre of the robot, and the position you send, must be within half a tile of the token.
-1. Swamps now cost battery instead of time, so take them into account in your battery plan.
+1. Update your program to recognise victims by their facial expressions. Keep using the same letter codes in your reports.
+1. Both the centre of the robot and the position you report must be no more than half a tile (6 cm) from the token.
+1. Allow for the extra battery drain when planning a route through swamps. The game clock now runs at its normal speed there.
 1. Install Webots R2025a and Python 3.10 or later, and check that your program still works. See [Installation](/docs/installation/).

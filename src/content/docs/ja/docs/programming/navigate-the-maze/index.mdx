@@ -1,17 +1,17 @@
 ---
 title: 迷路を進む
-description: 移動とセンサーを組み合わせて、迷路を探索する最初の完全なプログラムを作ります。
+description: 移動とセンサーを組み合わせて、迷路を探索するひと通り動くプログラムを作ります。
 ---
 
 import CodeTabs from '@/components/CodeTabs.astro';
 import mazePy from '../../../../docs/programming/navigate-the-maze/maze.py?url';
 import mazeC from '../../../../docs/programming/navigate-the-maze/maze.c?url';
 
-このチュートリアルでは、完全なプログラムを一歩ずつ作っていきます。ロボットは壁や穴を避けながら迷路を走り回り、壁のトークンらしきものを見つけたら報告します。これは[初めての実行](/docs/getting-started/)で動かしたプログラムです。
+このチュートリアルでは、迷路を探索するプログラムを段階的に組み立てます。ロボットは壁や穴を避けながら迷路を走り回り、壁のトークンらしきものを見つけたら報告します。これは[初めての実行](/docs/getting-started/)で動かしたプログラムです。
 
 [スターターロボット](/docs/robot/)と、[移動](/docs/programming/movement/)と[センサー](/docs/programming/sensors/)で学んだことを使います。
 
-完全なプログラム: <a href={mazePy} download="maze.py">maze.py</a> · <a href={mazeC} download="maze.cpp">maze.cpp</a>
+完成版のダウンロード　<a href={mazePy} download="maze.py">maze.py</a> · <a href={mazeC} download="maze.cpp">maze.cpp</a>
 
 ## フィールド \{#the-field\}
 `world1.wbt` で実行しましょう。このワールドは次のようになっています。

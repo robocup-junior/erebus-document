@@ -15,7 +15,7 @@ description: Erebus と競技についてよくある質問です。
 いいえ。[動作環境](/docs/installation/)を参照してください。遅いコンピューターでは、[グラフィックスの設定を下げる](/docs/troubleshooting/#the-simulation-runs-too-slowly)必要があるかもしれません。
 
 ### 新しいバージョンの Webots を使えますか？ {#can-i-use-a-newer-version-of-webots}
-いいえ。Erebus v27 は Webots **R2025a** で動作します。Erebus v26 用の R2023b など、ほかのバージョンを並べてインストールしておくことはできます。
+いいえ。Erebus v27 は Webots **R2025a** で動作します。Erebus v26 用の R2023b など、ほかのバージョンを同じパソコンにインストールしておくこともできます。
 
 ### OpenCV や NumPy などのライブラリを使えますか？ {#can-i-use-libraries-like-opencv-or-numpy}
 はい。作成者のクレジットを表記し、ライセンスを守れば、外部のコードを使えます。チームは学ぶことを優先し、自分たちの解決策のしくみを説明できなければなりません。
@@ -23,7 +23,7 @@ description: Erebus と競技についてよくある質問です。
 ## ゲーム {#the-game}
 
 ### どの順番で学ぶのがいちばんよいですか？ {#what-is-the-best-order-to-learn-things}
-[学習の道のり](/docs/#the-learning-path)に従ってください。ゲームを理解し、ロボットを用意して実行し、基本を学んでから、ゲームをプレイします。
+[学習の進め方](/docs/#the-learning-path)に従ってください。ゲームを理解し、ロボットを用意して実行し、基本を学んでから、ゲームをプレイします。
 
 ### プログラミングの前にロボットを作る必要がありますか？ {#do-i-need-to-make-a-robot-before-programming}
 はい。どのプログラムも読み込んだロボットの上で動くので、[ロボットを用意する](/docs/robot/)から始めてください。急いでいる場合は、完成したスターターロボットをダウンロードできます。

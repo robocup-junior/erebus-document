@@ -10,7 +10,7 @@ Correções e esclarecimentos são publicados no [fórum oficial da RoboCupJunio
 :::
 
 ## O jogo em um minuto {#the-game-in-one-minute}
-O seu robô é colocado sozinho em um labirinto desconhecido. Em 8 minutos, sem nenhuma ajuda sua, ele precisa:
+Seu robô tem 8 minutos para cumprir cinco tarefas em um labirinto desconhecido sem a sua ajuda.
 
 1. **Explorar** o labirinto sem ficar preso nem cair em buracos.
 2. **Encontrar os marcadores nas paredes** (wall tokens), ou seja, as vítimas e os alvos cognitivos, e informar o que cada um é.
@@ -18,7 +18,7 @@ O seu robô é colocado sozinho em um labirinto desconhecido. Em 8 minutos, sem 
 4. **Mapear** o labirinto e enviar o mapa antes do fim da partida.
 5. **Voltar** para onde começou.
 
-Tudo o que vem a seguir explica essas cinco tarefas em detalhes. Você não precisa decorar tudo agora: volte aqui quando for programar cada parte.
+As seções a seguir explicam cada tarefa em detalhes. Consulte-as sempre que precisar durante a programação.
 
 ## Missão e objetivo {#mission-and-objective}
 ![Vista de cima de um campo do Erebus com quatro áreas](../../../docs/rules/rules_environment.png)

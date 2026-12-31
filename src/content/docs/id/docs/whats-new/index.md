@@ -3,7 +3,7 @@ title: Yang baru di v27
 description: Perubahan di Erebus v27 dan aturan 2027 yang memengaruhi robotmu.
 ---
 
-Erebus v27 menerapkan aturan 2027. Jika kamu beralih dari v26, berikut perubahan yang memengaruhi robotmu.
+Erebus v27 mengikuti aturan 2027. Jika sebelumnya kamu memakai v26, perhatikan pengaruh perubahan berikut terhadap robotmu.
 
 | Topik | Sampai 2026 | Mulai 2027 |
 |---|---|---|
@@ -25,7 +25,7 @@ Di [Menjalankan pertama kali](/docs/getting-started/), pelajari cara memakai Mat
 1. Baca balasan `G` sebagai 20 byte. Program yang hanya menerima 16 byte tidak lagi menerima informasi permainan.
 1. Pantau level baterai, dan rencanakan rutemu agar robot mencapai ubin kontak sebelum baterai habis. Lihat [Baterai](/docs/programming/battery/).
 1. Tambahkan ubin kontak ke petamu, sebagai `k`.
-1. Perbarui deteksi korbanmu untuk wajah smiley. Huruf yang kamu laporkan tidak berubah.
-1. Laporkan penanda dari jarak lebih dekat: titik tengah robot dan posisi yang kamu kirim harus berada dalam setengah ubin dari penanda.
-1. Rawa sekarang menghabiskan baterai, bukan waktu, jadi perhitungkan dalam rencana baterai.
+1. Sesuaikan program agar bisa mengenali kondisi korban dari ekspresi wajahnya. Kode huruf yang dikirim tetap sama.
+1. Jarak dari penanda ke pusat robot maupun ke posisi yang kamu laporkan masing-masing tidak boleh melebihi setengah lebar ubin (6 cm).
+1. Saat merencanakan rute, perhitungkan konsumsi daya yang lebih tinggi di rawa. Waktu permainan kini berjalan dengan kecepatan normal di sana.
 1. Instal Webots R2025a dan Python 3.10 atau lebih baru, dan periksa apakah programmu masih berjalan. Lihat [Instalasi](/docs/installation/).

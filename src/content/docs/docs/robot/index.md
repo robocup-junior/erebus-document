@@ -3,7 +3,7 @@ title: Get your robot
 description: Every program runs on a robot that you design. Download the starter robot, or build it yourself.
 ---
 
-In Erebus, **you design your robot**: you choose its sensors and where they go, within a budget. Every program needs one, so the first step is to get a robot and load it in Erebus.
+In Erebus, **you design your own robot**. Choose which sensors to fit and where to place them, keeping an eye on the budget. Load your robot into Erebus before running a program.
 
 ![A real e-puck robot](./real_robot.thumbnail.jpg)
 

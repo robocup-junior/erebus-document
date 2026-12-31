@@ -7,7 +7,7 @@ This page is a guide for the international competition under the 2027 rules. Loc
 
 ## Team requirements
 
-For the international Rescue competition, register **2 to 4 students aged 14 to 19** on 1 July 2027. Each student needs a technical role they can explain. Register at least one Junior Mentor aged 19 or older on that date who will attend and remain reachable. If fewer than two students can attend, contact the organizers early.
+At the international Rescue competition, each team must have **2 to 4 students**. Students must be **14 to 19 years old on 1 July 2027**. Each student must be able to explain their technical role. Register at least one Junior Mentor who will be 19 or older on that date and who will attend the competition and remain reachable throughout. If fewer than two students can attend, contact the organizers as early as possible.
 
 ## Timeline
 
@@ -17,7 +17,7 @@ For the international Rescue competition, register **2 to 4 students aged 14 to 
 | At least 4 weeks before | Organizers give instructions for the web form to prepare the interviews |
 | 3 weeks before the first day | Deadline for the documents |
 | Setup day | Be at the venue early for registration, interviews and the team meetings |
-| Each round | Worlds are revealed just before the games. Programs cannot change after each round's deadline. |
+| Each round | Organizers reveal the worlds just before the games. You may not change your program after the deadline for that round. |
 | After the scoring runs | Technical Challenge |
 
 ## Documents to submit
@@ -61,7 +61,7 @@ Unless organizers announce otherwise, the following settings are used. They affe
 
 ## During the competition
 - Only the captain and co-captain may access the competition area, unless a referee says otherwise.
-- The referee operates the simulation. You cannot touch game equipment after the game starts.
+- Only the referee may operate the simulation once the game starts.
 - Mentors cannot help during the competition. Do not accept remote assistance with your robot, code or strategy from outside the team.
 - Be ready to explain your work: each team member should have a technical role and know how it works.
 

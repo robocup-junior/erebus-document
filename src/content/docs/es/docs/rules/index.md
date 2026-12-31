@@ -10,7 +10,7 @@ Las correcciones y aclaraciones se publican en el [foro oficial de RoboCupJunior
 :::
 
 ## El juego en un minuto {#the-game-in-one-minute}
-Tu robot aparece solo en un laberinto desconocido. En 8 minutos, sin tu ayuda, debe:
+Tu robot tiene 8 minutos para completar cinco tareas en un laberinto desconocido sin tu ayuda.
 
 1. **Explorar** el laberinto sin quedarse atascado ni caer en agujeros.
 2. **Encontrar las marcas en las paredes** (wall tokens), es decir, las víctimas y los objetivos cognitivos de las paredes, e informar de qué es cada una.
@@ -18,7 +18,7 @@ Tu robot aparece solo en un laberinto desconocido. En 8 minutos, sin tu ayuda, d
 4. **Mapear** el laberinto y enviar el mapa antes de que termine la partida.
 5. **Volver** al lugar donde empezó.
 
-Todo lo que sigue explica estas cinco tareas en detalle. No necesitas recordarlo todo ahora: vuelve aquí cuando programes cada parte.
+A continuación se explica cada tarea. Puedes volver a consultar los detalles a medida que programes el robot.
 
 ## Misión y objetivo {#mission-and-objective}
 ![Vista superior de un campo de Erebus con cuatro áreas](../../../docs/rules/rules_environment.png)

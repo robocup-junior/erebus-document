@@ -3,7 +3,7 @@ title: Obtenha seu robô
 description: Todo programa roda em um robô projetado por você. Baixe o robô inicial ou monte-o você mesmo.
 ---
 
-No Erebus, **você projeta o seu robô**: escolhe os sensores dele e onde ficam, dentro de um orçamento. Todo programa precisa de um, então o primeiro passo é obter um robô e carregá-lo no Erebus.
+No Erebus, **você projeta seu próprio robô**. Escolha os sensores e onde instalá-los sem ultrapassar o orçamento. Antes de executar um programa, carregue o robô no Erebus.
 
 ![Um robô e-puck real](../../../docs/robot/real_robot.thumbnail.jpg)
 

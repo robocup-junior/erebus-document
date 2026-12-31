@@ -3,7 +3,7 @@ title: Roboter besorgen
 description: Jedes Programm läuft auf einem Roboter, den du entwirfst. Lade den Starter-Roboter herunter oder bau ihn selbst.
 ---
 
-In Erebus **entwirfst du deinen Roboter selbst**: Du wählst seine Sensoren und wo sie sitzen, im Rahmen eines Budgets. Jedes Programm braucht einen Roboter, also besteht der erste Schritt darin, einen zu besorgen und in Erebus zu laden.
+In Erebus **entwirfst du deinen Roboter selbst**. Du entscheidest, welche Sensoren du wo anbringst. Achte dabei auf dein Budget. Lade deinen Roboter in Erebus, bevor du ein Programm startest.
 
 ![Ein echter e-puck-Roboter](../../../docs/robot/real_robot.thumbnail.jpg)
 
