@@ -44,6 +44,8 @@ Trae:
 ## Ajustes de OpenGL {#opengl-settings}
 Salvo que los organizadores anuncien lo contrario, se usan los siguientes ajustes. Afectan a lo que ven las cámaras, así que haz pruebas con ellos. Los encontrarás en la pestaña OpenGL de las preferencias de Webots.
 
+[Guía para organizadores](/docs/competition/organizers/)
+
 | Ajuste | Valor |
 |---|---|
 | Ambient Occlusion | Low |

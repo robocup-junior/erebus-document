@@ -44,6 +44,8 @@ Apportez :
 ## Réglages OpenGL {#opengl-settings}
 Sauf annonce contraire des organisateurs, les réglages suivants sont utilisés. Ils influent sur ce que voient les caméras : faites vos tests avec eux. Vous les trouverez dans l’onglet OpenGL des préférences de Webots.
 
+[Guide des organisateurs](/docs/competition/organizers/)
+
 | Réglage | Valeur |
 |---|---|
 | Ambient Occlusion | Low |

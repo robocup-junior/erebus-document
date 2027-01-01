@@ -44,6 +44,8 @@ Yanında getirmen gerekenler:
 ## OpenGL ayarları {#opengl-settings}
 Organizatörler aksini duyurmadıkça aşağıdaki ayarlar kullanılır. Kameraların gördüklerini etkiledikleri için bu ayarlarla test et. Bunları Webots tercihlerinin (Preferences) OpenGL sekmesinde bulabilirsin.
 
+[Organizatör kılavuzu](/docs/competition/organizers/)
+
 | Ayar | Değer |
 |---|---|
 | Ambient Occlusion | Low |

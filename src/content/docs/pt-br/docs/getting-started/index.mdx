@@ -7,130 +7,52 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 Primeiro, [instale o Erebus](/docs/installation/) e [prepare seu robô](/docs/robot/). Depois, execute um programa de exemplo e acompanhe o percurso do robô pelo labirinto na janela de controle do Erebus.
 
-## A pasta do Erebus \{#the-erebus-folder\}
-Estas são as principais pastas da versão que você baixou:
-
-| Pasta | Conteúdo |
-|---|---|
-| `game/worlds` | Os mundos (arquivos `.wbt`). Abra um deles para começar. |
-| `game/logs` | Os registros escritos no fim de cada partida |
-| `match-results` | Uma pasta para cada partida, com o replay e o resultado do mapa |
-| `player_controllers` | Controladores de exemplo |
-
 ## A janela de controle \{#the-control-window\}
 1. Abra `game/worlds/world1.wbt` no Webots.
 1. O Webots abre a janela de controle do Erebus (Match Studio) no seu navegador. É nela que você carrega seu programa e executa a partida.
 
 ![A janela de controle do Erebus](../../../docs/getting-started/control_window.png)
 
-De cima para baixo:
-
-| Parte | Uso |
-|---|---|
-| Mundo e estado | O nome do mundo e o estado da partida: Ready, Running, Paused ou Finished |
-| **Robot setup** | Carrega seu programa e seu robô, e conecta um controlador remoto. Veja abaixo. |
-| **Advanced setup** | Opções, explicadas abaixo |
-| **Worlds** | Muda para outro mundo |
-| Pontuação | A pontuação atual |
-| **Robot battery** | O nível de bateria do robô. Abaixo de 20%, mostra "Low battery". Veja [Bateria](/docs/programming/battery/). |
-| **Simulation remaining** | O tempo de partida restante. **Real-world allowance** mostra quanto tempo real resta a mais que o tempo de partida. A partida termina quando qualquer um dos dois acaba. |
-| Controles da partida | Executar, pausar, reposicionar, reiniciar, desistir e salvar o mapa. Veja abaixo. |
-| **Match events** | O histórico da partida, do mais recente para o mais antigo. **Export CSV** salva o histórico em um arquivo. |
-
-O botão no canto superior direito abre a mesma janela como uma janela de navegador separada e menor.
-
 :::note
 Se o [Wireshark](/docs/installation/#optional-wireshark) não estiver instalado, a janela também mostra um aviso de que o acesso à rede não está sendo monitorado e pede que você o confirme. Esse monitoramento é para os organizadores nas competições, então você pode confirmar o aviso e treinar normalmente.
 :::
 
 ### Robot setup \{#robot-setup\}
+
 Clique em **Robot setup** para carregar seu programa e seu robô.
 
 ![O painel Robot setup, com um programa e um robô carregados](../../../docs/getting-started/robot-setup.png)
 
-| Parte | Uso |
-|---|---|
-| **Controller** | **Load file** carrega o programa do seu robô. Arquivos Python são carregados como estão. Programas em C e C++ precisam ser compilados antes. |
-| **Robot JSON** | **Load file** carrega seu robô, o arquivo `.json` feito com o [Robot Customizer](/docs/robot/customizer/) |
-| **Keep files after Reset** | Mantém seu programa e seu robô carregados quando a partida é reiniciada. Vem ativado por padrão. |
-| **Reload before Run** | Carrega seu programa de novo a partir de **Original controller file** a cada partida, para usar suas últimas alterações. Escreva o caminho do arquivo no computador que executa o Webots. |
-| **Remote mode** | Permite que um programa executado fora do Webots controle o robô. Veja [Controlador remoto](/docs/competition/remote-controller/). **Keep on Reset** o mantém ativado quando a partida é reiniciada. |
-| **Docker project path** | Pasta com um `Dockerfile`, para executar seu controlador em um contêiner com **Run Docker**. Veja o repositório [erebus-dockerfiles](https://github.com/robocup-junior/erebus-dockerfiles). É opcional. |
-
-### Controles da partida \{#match-controls\}
-
-![Os controles da partida](../../../docs/getting-started/match-controls.png)
-
-| Botão | Uso |
-|---|---|
-| **Run match** | Inicia a partida. O robô aparece no mundo e seu programa começa. |
-| **Pause** | Para o robô temporariamente. Clique em **Run match** para continuar. |
-| **Relocate** | Declara uma falta de progresso: o robô volta ao último ponto de controle alcançado, e você perde 5 pontos |
-| **Reset** | Reinicia a partida e o mundo |
-| **Give up** | Encerra a partida |
-| **Save map** | Salva o resultado do mapa que seu robô enviou e o abre. Veja [Enviar o mapa](/docs/programming/map-bonus/). |
+[Keep files after Reset · Reload before Run](/docs/match-studio/robot-setup/)
 
 ## Execute um programa \{#run-a-program\}
 <a href={mazeUrl} download="maze.py">Baixe maze.py</a>, um programa completo que faz o robô percorrer o labirinto. É o programa que você mesmo vai escrever em [Navegue pelo labirinto](/docs/programming/navigate-the-maze/).
 
-1. Abra `game/worlds/world1.wbt`.
 1. Clique em **Robot setup** e carregue seu robô com **Load file** em **Robot JSON**, se ainda não fez isso.
 1. Carregue `maze.py` com **Load file** em **Controller**. O nome de cada arquivo aparece quando ele é carregado.
 1. Clique em **Run match**. O robô aparece no mundo e começa a se mover.
 1. Para parar o robô temporariamente, clique em **Pause**.
 1. Se o robô ficar preso, clique em **Relocate** para provocar uma falta de progresso.
-1. Clique em **Reset** para reiniciar a partida. Seu programa e seu robô continuam carregados, então você pode executar de novo.
 
 O programa precisa do OpenCV, que você instalou com as outras [bibliotecas Python](/docs/installation/#python-libraries). As mensagens do seu programa, e os erros, aparecem no console do Webots.
 
 Durante a partida, os eventos aparecem na parte de baixo da janela. Eles dizem exatamente por que você ganhou ou perdeu pontos, então são a melhor ferramenta para conferir seu programa.
 
-![A janela de controle durante uma partida, com os eventos da partida](../../../docs/getting-started/control_window_running.png)
-
 `maze.py` anda na velocidade máxima e nunca substitui a bateria, então em `world1.wbt` a partida termina em menos de dois minutos, com `Battery depleted`. Você vai aprender a cuidar da bateria em [Bateria](/docs/programming/battery/).
+
+**Antes de clicar em Reset**
 
 Antes de pressionar **Reset**, use **Export CSV** para salvar os eventos em ordem cronológica. Os horários indicam o tempo decorrido desde o início da partida. **Reset** limpa a lista. Ao final da partida, o Erebus também grava um registro em `game/logs`.
 
-Com **HTML replay recording** ativado (por padrão), abra `recording/replay.html` na pasta da partida em `match-results`. O visualizador precisa de acesso à internet e WebGL. Arraste o marcador da linha do tempo até um evento e gire ou amplie a imagem para verificar a posição do robô.
+[Eventos da partida e exportação em CSV](/docs/match-studio/events/) · [Replay em 3D](/docs/match-studio/replay/) · [Revisão do mapa](/docs/match-studio/map-review/)
 
-## Usar outros mundos \{#using-other-worlds\}
-Clique em **Worlds** para mudar para outro mundo. Procure um mundo pelo nome, escolha-o e clique em **Load world**. Você também pode adicionar os seus, feitos com o [World Editor](/docs/tools/world-editor/).
-
-![O painel Worlds da janela de controle](../../../docs/getting-started/worlds.png)
-
-Os mundos incluídos no Erebus v27 são:
-
-| Mundo | Finalidade |
-|---|---|
-| `2027_d1r1.wbt`, `2027_d1r2.wbt`, `2027_d2r1.wbt`, `2027_d2r2.wbt` | Mundos de exemplo para as regras de 2027, com ladrilhos de contato e vítimas falsas |
-| `world1.wbt`, `world2.wbt` | Mundos de exemplo. `world2.wbt` inclui a área 4. |
-| `world3.wbt`, `world4.wbt` | Mundos de exemplo maiores, que também incluem **vítimas falsas** |
-| `mapping_example_1.wbt` a `mapping_example_3.wbt` | Mundos para testar seu mapeamento. Veja [Mapeamento](/docs/rules/mapping/). |
-| `mapping_example_1_cyan_tiles.wbt` | `mapping_example_1.wbt` com dois ladrilhos de contato |
-| `NewPassages.wbt` | Exemplo das passagens entre áreas |
-
-## Advanced setup \{#advanced-setup\}
-![O painel Advanced setup da janela de controle](../../../docs/getting-started/settings.png)
-
-**Show head-up display** e **HTML replay recording** vêm ativados. O HUD do Webots mostra o tempo decorrido e o Match Studio mostra o tempo restante.
-
-![Pontuação e tempo decorrido no Webots](../../../docs/getting-started/webots-hud.png)
-
-| Configuração | Uso |
-|---|---|
-| Show head-up display | Mostra a pontuação, o tempo e os últimos eventos na janela do Webots |
-| Automatic camera | Faz a visão seguir o robô |
-| HTML replay recording | Salva cada partida como um replay 3D interativo na pasta `match-results` |
-| Automatic map result | Salva e abre o resultado do mapa assim que o robô o envia |
-| Disable automatic LoP | Desliga a falta de progresso automática depois de 20 segundos. Só para depuração. |
-| Enable debugging | Mostra informações extras no console do Webots, por exemplo por que um marcador informado foi rejeitado |
-
-As **References** na parte de baixo da janela levam ao changelog, a esta documentação e às ferramentas para criar mundos e robôs. Para criar mundos com as regras de 2027, use o [World Editor](https://world.erebus.rcj.cloud/).
-
-## Mova o robô à mão para onde quiser \{#manually-move-the-robot-where-you-want-it-to-go\}
-Quando você clica em um robô na janela de simulação, aparecem setas vermelha, verde e azul. Arraste essas setas com o mouse para mover o robô para qualquer posição. Note que o robô só aparece depois que o programa começa.
-![O robô selecionado no Webots, com setas para movê-lo](../../../docs/getting-started/manual.png)
-
+Clique em **Reset** para reiniciar a partida. Com **Keep files after Reset** ativado por padrão, você pode usar o mesmo programa e o mesmo robô de novo.
 
 ## Próximo passo \{#next\}
 Você viu um robô explorar sozinho. Agora aprenda a programá-lo você mesmo: comece com [Seu primeiro programa](/docs/programming/first-program/).
+
+- <span id="the-erebus-folder"></span>[Arquivos salvos](/docs/match-studio/files/)
+- <span id="match-controls"></span>[Match Studio](/docs/match-studio/)
+- <span id="using-other-worlds"></span>[Mundos](/docs/match-studio/worlds/)
+- <span id="advanced-setup"></span>[Configurações avançadas](/docs/match-studio/advanced-setup/)
+- <span id="manually-move-the-robot-where-you-want-it-to-go"></span>[Mova o robô à mão para onde quiser](/docs/match-studio/worlds/#manually-move-the-robot-where-you-want-it-to-go)

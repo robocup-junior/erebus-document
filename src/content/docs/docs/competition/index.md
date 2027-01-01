@@ -44,6 +44,8 @@ Bring:
 ## OpenGL settings
 Unless organizers announce otherwise, the following settings are used. They affect what the cameras see, so test with them. You can find them in the OpenGL tab of the Webots preferences.
 
+[Organizer guide](/docs/competition/organizers/)
+
 | Setting | Value |
 |---|---|
 | Ambient Occlusion | Low |

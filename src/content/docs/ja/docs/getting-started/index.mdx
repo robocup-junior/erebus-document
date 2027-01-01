@@ -7,130 +7,52 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 まず [Erebus をインストール](/docs/installation/)し、[ロボットを用意](/docs/robot/)してください。次にサンプルプログラムを実行し、コントロールウィンドウでロボットが迷路を探索する様子を確認しましょう。
 
-## Erebus フォルダー \{#the-erebus-folder\}
-ダウンロードしたリリースの主なフォルダーは次のとおりです。
-
-| フォルダー | 内容 |
-|---|---|
-| `game/worlds` | ワールド（`.wbt` ファイル）。どれかを開いて始めます。 |
-| `game/logs` | 各ゲームの終了時に書き出されるゲームログ |
-| `match-results` | 試合ごとのフォルダー。リプレイと地図の結果が入ります |
-| `player_controllers` | コントローラーの例 |
-
 ## コントロールウィンドウ \{#the-control-window\}
 1. Webots で `game/worlds/world1.wbt` を開きます。
 1. Webots が、Web ブラウザーで Erebus のコントロールウィンドウ（Match Studio）を開きます。ここでプログラムを読み込み、ゲームを実行します。
 
 ![Erebus のコントロールウィンドウ](../../../docs/getting-started/control_window.png)
 
-上から順に:
-
-| 部分 | 用途 |
-|---|---|
-| ワールドと状態 | ワールドの名前と、試合の状態: Ready、Running、Paused、Finished |
-| **Robot setup** | プログラムとロボットを読み込み、リモートコントローラーを接続します。下で説明します。 |
-| **Advanced setup** | オプション。下で説明します |
-| **Worlds** | 別のワールドに切り替えます |
-| スコア | 現在のスコア |
-| **Robot battery** | ロボットのバッテリー残量。20% を下回ると「Low battery」と表示されます。[バッテリー](/docs/programming/battery/)を参照してください。 |
-| **Simulation remaining** | 残りのゲーム時間。**Real-world allowance** は、実時間の残りがゲーム時間の残りよりどれだけ多いかを表します。どちらかが 0 になるとゲームは終わります。 |
-| 試合の操作 | 実行、一時停止、再配置、リセット、棄権、地図の保存。下で説明します。 |
-| **Match events** | 試合の履歴（新しい順）。**Export CSV** でファイルに保存できます。 |
-
-右上のボタンを押すと、同じウィンドウを別の小さなブラウザーウィンドウで開けます。
-
 :::note
 [Wireshark](/docs/installation/#optional-wireshark) をインストールしていない場合、ウィンドウにはネットワークアクセスが監視されていないという警告も表示され、確認を求められます。この監視は大会で運営者が使うものなので、警告を確認して、いつもどおり練習してかまいません。
 :::
 
 ### Robot setup \{#robot-setup\}
+
 **Robot setup** を押して、プログラムとロボットを読み込みます。
 
 ![プログラムとロボットを読み込んだ Robot setup パネル](../../../docs/getting-started/robot-setup.png)
 
-| 部分 | 用途 |
-|---|---|
-| **Controller** | **Load file** でロボットのプログラムを読み込みます。Python のファイルはそのまま読み込めます。C や C++ のプログラムは先にコンパイルしておく必要があります。 |
-| **Robot JSON** | **Load file** でロボット、つまり[ロボットカスタマイザー](/docs/robot/customizer/)で作った `.json` ファイルを読み込みます |
-| **Keep files after Reset** | ゲームをリセットしても、プログラムとロボットを読み込んだままにします。初期設定でオンです。 |
-| **Reload before Run** | 試合を実行するたびに **Original controller file** からプログラムを読み込み直し、最新の変更を使います。Webots を実行しているコンピューター上のファイルのパスを書きます。 |
-| **Remote mode** | Webots の外で動いているプログラムでロボットを操作できるようにします。[リモートコントローラー](/docs/competition/remote-controller/)を参照してください。**Keep on Reset** を使うと、ゲームをリセットしてもオンのままになります。 |
-| **Docker project path** | `Dockerfile` のあるフォルダー。**Run Docker** でコントローラーをコンテナーで実行します。[erebus-dockerfiles](https://github.com/robocup-junior/erebus-dockerfiles) リポジトリを参照してください。これは任意です。 |
-
-### 試合の操作 \{#match-controls\}
-
-![試合の操作ボタン](../../../docs/getting-started/match-controls.png)
-
-| ボタン | 用途 |
-|---|---|
-| **Run match** | ゲームを開始します。ワールドにロボットが現れ、プログラムが動き始めます。 |
-| **Pause** | ロボットを一時的に止めます。続けるには **Run match** を押します。 |
-| **Relocate** | 競技進行停止を宣言します。ロボットは最後に到達したチェックポイントに戻り、5 点を失います |
-| **Reset** | ゲームとワールドをリセットします |
-| **Give up** | ゲームを終了します |
-| **Save map** | ロボットが提出した地図の結果を保存して開きます。[地図の提出](/docs/programming/map-bonus/)を参照してください。 |
+[Keep files after Reset · Reload before Run](/docs/match-studio/robot-setup/)
 
 ## プログラムを実行する \{#run-a-program\}
 <a href={mazeUrl} download="maze.py">maze.py をダウンロード</a>します。これは迷路を探索するプログラムの完成例です。[迷路を進む](/docs/programming/navigate-the-maze/)では、このプログラムを一から作ります。
 
-1. `game/worlds/world1.wbt` を開きます。
 1. まだなら、**Robot setup** を押し、**Robot JSON** の **Load file** でロボットを読み込みます。
 1. **Controller** の **Load file** で `maze.py` を読み込みます。読み込まれると、それぞれのファイル名が表示されます。
 1. **Run match** を押します。ワールドにロボットが現れ、動き始めます。
 1. ロボットを一時的に止めるには、**Pause** を押します。
 1. ロボットが動けなくなったら、**Relocate** を押して競技進行停止にします。
-1. **Reset** を押すとゲームがリセットされます。プログラムとロボットは読み込まれたままなので、もう一度実行できます。
 
 このプログラムには OpenCV が必要です。OpenCV はほかの [Python ライブラリ](/docs/installation/#python-libraries)と一緒にインストールしました。プログラムからのメッセージやエラーは Webots のコンソールに表示されます。
 
 ゲーム中は、ウィンドウの下に試合のイベントが表示されます。点が増えたり減ったりした理由が正確にわかるので、プログラムを確認するのにいちばん役立つ道具です。
 
-![ゲーム中のコントロールウィンドウと試合のイベント](../../../docs/getting-started/control_window_running.png)
-
 `maze.py` は全速力で走り、バッテリーを交換しないので、`world1.wbt` では 2 分足らずで `Battery depleted` となってゲームが終わります。バッテリーの管理は[バッテリー](/docs/programming/battery/)で学びます。
+
+**Reset を押す前に**
 
 **Reset** を押すとイベント一覧が消えます。先に **Export CSV** を押して、古い順に並んだイベントを保存しましょう。時刻は試合開始からの経過時間です。ゲーム終了時には `game/logs` にもログが保存されます。
 
-**HTML replay recording** がオン（初期設定）なら、`match-results` 内の試合フォルダーから `recording/replay.html` を開きます。再生にはインターネット接続と WebGL が必要です。タイムラインをイベントの時刻に合わせ、視点を回転したり拡大したりしてロボットの位置を確認できます。
+[試合のイベントと CSV 出力](/docs/match-studio/events/) · [3D リプレイ](/docs/match-studio/replay/) · [提出した地図の確認](/docs/match-studio/map-review/)
 
-## ほかのワールドを使う \{#using-other-worlds\}
-**Worlds** を押すと、別のワールドに切り替えられます。名前でワールドを検索して選び、**Load world** を押します。[ワールドエディター](/docs/tools/world-editor/)で作った自分のワールドを追加することもできます。
-
-![コントロールウィンドウの Worlds パネル](../../../docs/getting-started/worlds.png)
-
-Erebus v27 に含まれるワールドは次のとおりです。
-
-| ワールド | 用途 |
-|---|---|
-| `2027_d1r1.wbt`、`2027_d1r2.wbt`、`2027_d2r1.wbt`、`2027_d2r2.wbt` | 2027 年ルールの例のワールド。コンタクトタイルと偽物の被災者があります |
-| `world1.wbt`、`world2.wbt` | 例のワールド。`world2.wbt` にはエリア 4 があります。 |
-| `world3.wbt`、`world4.wbt` | より大きな例のワールドで、**偽物の被災者**もあります |
-| `mapping_example_1.wbt` から `mapping_example_3.wbt` | 地図作成をテストするためのワールド。[地図作成](/docs/rules/mapping/)を参照してください。 |
-| `mapping_example_1_cyan_tiles.wbt` | `mapping_example_1.wbt` にコンタクトタイルを 2 つ加えたもの |
-| `NewPassages.wbt` | エリア間の通路の例 |
-
-## Advanced setup \{#advanced-setup\}
-![コントロールウィンドウの Advanced setup パネル](../../../docs/getting-started/settings.png)
-
-初期設定では **Show head-up display** と **HTML replay recording** がオンです。Webots の画面上には経過時間が、Match Studio には残り時間が表示されます。
-
-![スコア、経過時間、チェックポイント到達を表示する Webots の HUD](../../../docs/getting-started/webots-hud.png)
-
-| 設定 | 用途 |
-|---|---|
-| Show head-up display | Webots のウィンドウにスコア、時間、最新のイベントを表示します |
-| Automatic camera | 視点がロボットを追いかけるようにします |
-| HTML replay recording | 試合ごとに、インタラクティブな 3D リプレイを `match-results` フォルダーに保存します |
-| Automatic map result | ロボットが地図を提出したらすぐに、地図の結果を保存して開きます |
-| Disable automatic LoP | 20 秒後の自動の競技進行停止を止めます。デバッグ専用です。 |
-| Enable debugging | Webots のコンソールに追加の情報を表示します。たとえば、壁のトークンの報告が拒否された理由などです |
-
-ウィンドウの下にある **References** から、変更履歴、このドキュメント、ワールドやロボットを作るツールに移動できます。2027 年ルールのワールドを作るには、[ワールドエディター](https://world.erebus.rcj.cloud/)を使います。
-
-## ロボットを好きな位置に手動で動かす \{#manually-move-the-robot-where-you-want-it-to-go\}
-シミュレーションウィンドウでロボットをクリックすると、赤、緑、青の矢印が表示されます。この矢印をマウスでドラッグすると、ロボットを好きな位置に動かせます。ロボットはプログラムが開始するまで表示されないことに注意してください。
-![Webots で選択したロボットと、移動用の矢印](../../../docs/getting-started/manual.png)
-
+**Reset** で試合をリセットします。初期設定では **Keep files after Reset** がオンなので、同じプログラムとロボットでもう一度実行できます。
 
 ## 次へ \{#next\}
 ロボットが自分で探索するところを見ました。次は自分でプログラムを書いてみましょう。[初めてのプログラム](/docs/programming/first-program/)から始めます。
+
+- <span id="the-erebus-folder"></span>[保存ファイル](/docs/match-studio/files/)
+- <span id="match-controls"></span>[Match Studio](/docs/match-studio/)
+- <span id="using-other-worlds"></span>[ワールドの選択](/docs/match-studio/worlds/)
+- <span id="advanced-setup"></span>[詳細設定](/docs/match-studio/advanced-setup/)
+- <span id="manually-move-the-robot-where-you-want-it-to-go"></span>[ロボットを好きな位置に手動で動かす](/docs/match-studio/worlds/#manually-move-the-robot-where-you-want-it-to-go)

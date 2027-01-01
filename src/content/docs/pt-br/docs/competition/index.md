@@ -44,6 +44,8 @@ Leve:
 ## Configurações de OpenGL {#opengl-settings}
 A menos que os organizadores anunciem outra coisa, são usadas as configurações a seguir. Elas afetam o que as câmeras veem, então teste com elas. Você as encontra na aba OpenGL das preferências do Webots.
 
+[Guia dos organizadores](/docs/competition/organizers/)
+
 | Configuração | Valor |
 |---|---|
 | Ambient Occlusion | Low |

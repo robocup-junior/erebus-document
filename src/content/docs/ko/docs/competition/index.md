@@ -44,6 +44,8 @@ Rescue 국제 대회에서는 **2027년 7월 1일 기준 만 14`19세인 학생 
 ## OpenGL 설정 {#opengl-settings}
 주최 측이 따로 공지하지 않으면 다음 설정을 사용해요. 카메라에 보이는 모습에 영향을 주므로, 이 설정으로 테스트하세요. Webots 환경 설정(Preferences)의 OpenGL 탭에서 찾을 수 있어요.
 
+[대회 운영 가이드](/docs/competition/organizers/)
+
 | 설정 | 값 |
 |---|---|
 | Ambient Occlusion | Low |

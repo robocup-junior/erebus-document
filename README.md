@@ -102,3 +102,4 @@ Before a release, run each example on the starter robot in Erebus: load the robo
 1. Check the example matrices in `rules/mapping/index.md`. If the worlds have changed, they must be generated again from the new version.
 1. Give the new version its own accent colour, so that readers can tell the versions apart: change the `--sl-color-accent*` and `--erebus-highlight*` variables at the top of `src/styles/theme.css`.
 1. Retake the screenshots and the home page clips (`public/home/`) with the new version.
+1. Check the Match Studio walkthroughs in `public/images/erebus/` against the new release. All languages share these GIFs. The v27 files come from [RoboCupJunior Erebus, docs/media](https://github.com/robocup-junior/erebus/tree/e66fd44801a4328184715728d0ac2b340857be99/docs/media). When replacing them, update the image dimensions and translated alt text where needed.

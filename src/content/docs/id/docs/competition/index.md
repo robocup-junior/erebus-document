@@ -44,6 +44,8 @@ Bawalah:
 ## Pengaturan OpenGL {#opengl-settings}
 Kecuali panitia mengumumkan hal lain, pengaturan berikut yang digunakan. Pengaturan ini memengaruhi apa yang dilihat kamera, jadi lakukan pengujian dengannya. Kamu bisa menemukannya di tab OpenGL pada Preferences Webots.
 
+[Panduan penyelenggara](/docs/competition/organizers/)
+
 | Pengaturan | Nilai |
 |---|---|
 | Ambient Occlusion | Low |

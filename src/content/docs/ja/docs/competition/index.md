@@ -44,6 +44,8 @@ description: RoboCupJunior Rescue Simulation 競技に向けて準備するた�
 ## OpenGL の設定 {#opengl-settings}
 運営者から別の発表がない限り、次の設定が使われます。カメラに写るものに影響するので、この設定でテストしてください。設定は Webots の Preferences の OpenGL タブにあります。
 
+[大会運営者向けガイド](/docs/competition/organizers/)
+
 | 設定 | 値 |
 |---|---|
 | Ambient Occlusion | Low |

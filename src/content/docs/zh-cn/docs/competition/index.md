@@ -44,6 +44,8 @@ description: 为 RoboCupJunior Rescue Simulation（救援仿真）比赛做准�
 ## OpenGL 设置 {#opengl-settings}
 除非组织者另行公布，否则会使用以下设置。它们会影响摄像头看到的画面，所以请用这些设置进行测试。你可以在 Webots 首选项（Preferences）的 OpenGL 标签页中找到它们。
 
+[赛事组织指南](/docs/competition/organizers/)
+
 | 设置 | 值 |
 |---|---|
 | Ambient Occlusion | Low |

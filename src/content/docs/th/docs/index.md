@@ -16,9 +16,10 @@ Erebus เป็นแพลตฟอร์มสำหรับการแข�
 | **1. เกม** | [สรุปกติกา](/docs/rules/) | รู้ภารกิจ สนาม และวิธีทำคะแนน |
 | **2. หุ่นยนต์ของคุณ** | [รับหุ่นยนต์ของคุณ](/docs/robot/), [ประกอบหุ่นยนต์ของคุณ](/docs/robot/build/) | โหลดหุ่นยนต์เริ่มต้นใน Erebus ได้ |
 | **3. การรันครั้งแรก** | [การรันครั้งแรกของคุณ](/docs/getting-started/) | ดูหุ่นยนต์ของคุณสำรวจ และรู้จักหน้าต่างควบคุม |
-| **4. พื้นฐานการเขียนโปรแกรม** | [โปรแกรมแรกของคุณ](/docs/programming/first-program/), [การเคลื่อนที่](/docs/programming/movement/), [เซนเซอร์](/docs/programming/sensors/) | ทำให้หุ่นยนต์เคลื่อนที่และรับรู้ได้ |
-| **5. เล่นเกม** | [นำทางในเขาวงกต](/docs/programming/navigate-the-maze/), [การสื่อสาร](/docs/programming/communication/), [สัญลักษณ์บนผนัง](/docs/programming/wall-tokens/), [แบตเตอรี่](/docs/programming/battery/), [การสำรวจและการทำแผนที่](/docs/programming/exploring/), [กติกาการทำแผนที่](/docs/rules/mapping/), [การส่งแผนที่](/docs/programming/map-bonus/) | ทำคะแนนได้ทุกรูปแบบ |
-| **6. แข่งขัน** | [การเตรียมตัวสำหรับการแข่งขัน](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | พร้อมสำหรับการแข่งขัน |
+| **4. Match Studio** | [ภาพรวม](/docs/match-studio/), [การตั้งค่าหุ่นยนต์](/docs/match-studio/robot-setup/), [เหตุการณ์ในการแข่งขันและการส่งออก CSV](/docs/match-studio/events/), [รีเพลย์ 3 มิติ](/docs/match-studio/replay/) | ตั้งค่าการแข่งขัน ตรวจสอบเหตุการณ์ และดูรีเพลย์ |
+| **5. พื้นฐานการเขียนโปรแกรม** | [โปรแกรมแรกของคุณ](/docs/programming/first-program/), [การเคลื่อนที่](/docs/programming/movement/), [เซนเซอร์](/docs/programming/sensors/) | ทำให้หุ่นยนต์เคลื่อนที่และรับรู้ได้ |
+| **6. เล่นเกม** | [นำทางในเขาวงกต](/docs/programming/navigate-the-maze/), [การสื่อสาร](/docs/programming/communication/), [สัญลักษณ์บนผนัง](/docs/programming/wall-tokens/), [แบตเตอรี่](/docs/programming/battery/), [การสำรวจและการทำแผนที่](/docs/programming/exploring/), [กติกาการทำแผนที่](/docs/rules/mapping/), [การส่งแผนที่](/docs/programming/map-bonus/) | ทำคะแนนได้ทุกรูปแบบ |
+| **7. แข่งขัน** | [การเตรียมตัวสำหรับการแข่งขัน](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | พร้อมสำหรับการแข่งขัน |
 
 ตัวอย่างทุกอันใช้[หุ่นยนต์เริ่มต้น](/docs/robot/) ดังนั้นให้โหลดหุ่นยนต์นี้ก่อนรันตัวอย่าง
 

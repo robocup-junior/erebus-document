@@ -160,6 +160,20 @@ export default defineConfig({
 					items: [{ ...label('sidebar.yourFirstRun'), slug: 'docs/getting-started' }],
 				},
 				{
+					...label('sidebar.matchStudio'),
+					collapsed: true,
+					items: [
+						{ ...label('sidebar.overview'), slug: 'docs/match-studio' },
+						'docs/match-studio/robot-setup',
+						'docs/match-studio/advanced-setup',
+						'docs/match-studio/worlds',
+						'docs/match-studio/events',
+						'docs/match-studio/replay',
+						'docs/match-studio/map-review',
+						'docs/match-studio/files',
+					],
+				},
+				{
 					...label('sidebar.programmingBasics'),
 					items: [
 						{ ...label('sidebar.overview'), slug: 'docs/programming' },
@@ -203,6 +217,15 @@ export default defineConfig({
 								'docs/competition/remote-controller/windows',
 								'docs/competition/remote-controller/mac',
 								{ ...label('sidebar.linux'), slug: 'docs/competition/remote-controller/linux' },
+							],
+						},
+						{
+							...label('sidebar.organizers'),
+							collapsed: true,
+							items: [
+								'docs/competition/organizers',
+								'docs/competition/organizers/battery',
+								'docs/competition/organizers/publishing',
 							],
 						},
 						{ ...label('sidebar.upcomingEvents'), slug: 'docs/events/upcoming-events' },

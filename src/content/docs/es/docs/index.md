@@ -16,9 +16,10 @@ Sigue los pasos en orden. Cada uno se basa en el anterior.
 | **1. El juego** | [Resumen de las reglas](/docs/rules/) | Conocer la misión, el campo y cómo puntuar |
 | **2. Tu robot** | [Consigue tu robot](/docs/robot/), [Construye tu robot](/docs/robot/build/) | Tener el robot inicial cargado en Erebus |
 | **3. Primera ejecución** | [Tu primera ejecución](/docs/getting-started/) | Ver a tu robot explorar y conocer la ventana de control |
-| **4. Fundamentos de programación** | [Tu primer programa](/docs/programming/first-program/), [Movimiento](/docs/programming/movement/), [Sensores](/docs/programming/sensors/) | Hacer que tu robot se mueva y perciba |
-| **5. Juega** | [Recorre el laberinto](/docs/programming/navigate-the-maze/), [Comunicación](/docs/programming/communication/), [Marcas en las paredes](/docs/programming/wall-tokens/), [Batería](/docs/programming/battery/), [Explorar y mapear](/docs/programming/exploring/), [Reglas del mapa](/docs/rules/mapping/), [Enviar el mapa](/docs/programming/map-bonus/) | Sumar puntos de todas las formas |
-| **6. Compite** | [Prepararse para una competición](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Estar listo para una competición |
+| **4. Match Studio** | [Resumen](/docs/match-studio/), [Configuración del robot](/docs/match-studio/robot-setup/), [Eventos de la partida y exportación a CSV](/docs/match-studio/events/), [Repetición en 3D](/docs/match-studio/replay/) | Configurar una partida, revisar los eventos y ver la repetición |
+| **5. Fundamentos de programación** | [Tu primer programa](/docs/programming/first-program/), [Movimiento](/docs/programming/movement/), [Sensores](/docs/programming/sensors/) | Hacer que tu robot se mueva y perciba |
+| **6. Juega** | [Recorre el laberinto](/docs/programming/navigate-the-maze/), [Comunicación](/docs/programming/communication/), [Marcas en las paredes](/docs/programming/wall-tokens/), [Batería](/docs/programming/battery/), [Explorar y mapear](/docs/programming/exploring/), [Reglas del mapa](/docs/rules/mapping/), [Enviar el mapa](/docs/programming/map-bonus/) | Sumar puntos de todas las formas |
+| **7. Compite** | [Prepararse para una competición](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Estar listo para una competición |
 
 Todos los ejemplos usan el [robot inicial](/docs/robot/), así que cárgalo antes de ejecutarlos.
 

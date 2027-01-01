@@ -16,9 +16,10 @@ Erebus 是機器人救援模擬競賽平台。你要設計機器人並撰寫程�
 | **1. 比賽** | [規則摘要](/docs/rules/) | 了解任務、場地和計分方式 |
 | **2. 你的機器人** | [取得機器人](/docs/robot/)、[組裝機器人](/docs/robot/build/) | 在 Erebus 中載入入門機器人 |
 | **3. 首次執行** | [首次執行](/docs/getting-started/) | 看著你的機器人探索，並認識控制視窗 |
-| **4. 程式設計基礎** | [第一個程式](/docs/programming/first-program/)、[移動](/docs/programming/movement/)、[感測器](/docs/programming/sensors/) | 讓你的機器人移動和感測 |
-| **5. 進行比賽** | [迷宮導航](/docs/programming/navigate-the-maze/)、[通訊](/docs/programming/communication/)、[牆上的標記](/docs/programming/wall-tokens/)、[電池](/docs/programming/battery/)、[探索與建圖](/docs/programming/exploring/)、[地圖規則](/docs/rules/mapping/)、[提交地圖](/docs/programming/map-bonus/) | 用各種方式得分 |
-| **6. 參加比賽** | [賽前準備](/docs/competition/)、[Remote Controller](/docs/competition/remote-controller/) | 做好參加比賽的準備 |
+| **4. Match Studio** | [概覽](/docs/match-studio/)、[機器人設定](/docs/match-studio/robot-setup/)、[比賽事件與 CSV 匯出](/docs/match-studio/events/)、[3D 重播](/docs/match-studio/replay/) | 設定比賽、查看比賽事件與 3D 重播 |
+| **5. 程式設計基礎** | [第一個程式](/docs/programming/first-program/)、[移動](/docs/programming/movement/)、[感測器](/docs/programming/sensors/) | 讓你的機器人移動和感測 |
+| **6. 進行比賽** | [迷宮導航](/docs/programming/navigate-the-maze/)、[通訊](/docs/programming/communication/)、[牆上的標記](/docs/programming/wall-tokens/)、[電池](/docs/programming/battery/)、[探索與建圖](/docs/programming/exploring/)、[地圖規則](/docs/rules/mapping/)、[提交地圖](/docs/programming/map-bonus/) | 用各種方式得分 |
+| **7. 參加比賽** | [賽前準備](/docs/competition/)、[Remote Controller](/docs/competition/remote-controller/) | 做好參加比賽的準備 |
 
 每個範例都使用[入門機器人](/docs/robot/)，所以執行前請先載入它。
 

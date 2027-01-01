@@ -29,10 +29,6 @@ import CodeTabs from '@/components/CodeTabs.astro';
 ## 查看你的地图 \{#reviewing-your-map\}
 在控制窗口中按 **Save map**，就能看到你的地图是如何计分的。Erebus 会把结果保存在 `match-results` 中该场比赛的 `map` 文件夹里，并在浏览器中打开。如果开启 **Advanced setup** 中的 **Automatic map result**，地图一被评估就会打开。
 
-请在**按 Reset 之前**保存地图。要再次查看，请打开比赛文件夹中的 `map/map-review.html`。录像 ZIP 只包含回放，分享时请另行保留 `map` 文件夹。
-
-![示例地图的查看结果：每个单元格都正确](../../../../docs/programming/map-bonus/map-review.png)
-
-错误的单元格会标成红色。点击一个单元格，可以看到机器人发送的值和正确答案。**Save matrix** 保存机器人发送的地图，**Save PNG** 保存图片。
+[地图核对](/docs/match-studio/map-review/)
 
 Erebus 发布包中 `player_controllers` 文件夹里的示例 `MapScorerExample.py` 也是以同样的方式工作的。

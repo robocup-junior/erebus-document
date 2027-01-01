@@ -16,9 +16,10 @@ Adımları sırayla izle. Her adım bir öncekinin üzerine kurulur.
 | **1. Oyun** | [Kural özeti](/docs/rules/) | Görevi, sahayı ve nasıl puan kazanılacağını bilirsin |
 | **2. Robotun** | [Robotunu edin](/docs/robot/), [Robotunu yap](/docs/robot/build/) | Başlangıç robotunu Erebus'a yüklemiş olursun |
 | **3. İlk çalıştırma** | [İlk çalıştırman](/docs/getting-started/) | Robotunun keşfini izler ve kontrol penceresini tanırsın |
-| **4. Programlamanın temelleri** | [İlk programın](/docs/programming/first-program/), [Hareket](/docs/programming/movement/), [Sensörler](/docs/programming/sensors/) | Robotunu hareket ettirir ve algılamasını sağlarsın |
-| **5. Oyunu oyna** | [Labirentte yol bul](/docs/programming/navigate-the-maze/), [İletişim](/docs/programming/communication/), [Duvar işaretleri](/docs/programming/wall-tokens/), [Batarya](/docs/programming/battery/), [Keşif ve haritalama](/docs/programming/exploring/), [Haritalama kuralları](/docs/rules/mapping/), [Haritayı gönderme](/docs/programming/map-bonus/) | Her yoldan puan kazanırsın |
-| **6. Yarış** | [Yarışmaya hazırlanma](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Bir yarışmaya hazır olursun |
+| **4. Match Studio** | [Genel bakış](/docs/match-studio/), [Robot ayarları](/docs/match-studio/robot-setup/), [Maç olayları ve CSV dışa aktarımı](/docs/match-studio/events/), [3B tekrar](/docs/match-studio/replay/) | Maçı ayarla, olayları incele ve maç tekrarını izle |
+| **5. Programlamanın temelleri** | [İlk programın](/docs/programming/first-program/), [Hareket](/docs/programming/movement/), [Sensörler](/docs/programming/sensors/) | Robotunu hareket ettirir ve algılamasını sağlarsın |
+| **6. Oyunu oyna** | [Labirentte yol bul](/docs/programming/navigate-the-maze/), [İletişim](/docs/programming/communication/), [Duvar işaretleri](/docs/programming/wall-tokens/), [Batarya](/docs/programming/battery/), [Keşif ve haritalama](/docs/programming/exploring/), [Haritalama kuralları](/docs/rules/mapping/), [Haritayı gönderme](/docs/programming/map-bonus/) | Her yoldan puan kazanırsın |
+| **7. Yarış** | [Yarışmaya hazırlanma](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Bir yarışmaya hazır olursun |
 
 Her örnek [başlangıç robotunu](/docs/robot/) kullanır, bu yüzden örnekleri çalıştırmadan önce onu yükle.
 

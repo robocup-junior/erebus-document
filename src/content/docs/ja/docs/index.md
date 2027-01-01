@@ -16,9 +16,10 @@ Erebus は、救助活動をシミュレーションするロボット競技用�
 | **1. ゲーム** | [ルールの概要](/docs/rules/) | ミッション、フィールド、得点のしかたを知る |
 | **2. ロボット** | [ロボットを用意する](/docs/robot/)、[ロボットを組み立てる](/docs/robot/build/) | スターターロボットを Erebus に読み込む |
 | **3. 初めての実行** | [初めての実行](/docs/getting-started/) | ロボットが探索する様子を見て、コントロールウィンドウの使い方を覚える |
-| **4. プログラミングの基本** | [最初のプログラム](/docs/programming/first-program/)、[移動](/docs/programming/movement/)、[センサー](/docs/programming/sensors/) | ロボットを動かし、センサーで周りを読み取る |
-| **5. ゲームをプレイする** | [迷路を進む](/docs/programming/navigate-the-maze/)、[通信](/docs/programming/communication/)、[壁のトークン](/docs/programming/wall-tokens/)、[バッテリー](/docs/programming/battery/)、[探索と地図作成](/docs/programming/exploring/)、[地図作成のルール](/docs/rules/mapping/)、[地図の提出](/docs/programming/map-bonus/) | 競技の得点方法を一通り試す |
-| **6. 競技に出る** | [競技の準備](/docs/competition/)、[Remote Controller](/docs/competition/remote-controller/) | 競技に向けて準備を整える |
+| **4. Match Studio** | [概要](/docs/match-studio/)、[ロボットの設定](/docs/match-studio/robot-setup/)、[試合のイベントと CSV 出力](/docs/match-studio/events/)、[3D リプレイ](/docs/match-studio/replay/) | 試合を設定し、イベントとリプレイでロボットの動きを確認する |
+| **5. プログラミングの基本** | [最初のプログラム](/docs/programming/first-program/)、[移動](/docs/programming/movement/)、[センサー](/docs/programming/sensors/) | ロボットを動かし、センサーで周りを読み取る |
+| **6. ゲームをプレイする** | [迷路を進む](/docs/programming/navigate-the-maze/)、[通信](/docs/programming/communication/)、[壁のトークン](/docs/programming/wall-tokens/)、[バッテリー](/docs/programming/battery/)、[探索と地図作成](/docs/programming/exploring/)、[地図作成のルール](/docs/rules/mapping/)、[地図の提出](/docs/programming/map-bonus/) | 競技の得点方法を一通り試す |
+| **7. 競技に出る** | [競技の準備](/docs/competition/)、[Remote Controller](/docs/competition/remote-controller/) | 競技に向けて準備を整える |
 
 すべての例で[スターターロボット](/docs/robot/)を使うので、実行する前に読み込んでおいてください。
 

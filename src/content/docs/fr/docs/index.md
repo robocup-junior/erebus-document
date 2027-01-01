@@ -16,9 +16,10 @@ Suivez les étapes dans l’ordre. Chacune s’appuie sur la précédente.
 | **1. Le jeu** | [Résumé des règles](/docs/rules/) | Connaître la mission, le terrain et la façon de marquer des points |
 | **2. Votre robot** | [Obtenir votre robot](/docs/robot/), [Construire votre robot](/docs/robot/build/) | Avoir le robot de départ chargé dans Erebus |
 | **3. Premier essai** | [Votre premier essai](/docs/getting-started/) | Regarder votre robot explorer, et connaître la fenêtre de contrôle |
-| **4. Bases de la programmation** | [Votre premier programme](/docs/programming/first-program/), [Déplacement](/docs/programming/movement/), [Capteurs](/docs/programming/sensors/) | Faire bouger votre robot et lui faire percevoir son environnement |
-| **5. Jouer** | [Parcourir le labyrinthe](/docs/programming/navigate-the-maze/), [Communication](/docs/programming/communication/), [Marqueurs muraux](/docs/programming/wall-tokens/), [Batterie](/docs/programming/battery/), [Explorer et cartographier](/docs/programming/exploring/), [Règles de cartographie](/docs/rules/mapping/), [Soumettre la carte](/docs/programming/map-bonus/) | Marquer des points de toutes les façons possibles |
-| **6. Concourir** | [Se préparer à une compétition](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Être prêt pour une compétition |
+| **4. Match Studio** | [Vue d’ensemble](/docs/match-studio/), [Configuration du robot](/docs/match-studio/robot-setup/), [Événements du match et export CSV](/docs/match-studio/events/), [Rediffusion 3D](/docs/match-studio/replay/) | Configurer un match, consulter les événements et regarder la rediffusion |
+| **5. Bases de la programmation** | [Votre premier programme](/docs/programming/first-program/), [Déplacement](/docs/programming/movement/), [Capteurs](/docs/programming/sensors/) | Faire bouger votre robot et lui faire percevoir son environnement |
+| **6. Jouer** | [Parcourir le labyrinthe](/docs/programming/navigate-the-maze/), [Communication](/docs/programming/communication/), [Marqueurs muraux](/docs/programming/wall-tokens/), [Batterie](/docs/programming/battery/), [Explorer et cartographier](/docs/programming/exploring/), [Règles de cartographie](/docs/rules/mapping/), [Soumettre la carte](/docs/programming/map-bonus/) | Marquer des points de toutes les façons possibles |
+| **7. Concourir** | [Se préparer à une compétition](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Être prêt pour une compétition |
 
 Tous les exemples utilisent le [robot de départ](/docs/robot/) : chargez-le avant de les exécuter.
 

@@ -7,130 +7,52 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 [Installiere zuerst Erebus](/docs/installation/) und [bereite deinen Roboter vor](/docs/robot/). Dann startest du ein Beispielprogramm und verfolgst im Steuerfenster, wie dein Roboter das Labyrinth erkundet.
 
-## Der Erebus-Ordner \{#the-erebus-folder\}
-Das sind die wichtigsten Ordner des Releases, das du heruntergeladen hast:
-
-| Ordner | Inhalt |
-|---|---|
-| `game/worlds` | Die Welten (`.wbt`-Dateien). Öffne eine davon, um zu beginnen. |
-| `game/logs` | Die Spielprotokolle, die am Ende jedes Spiels geschrieben werden |
-| `match-results` | Ein Ordner für jedes Spiel, mit seiner Wiederholung und seinem Kartenergebnis |
-| `player_controllers` | Beispiel-Controller |
-
 ## Das Steuerfenster \{#the-control-window\}
 1. Öffne `game/worlds/world1.wbt` in Webots.
 1. Webots öffnet das Erebus-Steuerfenster (Match Studio) in deinem Webbrowser. Hier lädst du dein Programm und startest das Spiel.
 
 ![Das Erebus-Steuerfenster](../../../docs/getting-started/control_window.png)
 
-Von oben nach unten:
-
-| Teil | Verwendung |
-|---|---|
-| Welt und Status | Der Name der Welt und der Zustand des Spiels: Ready, Running, Paused oder Finished |
-| **Robot setup** | Lädt dein Programm und deinen Roboter und verbindet einen Remote-Controller. Siehe unten. |
-| **Advanced setup** | Optionen, unten erklärt |
-| **Worlds** | Wechselt zu einer anderen Welt |
-| Punktzahl | Die aktuelle Punktzahl |
-| **Robot battery** | Der Akkustand des Roboters. Unter 20 % zeigt er „Low battery“ an. Siehe [Akku](/docs/programming/battery/). |
-| **Simulation remaining** | Die verbleibende Spielzeit. **Real-world allowance** zeigt, wie viel mehr Echtzeit als Spielzeit übrig ist. Das Spiel endet, wenn eine der beiden abläuft. |
-| Spielsteuerung | Starten, pausieren, versetzen, zurücksetzen, aufgeben und die Karte speichern. Siehe unten. |
-| **Match events** | Der Verlauf des Spiels, das Neueste zuerst. **Export CSV** speichert ihn als Datei. |
-
-Die Schaltfläche oben rechts öffnet dasselbe Fenster als eigenes, kleineres Browserfenster.
-
 :::note
 Wenn [Wireshark](/docs/installation/#optional-wireshark) nicht installiert ist, zeigt das Fenster außerdem eine Warnung, dass der Netzwerkzugriff nicht überwacht wird, und bittet dich, sie zu bestätigen. Diese Überwachung ist für Veranstalter bei Wettbewerben gedacht, also kannst du die Warnung bestätigen und wie gewohnt üben.
 :::
 
 ### Robot setup \{#robot-setup\}
+
 Drücke auf **Robot setup**, um dein Programm und deinen Roboter zu laden.
 
 ![Das Panel Robot setup, mit geladenem Programm und Roboter](../../../docs/getting-started/robot-setup.png)
 
-| Teil | Verwendung |
-|---|---|
-| **Controller** | **Load file** lädt das Programm deines Roboters. Python-Dateien werden so geladen, wie sie sind. C- und C++-Programme müssen vorher kompiliert werden. |
-| **Robot JSON** | **Load file** lädt deinen Roboter, die mit dem [Robot Customizer](/docs/robot/customizer/) erstellte `.json`-Datei |
-| **Keep files after Reset** | Lässt dein Programm und deinen Roboter geladen, wenn das Spiel zurückgesetzt wird. Standardmäßig eingeschaltet. |
-| **Reload before Run** | Lädt dein Programm bei jedem Spielstart erneut aus **Original controller file**, damit deine neuesten Änderungen verwendet werden. Gib den Pfad der Datei auf dem Computer an, auf dem Webots läuft. |
-| **Remote mode** | Lässt ein Programm, das außerhalb von Webots läuft, den Roboter steuern. Siehe [Remote Controller](/docs/competition/remote-controller/). **Keep on Reset** lässt es eingeschaltet, wenn das Spiel zurückgesetzt wird. |
-| **Docker project path** | Ordner mit einem `Dockerfile`, um deinen Controller mit **Run Docker** in einem Container auszuführen. Siehe das Repository [erebus-dockerfiles](https://github.com/robocup-junior/erebus-dockerfiles). Das ist optional. |
-
-### Spielsteuerung \{#match-controls\}
-
-![Die Spielsteuerung](../../../docs/getting-started/match-controls.png)
-
-| Schaltfläche | Verwendung |
-|---|---|
-| **Run match** | Startet das Spiel. Der Roboter erscheint in der Welt, und dein Programm startet. |
-| **Pause** | Hält den Roboter vorübergehend an. Drücke **Run match**, um fortzufahren. |
-| **Relocate** | Ruft einen fehlenden Fortschritt aus: Der Roboter kehrt zum letzten erreichten Checkpoint zurück, und du verlierst 5 Punkte |
-| **Reset** | Setzt das Spiel und die Welt zurück |
-| **Give up** | Beendet das Spiel |
-| **Save map** | Speichert das Ergebnis der Karte, die dein Roboter abgegeben hat, und öffnet es. Siehe [Die Karte abgeben](/docs/programming/map-bonus/). |
+[Keep files after Reset · Reload before Run](/docs/match-studio/robot-setup/)
 
 ## Ein Programm ausführen \{#run-a-program\}
 <a href={mazeUrl} download="maze.py">Lade maze.py herunter</a>, ein vollständiges Programm, das den Roboter durch das Labyrinth fahren lässt. Es ist das Programm, das du in [Durch das Labyrinth navigieren](/docs/programming/navigate-the-maze/) selbst schreiben wirst.
 
-1. Öffne `game/worlds/world1.wbt`.
 1. Drücke auf **Robot setup** und lade deinen Roboter mit **Load file** unter **Robot JSON**, falls noch nicht geschehen.
 1. Lade `maze.py` mit **Load file** unter **Controller**. Sobald eine Datei geladen ist, erscheint ihr Name.
 1. Drücke auf **Run match**. Der Roboter erscheint in der Welt und fährt los.
 1. Um den Roboter vorübergehend anzuhalten, drücke auf **Pause**.
 1. Wenn der Roboter feststeckt, drücke auf **Relocate**, um einen fehlenden Fortschritt auszulösen.
-1. Drücke auf **Reset**, um das Spiel zurückzusetzen. Dein Programm und dein Roboter bleiben geladen, sodass du es erneut ausführen kannst.
 
 Das Programm braucht OpenCV, das du mit den anderen [Python-Bibliotheken](/docs/installation/#python-libraries) installiert hast. Meldungen deines Programms und Fehler erscheinen in der Webots-Konsole.
 
 Während das Spiel läuft, erscheinen die Spielereignisse unten im Fenster. Sie zeigen dir genau, warum du Punkte gewonnen oder verloren hast, und sind daher das beste Werkzeug, um dein Programm zu prüfen.
 
-![Das Steuerfenster während eines Spiels, mit den Spielereignissen](../../../docs/getting-started/control_window_running.png)
-
 `maze.py` fährt mit voller Geschwindigkeit und tauscht seinen Akku nie aus. Auf `world1.wbt` endet das Spiel deshalb nach weniger als zwei Minuten mit `Battery depleted`. Wie du dich um den Akku kümmerst, lernst du in [Akku](/docs/programming/battery/).
+
+**Vor dem Zurücksetzen**
 
 Speichere die Ereignisse vor **Reset** mit **Export CSV** in zeitlicher Reihenfolge. Die Zeitstempel geben die verstrichene Spielzeit an. **Reset** löscht die Liste. Am Spielende schreibt Erebus außerdem ein Protokoll nach `game/logs`.
 
-Wenn **HTML replay recording** aktiviert ist (Standardeinstellung), öffne `recording/replay.html` im Spielordner unter `match-results`. Du brauchst Internetzugang und WebGL. Ziehe den Regler auf der Zeitleiste zu einem Ereignis und drehe oder vergrößere die Ansicht, um die Position des Roboters zu prüfen.
+[Spielereignisse und CSV-Export](/docs/match-studio/events/) · [3D-Wiedergabe](/docs/match-studio/replay/) · [Kartenauswertung](/docs/match-studio/map-review/)
 
-## Andere Welten verwenden \{#using-other-worlds\}
-Drücke auf **Worlds**, um zu einer anderen Welt zu wechseln. Suche eine Welt nach ihrem Namen, wähle sie aus und drücke auf **Load world**. Du kannst auch eigene Welten hinzufügen, die du mit dem [World Editor](/docs/tools/world-editor/) erstellt hast.
-
-![Das Panel Worlds des Steuerfensters](../../../docs/getting-started/worlds.png)
-
-Die Welten in Erebus v27 sind:
-
-| Welt | Zweck |
-|---|---|
-| `2027_d1r1.wbt`, `2027_d1r2.wbt`, `2027_d2r1.wbt`, `2027_d2r2.wbt` | Beispielwelten für die Regeln 2027, mit Kontaktkacheln und gefälschten Opfern |
-| `world1.wbt`, `world2.wbt` | Beispielwelten. `world2.wbt` enthält Bereich 4. |
-| `world3.wbt`, `world4.wbt` | Größere Beispielwelten, die auch **gefälschte Opfer** enthalten |
-| `mapping_example_1.wbt` bis `mapping_example_3.wbt` | Welten, um deine Kartierung zu testen. Siehe [Kartierung](/docs/rules/mapping/). |
-| `mapping_example_1_cyan_tiles.wbt` | `mapping_example_1.wbt` mit zwei Kontaktkacheln |
-| `NewPassages.wbt` | Beispiel für die Durchgänge zwischen Bereichen |
-
-## Advanced setup \{#advanced-setup\}
-![Das Panel Advanced setup des Steuerfensters](../../../docs/getting-started/settings.png)
-
-**Show head-up display** und **HTML replay recording** sind standardmäßig eingeschaltet. Das HUD in Webots zeigt die verstrichene Zeit, Match Studio die verbleibende Zeit.
-
-![Punktestand und verstrichene Zeit in Webots](../../../docs/getting-started/webots-hud.png)
-
-| Einstellung | Verwendung |
-|---|---|
-| Show head-up display | Zeigt die Punktzahl, die Zeit und die neuesten Ereignisse im Webots-Fenster an |
-| Automatic camera | Lässt die Ansicht dem Roboter folgen |
-| HTML replay recording | Speichert jedes Spiel als interaktive 3D-Wiederholung im Ordner `match-results` |
-| Automatic map result | Speichert und öffnet das Ergebnis der Karte, sobald der Roboter sie abgibt |
-| Disable automatic LoP | Schaltet den automatischen fehlenden Fortschritt nach 20 Sekunden ab. Nur zur Fehlersuche. |
-| Enable debugging | Gibt zusätzliche Informationen in der Webots-Konsole aus, zum Beispiel, warum eine Meldung einer Wandmarkierung abgelehnt wurde |
-
-Die **References** unten im Fenster führen zum Changelog, zu dieser Dokumentation und zu den Werkzeugen zum Erstellen von Welten und Robotern. Um Welten mit den Regeln 2027 zu erstellen, nutze den [World Editor](https://world.erebus.rcj.cloud/).
-
-## Den Roboter von Hand dorthin bewegen, wo du ihn haben willst \{#manually-move-the-robot-where-you-want-it-to-go\}
-Wenn du im Simulationsfenster auf einen Roboter klickst, erscheinen rote, grüne und blaue Pfeile. Ziehe diese Pfeile mit der Maus, um den Roboter an eine beliebige Position zu bewegen. Beachte, dass der Roboter erst angezeigt wird, wenn das Programm gestartet ist.
-![Der in Webots ausgewählte Roboter, mit Pfeilen zum Bewegen](../../../docs/getting-started/manual.png)
-
+Setze das Spiel mit **Reset** zurück. Ist **Keep files after Reset** wie in der Standardeinstellung aktiv, kannst du mit demselben Programm und Roboter erneut starten.
 
 ## Weiter \{#next\}
 Du hast gesehen, wie ein Roboter von selbst erkundet. Lerne jetzt, ihn selbst zu programmieren: Beginne mit [Dein erstes Programm](/docs/programming/first-program/).
+
+- <span id="the-erebus-folder"></span>[Gespeicherte Dateien](/docs/match-studio/files/)
+- <span id="match-controls"></span>[Match Studio](/docs/match-studio/)
+- <span id="using-other-worlds"></span>[Welten](/docs/match-studio/worlds/)
+- <span id="advanced-setup"></span>[Erweiterte Einstellungen](/docs/match-studio/advanced-setup/)
+- <span id="manually-move-the-robot-where-you-want-it-to-go"></span>[Den Roboter von Hand dorthin bewegen, wo du ihn haben willst](/docs/match-studio/worlds/#manually-move-the-robot-where-you-want-it-to-go)

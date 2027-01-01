@@ -16,9 +16,10 @@ Erebus에서는 모의 구조 대회에 참가할 로봇을 설계하고 프로�
 | **1. 게임** | [규칙 요약](/docs/rules/) | 미션, 경기장, 점수 얻는 법을 알아요 |
 | **2. 로봇** | [로봇 준비하기](/docs/robot/), [로봇 조립하기](/docs/robot/build/) | Erebus에 스타터 로봇을 불러와요 |
 | **3. 첫 실행** | [첫 실행](/docs/getting-started/) | 로봇이 탐색하는 모습을 보고, 제어 창을 알아요 |
-| **4. 프로그래밍 기초** | [첫 번째 프로그램](/docs/programming/first-program/), [이동](/docs/programming/movement/), [센서](/docs/programming/sensors/) | 로봇을 움직이고 감지하게 만들어요 |
-| **5. 게임 플레이** | [미로 탐색](/docs/programming/navigate-the-maze/), [통신](/docs/programming/communication/), [벽 토큰](/docs/programming/wall-tokens/), [배터리](/docs/programming/battery/), [탐색과 지도 작성](/docs/programming/exploring/), [지도 작성 규칙](/docs/rules/mapping/), [지도 제출](/docs/programming/map-bonus/) | 모든 방법으로 점수를 얻어요 |
-| **6. 대회 참가** | [대회 준비](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | 대회에 나갈 준비를 해요 |
+| **4. Match Studio** | [개요](/docs/match-studio/), [로봇 설정](/docs/match-studio/robot-setup/), [경기 이벤트와 CSV 내보내기](/docs/match-studio/events/), [3D 리플레이](/docs/match-studio/replay/) | 경기를 설정하고 이벤트와 리플레이로 로봇의 움직임 확인하기 |
+| **5. 프로그래밍 기초** | [첫 번째 프로그램](/docs/programming/first-program/), [이동](/docs/programming/movement/), [센서](/docs/programming/sensors/) | 로봇을 움직이고 감지하게 만들어요 |
+| **6. 게임 플레이** | [미로 탐색](/docs/programming/navigate-the-maze/), [통신](/docs/programming/communication/), [벽 토큰](/docs/programming/wall-tokens/), [배터리](/docs/programming/battery/), [탐색과 지도 작성](/docs/programming/exploring/), [지도 작성 규칙](/docs/rules/mapping/), [지도 제출](/docs/programming/map-bonus/) | 모든 방법으로 점수를 얻어요 |
+| **7. 대회 참가** | [대회 준비](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | 대회에 나갈 준비를 해요 |
 
 모든 예제는 [스타터 로봇](/docs/robot/)을 사용하므로, 실행하기 전에 스타터 로봇을 불러오세요.
 

@@ -7,130 +7,52 @@ import mazeUrl from '../../../docs/getting-started/../programming/navigate-the-m
 
 Önce [Erebus’u kur](/docs/installation/) ve [robotunu hazırla](/docs/robot/). Ardından örnek programı çalıştırıp robotun labirentteki ilerleyişini Erebus kontrol penceresinden izle.
 
-## Erebus klasörü \{#the-erebus-folder\}
-İndirdiğin sürümün ana klasörleri şunlardır:
-
-| Klasör | İçerik |
-|---|---|
-| `game/worlds` | Dünyalar (`.wbt` dosyaları). Başlamak için birini aç. |
-| `game/logs` | Her oyunun sonunda yazılan oyun kayıtları |
-| `match-results` | Her maç için, tekrarını ve harita sonucunu içeren bir klasör |
-| `player_controllers` | Örnek denetleyiciler |
-
 ## Kontrol penceresi \{#the-control-window\}
 1. `game/worlds/world1.wbt` dosyasını Webots'ta aç.
 1. Webots, Erebus kontrol penceresini (Match Studio) web tarayıcında açar. Programını burada yükler ve oyunu çalıştırırsın.
 
 ![Erebus kontrol penceresi](../../../docs/getting-started/control_window.png)
 
-Yukarıdan aşağıya:
-
-| Bölüm | Kullanım |
-|---|---|
-| Dünya ve durum | Dünyanın adı ve maçın durumu: Ready, Running, Paused veya Finished |
-| **Robot setup** | Programını ve robotunu yükler, bir uzaktan denetleyici bağlar. Aşağıya bak. |
-| **Advanced setup** | Aşağıda açıklanan seçenekler |
-| **Worlds** | Başka bir dünyaya geçer |
-| Puan | Güncel puan |
-| **Robot battery** | Robotun batarya seviyesi. %20'nin altında "Low battery" gösterir. Bkz. [Batarya](/docs/programming/battery/). |
-| **Simulation remaining** | Kalan oyun süresi. **Real-world allowance**, kalan gerçek zamanın oyun süresinden ne kadar fazla olduğunu gösterir. Herhangi biri bittiğinde oyun sona erer. |
-| Maç kontrolleri | Başlatma, duraklatma, yeniden konumlandırma, sıfırlama, pes etme ve haritayı kaydetme. Aşağıya bak. |
-| **Match events** | Maçın geçmişi, en yenisi en üstte. **Export CSV** onu bir dosyaya kaydeder. |
-
-Sağ üstteki düğme aynı pencereyi ayrı ve daha küçük bir tarayıcı penceresinde açar.
-
 :::note
 [Wireshark](/docs/installation/#optional-wireshark) kurulu değilse pencere ayrıca ağ erişiminin izlenmediğine dair bir uyarı gösterir ve onaylamanı ister. Bu izleme, yarışmalarda organizatörler içindir; uyarıyı onaylayıp her zamanki gibi çalışabilirsin.
 :::
 
 ### Robot setup \{#robot-setup\}
+
 Programını ve robotunu yüklemek için **Robot setup** düğmesine bas.
 
 ![Bir program ve bir robot yüklenmiş Robot setup paneli](../../../docs/getting-started/robot-setup.png)
 
-| Bölüm | Kullanım |
-|---|---|
-| **Controller** | **Load file**, robotunun programını yükler. Python dosyaları olduğu gibi yüklenir. C ve C++ programlarının önce derlenmesi gerekir. |
-| **Robot JSON** | **Load file**, robotunu, yani [Robot Customizer](/docs/robot/customizer/) ile yapılan `.json` dosyasını yükler |
-| **Keep files after Reset** | Oyun sıfırlandığında programını ve robotunu yüklü tutar. Varsayılan olarak açıktır. |
-| **Reload before Run** | Her maçı başlattığında programını **Original controller file** üzerinden yeniden yükler, böylece son değişikliklerin kullanılır. Webots'u çalıştıran bilgisayardaki dosyanın yolunu yaz. |
-| **Remote mode** | Webots dışında çalışan bir programın robotu kontrol etmesini sağlar. Bkz. [Uzaktan Denetleyici](/docs/competition/remote-controller/). **Keep on Reset**, oyun sıfırlandığında bunu açık tutar. |
-| **Docker project path** | Denetleyicini **Run Docker** ile bir kapsayıcıda çalıştırmak için `Dockerfile` içeren klasör. Bkz. [erebus-dockerfiles](https://github.com/robocup-junior/erebus-dockerfiles) deposu. Bu isteğe bağlıdır. |
-
-### Maç kontrolleri \{#match-controls\}
-
-![Maç kontrolleri](../../../docs/getting-started/match-controls.png)
-
-| Düğme | Kullanım |
-|---|---|
-| **Run match** | Oyunu başlatır. Robot dünyada belirir ve programın başlar. |
-| **Pause** | Robotu geçici olarak durdurur. Devam etmek için **Run match** düğmesine bas. |
-| **Relocate** | İlerleme eksikliği ilan eder: robot ulaştığı son kontrol noktasına geri döner ve 5 puan kaybedersin |
-| **Reset** | Oyunu ve dünyayı sıfırlar |
-| **Give up** | Oyunu bitirir |
-| **Save map** | Robotunun gönderdiği haritanın sonucunu kaydeder ve açar. Bkz. [Haritayı gönderme](/docs/programming/map-bonus/). |
+[Keep files after Reset · Reload before Run](/docs/match-studio/robot-setup/)
 
 ## Bir program çalıştır \{#run-a-program\}
 <a href={mazeUrl} download="maze.py">maze.py dosyasını indir</a>; robotu labirentte dolaştıran eksiksiz bir program. Bu, [Labirentte yol bul](/docs/programming/navigate-the-maze/) bölümünde kendin yazacağın programdır.
 
-1. `game/worlds/world1.wbt` dosyasını aç.
 1. Henüz yapmadıysan **Robot setup** düğmesine bas ve robotunu **Robot JSON** altındaki **Load file** ile yükle.
 1. `maze.py` dosyasını **Controller** altındaki **Load file** ile yükle. Her dosya yüklendiğinde adı görünür.
 1. **Run match** düğmesine bas. Robot dünyada belirir ve hareket etmeye başlar.
 1. Robotu geçici olarak durdurmak için **Pause** düğmesine bas.
 1. Robot sıkışırsa ilerleme eksikliği başlatmak için **Relocate** düğmesine bas.
-1. Oyunu sıfırlamak için **Reset** düğmesine bas. Programın ve robotun yüklü kalır, böylece yeniden çalıştırabilirsin.
 
 Programın OpenCV'ye ihtiyacı var; onu diğer [Python kütüphaneleriyle](/docs/installation/#python-libraries) birlikte kurmuştun. Programının mesajları ve hatalar Webots konsolunda görünür.
 
 Oyun sürerken maç olayları pencerenin altında görünür. Neden puan kazandığını veya kaybettiğini tam olarak söyler; bu yüzden programını kontrol etmek için en iyi araçtır.
 
-![Bir oyun sırasında, maç olaylarıyla birlikte kontrol penceresi](../../../docs/getting-started/control_window_running.png)
-
 `maze.py` tam hızla gider ve bataryasını hiç değiştirmez; bu yüzden `world1.wbt` üzerinde oyun iki dakikadan kısa sürede `Battery depleted` ile biter. Bataryayla ilgilenmeyi [Batarya](/docs/programming/battery/) bölümünde öğreneceksin.
+
+**Reset düğmesine basmadan önce**
 
 **Reset** listeyi temizler. Önce **Export CSV** ile olayları zaman sırasına göre kaydet. Zaman damgaları maçın başından beri geçen süreyi gösterir. Erebus maç sonunda `game/logs` klasörüne de bir günlük yazar.
 
-**HTML replay recording** açıksa (varsayılan ayar) `match-results` altındaki maç klasöründen `recording/replay.html` dosyasını aç. Oynatıcı için internet bağlantısı ve WebGL gerekir. Zaman çizelgesindeki işaretçiyi bir olaya sürükle, ardından robotun konumunu incelemek için görüntüyü döndür veya yakınlaştır.
+[Maç olayları ve CSV dışa aktarımı](/docs/match-studio/events/) · [3B tekrar](/docs/match-studio/replay/) · [Harita incelemesi](/docs/match-studio/map-review/)
 
-## Başka dünyalar kullanma \{#using-other-worlds\}
-Başka bir dünyaya geçmek için **Worlds** düğmesine bas. Bir dünyayı adıyla ara, seç ve **Load world** düğmesine bas. [World Editor](/docs/tools/world-editor/) ile yaptığın kendi dünyalarını da ekleyebilirsin.
-
-![Kontrol penceresinin Worlds paneli](../../../docs/getting-started/worlds.png)
-
-Erebus v27'deki dünyalar şunlardır:
-
-| Dünya | Amaç |
-|---|---|
-| `2027_d1r1.wbt`, `2027_d1r2.wbt`, `2027_d2r1.wbt`, `2027_d2r2.wbt` | 2027 kuralları için temas kareleri ve sahte kazazedeler içeren örnek dünyalar |
-| `world1.wbt`, `world2.wbt` | Örnek dünyalar. `world2.wbt` Alan 4'ü içerir. |
-| `world3.wbt`, `world4.wbt` | **Sahte kazazedeler** de içeren daha büyük örnek dünyalar |
-| `mapping_example_1.wbt` – `mapping_example_3.wbt` | Haritalamanı test etmek için dünyalar. Bkz. [Haritalama](/docs/rules/mapping/). |
-| `mapping_example_1_cyan_tiles.wbt` | İki temas karesi eklenmiş `mapping_example_1.wbt` |
-| `NewPassages.wbt` | Alanlar arasındaki geçitlerin örneği |
-
-## Advanced setup \{#advanced-setup\}
-![Kontrol penceresinin Advanced setup paneli](../../../docs/getting-started/settings.png)
-
-**Show head-up display** ve **HTML replay recording** varsayılan olarak açıktır. Webots’taki HUD geçen süreyi, Match Studio ise kalan süreyi gösterir.
-
-![Webots’ta puan ve geçen süre](../../../docs/getting-started/webots-hud.png)
-
-| Ayar | Kullanım |
-|---|---|
-| Show head-up display | Puanı, süreyi ve son olayları Webots penceresinde gösterir |
-| Automatic camera | Görüntünün robotu takip etmesini sağlar |
-| HTML replay recording | Her maçı `match-results` klasörüne etkileşimli bir 3B tekrar olarak kaydeder |
-| Automatic map result | Robot haritayı gönderir göndermez harita sonucunu kaydeder ve açar |
-| Disable automatic LoP | 20 saniye sonraki otomatik ilerleme eksikliğini kapatır. Sadece hata ayıklama için. |
-| Enable debugging | Webots konsolunda ek bilgiler yazdırır; örneğin bir duvar işareti bildiriminin neden reddedildiğini |
-
-Pencerenin altındaki **References**, değişiklik kaydına, bu belgelere ve dünya ile robot yapma araçlarına götürür. 2027 kurallarıyla dünya yapmak için [World Editor](https://world.erebus.rcj.cloud/) kullan.
-
-## Robotu istediğin yere elle taşı \{#manually-move-the-robot-where-you-want-it-to-go\}
-Simülasyon penceresinde bir robota tıkladığında kırmızı, yeşil ve mavi oklar görünür. Robotu herhangi bir konuma taşımak için bu okları fareyle sürükle. Program başlayana kadar robotun görünmediğini unutma.
-![Webots'ta seçilmiş robot ve onu taşımak için oklar](../../../docs/getting-started/manual.png)
-
+Maçı sıfırlamak için **Reset** düğmesine bas. **Keep files after Reset** varsayılan ayardaki gibi açıksa aynı program ve robotla yeniden başlayabilirsin.
 
 ## Sırada \{#next\}
 Bir robotun kendi başına keşif yaptığını gördün. Şimdi onu kendin programlamayı öğren: [İlk programın](/docs/programming/first-program/) ile başla.
+
+- <span id="the-erebus-folder"></span>[Kaydedilen dosyalar](/docs/match-studio/files/)
+- <span id="match-controls"></span>[Match Studio](/docs/match-studio/)
+- <span id="using-other-worlds"></span>[Dünyalar](/docs/match-studio/worlds/)
+- <span id="advanced-setup"></span>[Gelişmiş ayarlar](/docs/match-studio/advanced-setup/)
+- <span id="manually-move-the-robot-where-you-want-it-to-go"></span>[Robotu istediğin yere elle taşı](/docs/match-studio/worlds/#manually-move-the-robot-where-you-want-it-to-go)

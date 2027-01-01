@@ -16,9 +16,10 @@ Ikuti langkah-langkahnya secara berurutan. Setiap langkah dibangun di atas langk
 | **1. Permainan** | [Ringkasan aturan](/docs/rules/) | Memahami misi, arena, dan cara mencetak poin |
 | **2. Robotmu** | [Dapatkan robotmu](/docs/robot/), [Rakit robotmu](/docs/robot/build/) | Memuat robot pemula di Erebus |
 | **3. Percobaan pertama** | [Percobaan pertamamu](/docs/getting-started/) | Melihat robotmu menjelajah, dan mengenal jendela kontrol |
-| **4. Dasar pemrograman** | [Program pertamamu](/docs/programming/first-program/), [Gerakan](/docs/programming/movement/), [Sensor](/docs/programming/sensors/) | Membuat robotmu bergerak dan mengindra |
-| **5. Mainkan permainannya** | [Menavigasi labirin](/docs/programming/navigate-the-maze/), [Komunikasi](/docs/programming/communication/), [Penanda dinding](/docs/programming/wall-tokens/), [Baterai](/docs/programming/battery/), [Menjelajah dan memetakan](/docs/programming/exploring/), [Aturan pemetaan](/docs/rules/mapping/), [Mengirim peta](/docs/programming/map-bonus/) | Mencetak poin dengan segala cara |
-| **6. Bertanding** | [Persiapan kompetisi](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Siap untuk kompetisi |
+| **4. Match Studio** | [Ikhtisar](/docs/match-studio/), [Pengaturan robot](/docs/match-studio/robot-setup/), [Peristiwa pertandingan dan ekspor CSV](/docs/match-studio/events/), [Tayangan ulang 3D](/docs/match-studio/replay/) | Mengatur pertandingan, memeriksa peristiwa, dan menonton tayangan ulang |
+| **5. Dasar pemrograman** | [Program pertamamu](/docs/programming/first-program/), [Gerakan](/docs/programming/movement/), [Sensor](/docs/programming/sensors/) | Membuat robotmu bergerak dan mengindra |
+| **6. Mainkan permainannya** | [Menavigasi labirin](/docs/programming/navigate-the-maze/), [Komunikasi](/docs/programming/communication/), [Penanda dinding](/docs/programming/wall-tokens/), [Baterai](/docs/programming/battery/), [Menjelajah dan memetakan](/docs/programming/exploring/), [Aturan pemetaan](/docs/rules/mapping/), [Mengirim peta](/docs/programming/map-bonus/) | Mencetak poin dengan segala cara |
+| **7. Bertanding** | [Persiapan kompetisi](/docs/competition/), [Remote Controller](/docs/competition/remote-controller/) | Siap untuk kompetisi |
 
 Setiap contoh menggunakan [robot pemula](/docs/robot/), jadi muat robot itu sebelum menjalankannya.
 
